@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "sections": [
   {
    "id": "ai",
@@ -11081,6 +11081,354 @@
     "AI Agents",
     "Prompting",
     "Strategy"
+   ]
+  },
+  {
+   "id": "e2bf6f2f",
+   "c": "addins",
+   "title": "Rebar Tool: تسليح 3D أوتوماتيك في Revit",
+   "desc": "أداة بيطورها لتسليح الأعمدة والكمرات والقواعد بـ Live Preview وتحكم في الأسياخ والغطاء",
+   "title_en": "Rebar Tool: automated 3D rebar in Revit",
+   "desc_en": "A tool in development for column, beam and footing rebar with live preview and full control",
+   "a": "Hossam Samy",
+   "date": "2026-11-29",
+   "url": "https://lnkd.in/p/dfDVH-Fv",
+   "added": "2026-11-29",
+   "tags": [
+    "Revit",
+    "Structural",
+    "Automation"
+   ]
+  },
+  {
+   "id": "becb15d1",
+   "c": "addins",
+   "title": "Auto Dimensions: الفيو كله بضغطة",
+   "desc": "Plugin بتعمل Dimensions لفيو أو أكتر بالـ Category والـ Style، شغالة دلوقتي على الإنارة",
+   "title_en": "Auto Dimensions: a whole view in one click",
+   "desc_en": "A plugin that dimensions one or more views by category and style; lighting works today",
+   "a": "Taha Khamis",
+   "date": "2026-11-29",
+   "url": "https://lnkd.in/p/dySeS8Ey",
+   "added": "2026-11-29",
+   "tags": [
+    "Revit",
+    "Annotation",
+    "Shop Drawings",
+    "Electrical"
+   ],
+   "link": "https://drive.google.com/drive/folders/1DadOnj41TJNjhBQNf2a1Ms4qCh3noIVG",
+   "linkLabel": "Drive"
+  },
+  {
+   "id": "9967ae3f",
+   "c": "mcp",
+   "title": "Ahmed Electrical: Claude جوه Revit",
+   "desc": "تاب بناه بـ Claude وCodex: 10 فحوصات للموديل الكهربا في 5 ثواني، وClaude بيعمل الشيتات بموافقته",
+   "title_en": "Ahmed Electrical: Claude inside Revit",
+   "desc_en": "A tab built with Claude and Codex: 10 electrical checks in 5s; Claude makes sheets on approval",
+   "a": "Ahmed Darwish أحمد درويش",
+   "date": "2026-11-29",
+   "url": "https://lnkd.in/p/dUPqfTNr",
+   "added": "2026-11-29",
+   "tags": [
+    "Revit",
+    "Claude",
+    "Electrical",
+    "QA/QC",
+    "MEP"
+   ]
+  },
+  {
+   "id": "b4bba1af",
+   "c": "ai",
+   "title": "P6 Skill: كميات التشطيبات المتبقية",
+   "desc": "AI skill بتحوّل XER لـ Excel بشيت لكل دور فيه المتبقي من المحارة والدهان والبلاط بسعر BOQ والمقاول",
+   "title_en": "P6 Skill: remaining finishing quantities",
+   "desc_en": "AI skill turns an XER into Excel, one sheet per floor, remaining finishes at BOQ and sub prices",
+   "a": "Abdulrahman Ahmed",
+   "date": "2026-11-29",
+   "url": "https://lnkd.in/p/dwcKpuU9",
+   "added": "2026-11-29",
+   "tags": [
+    "Primavera P6",
+    "Claude",
+    "Excel",
+    "Quantity Takeoff",
+    "Skills"
+   ]
+  },
+  {
+   "id": "1ef33728",
+   "c": "mcp",
+   "title": "MCP: الوش الجديد لأدوات Revit",
+   "desc": "بدل Add-in لكل task، الـ AI بيربط أدوات MCP ببعض: query فوري للموديل وworkflows كاملة",
+   "title_en": "MCP: the new face of Revit tools",
+   "desc_en": "Instead of one add-in per task, AI chains MCP tools: instant queries and full workflows",
+   "a": "Mutasem Abdelwahab",
+   "date": "2026-11-28",
+   "url": "https://lnkd.in/p/daQTSH9i",
+   "added": "2026-11-29",
+   "tags": [
+    "MCP",
+    "Revit",
+    "AI Agents",
+    "Automation"
+   ]
+  },
+  {
+   "id": "432ff39e",
+   "c": "addins",
+   "title": "InfraSync: تعارضات Navisworks في Civil 3D",
+   "desc": "أداة من تطويره بتجمع الـ clashes وتزامنها جوه لوحة Civil 3D وتتابع حالة كل تعارض",
+   "title_en": "InfraSync: Navisworks clashes in Civil 3D",
+   "desc_en": "His tool groups clashes, syncs them into the Civil 3D drawing and tracks each status",
+   "a": "Ahmed Ali",
+   "date": "2026-11-29",
+   "url": "https://lnkd.in/p/dx5VBReJ",
+   "added": "2026-11-29",
+   "tags": [
+    "Civil 3D",
+    "Navisworks",
+    "Clash Detection",
+    "Infrastructure"
+   ]
+  },
+  {
+   "id": "648953ed",
+   "c": "addins",
+   "title": "Logos: قطاعات ETABS للأعمدة في Revit",
+   "desc": "كل عمود ياخد قطاعه من ETABS والوش النظيف ثابت، مع تاكيس وجدول تغييرات ومعاينة وتراجع",
+   "title_en": "Logos: ETABS column sizes into Revit",
+   "desc_en": "Each column takes its ETABS section, clean face kept, with dims, change table and undo",
+   "a": "Bola Melad Shawky",
+   "date": "2026-11-28",
+   "url": "https://lnkd.in/p/dUvrys3X",
+   "added": "2026-11-29",
+   "tags": [
+    "Revit",
+    "ETABS",
+    "Structural",
+    "AutoCAD"
+   ]
+  },
+  {
+   "id": "7c0d76db",
+   "c": "addins",
+   "title": "Lines to Pressure: CAD لشبكة Civil 3D",
+   "desc": "بيحوّل خطوط الـ 2D لـ Pressure Pipes بالأقطار من الـ layer والمناسيب والكيرفات والتقسيم في ثواني",
+   "title_en": "Lines to Pressure: CAD to Civil 3D pipes",
+   "desc_en": "Turns 2D lines into pressure pipes with sizes by layer, cover, true curves and auto split",
+   "a": "Bahaa Khodary",
+   "date": "2026-11-28",
+   "url": "https://lnkd.in/p/dc9waPfY",
+   "added": "2026-11-29",
+   "tags": [
+    "Civil 3D",
+    "Infrastructure",
+    "Automation",
+    "Free"
+   ],
+   "link": "https://drive.google.com/file/d/1RmZ_A8itQv-A-L_F06_A290POlXvEs-H/view",
+   "linkLabel": "Drive"
+  },
+  {
+   "id": "90e78d45",
+   "c": "ai",
+   "title": "Claude skill: Scope Sheets للمقاولين",
+   "desc": "Skill مجانية بتطلع شيت Excel لكل trade من الـ spec واللوحات والـ addenda وكل سطر بمرجعه",
+   "title_en": "Claude skill: trade scope sheets",
+   "desc_en": "Free skill builds an Excel tab per trade from spec, drawings and addenda, each line cited",
+   "a": "Hamza Abdul Jabbar",
+   "date": "2026-11-28",
+   "url": "https://lnkd.in/p/dR6ERwdH",
+   "added": "2026-11-29",
+   "tags": [
+    "Claude",
+    "Skills",
+    "Excel",
+    "Free"
+   ]
+  },
+  {
+   "id": "c2dbdda0",
+   "c": "tools",
+   "title": "PT Library V01: من RAM وADAPT للوحات",
+   "desc": "من موديل RAM Concept أو ADAPT لـ Shop Drawings على AutoCAD وBOQ وStressing Reports وفحوصات",
+   "title_en": "PT Library V01: RAM/ADAPT to submittals",
+   "desc_en": "From RAM Concept or ADAPT models to AutoCAD shop drawings, BOQ, stressing reports, checks",
+   "a": "Mohamed Mostafa, MSc.(FE Passed)",
+   "date": "2026-11-28",
+   "url": "https://lnkd.in/p/dHG7Xb2z",
+   "added": "2026-11-29",
+   "tags": [
+    "Structural",
+    "AutoCAD",
+    "Bentley",
+    "Shop Drawings"
+   ],
+   "link": "https://github.com/marsenal1996-sys/PT-Library-V01/releases/download/V01/For.clients.PT.LIbrary.rar",
+   "linkLabel": "GitHub"
+  },
+  {
+   "id": "55b15df3",
+   "c": "addins",
+   "title": "NEXORA Site Model: الموقع في دقيقة",
+   "desc": "بيقرأ Site Plan من DWG ويحط كل فيلا بإحداثياتها وShared Site، ويربطها بالـ Progress من P6",
+   "title_en": "NEXORA Site Model: a site in one minute",
+   "desc_en": "Reads a DWG site plan, places every villa with its coordinates, links P6 progress",
+   "a": "NEXORA",
+   "date": "2026-11-28",
+   "url": "https://lnkd.in/p/dYGPnpHs",
+   "added": "2026-11-29",
+   "tags": [
+    "Revit",
+    "Automation",
+    "Primavera P6",
+    "Dashboard"
+   ]
+  },
+  {
+   "id": "fbae523c",
+   "c": "addins",
+   "title": "RVTMate To EVO: من Revit لـ DIALux evo",
+   "desc": "أداة جديدة في RVTMate بتصدّر المبنى والغرف بأسمائها وارتفاع السقف من الـ links لـ DIALux evo",
+   "title_en": "RVTMate To EVO: Revit to DIALux evo",
+   "desc_en": "New RVTMate tool exports building, rooms and ceiling heights from links to DIALux evo",
+   "a": "Mohamed Alaa",
+   "date": "2026-11-28",
+   "url": "https://lnkd.in/p/dfWeVYDZ",
+   "added": "2026-11-29",
+   "tags": [
+    "Revit",
+    "Electrical",
+    "MEP"
+   ]
+  },
+  {
+   "id": "88673b5f",
+   "c": "mcp",
+   "title": "NK_Revit: MCP bridge وأدوات Revit",
+   "desc": "Plugin فيها MCP bridge لـ Claude وCursor، ومحاذاة الحوائط للإنشائي وتشطيب الغرف وجلب المواسير",
+   "title_en": "NK_Revit: MCP bridge plus Revit tools",
+   "desc_en": "Plugin with an MCP bridge for Claude/Cursor, walls aligned to STR, room finishes, sleeves",
+   "a": "Nada Khalifa",
+   "date": "2026-11-29",
+   "url": "https://lnkd.in/p/dqP5Yzig",
+   "added": "2026-11-29",
+   "tags": [
+    "Revit",
+    "MCP",
+    "Claude",
+    "Free"
+   ],
+   "link": "https://github.com/NadaKhalifa-arch/NK_Revit/tree/main/Installer",
+   "linkLabel": "GitHub"
+  },
+  {
+   "id": "10def8f1",
+   "c": "ai",
+   "title": "Claude Code: فيلم إنشاء Villa Patio",
+   "desc": "من IFC لفيلم بيبني البيت بترتيب المقاول بالونش والصبات والقطاعات، 0 كمرات قبل أعمدتها",
+   "title_en": "Claude Code: Villa Patio build film",
+   "desc_en": "From IFC to a film building the house in contractor order with crane, pours and sections",
+   "a": "Chiang Ning (ARBV, PMP)",
+   "date": "2026-11-24",
+   "url": "https://lnkd.in/p/dR5XbBtT",
+   "added": "2026-11-29",
+   "tags": [
+    "Claude",
+    "4D",
+    "Visualization",
+    "IFC"
+   ]
+  },
+  {
+   "id": "58fac8c0",
+   "c": "addins",
+   "title": "pyRevit: BeamSystem وSag Rods",
+   "desc": "أدوات pyRevit للـ BeamSystem وربط الـ families والـ sag rods في الحديد",
+   "title_en": "pyRevit: BeamSystem and sag rods",
+   "desc_en": "pyRevit tools for beam systems, family connections and steel sag rods",
+   "a": "Silvia Pinto Bernabé",
+   "date": "2026-11-29",
+   "url": "https://lnkd.in/p/d2GTm_Wj",
+   "added": "2026-11-29",
+   "tags": [
+    "pyRevit",
+    "Revit",
+    "Structural",
+    "Revit API"
+   ]
+  },
+  {
+   "id": "591f0986",
+   "c": "ai",
+   "title": "AI Agents: 4D من اللوحات",
+   "desc": "agents بتقرا اللوحات وتبني الموديل وتربطه بالبرنامج وتطلع 4D باللوجستيات والعمالة",
+   "title_en": "AI Agents: 4D straight from drawings",
+   "desc_en": "Agents read drawings, build the model, link the programme and output 4D with logistics",
+   "a": "Mark Wafik Abdou",
+   "date": "2026-11-28",
+   "url": "https://lnkd.in/p/d9F3G-hJ",
+   "added": "2026-11-29",
+   "tags": [
+    "AI Agents",
+    "4D",
+    "Primavera P6"
+   ]
+  },
+  {
+   "id": "b7d60e9f",
+   "c": "ai",
+   "title": "DotNetBIMEngine: محرك BIM بـ MCP",
+   "desc": "محرك BIM بـ C# و.NET 10: عناصر بارامترية وIFC4 وحصر ولوحات، وMCP server للـ agents",
+   "title_en": "DotNetBIMEngine: a BIM engine with MCP",
+   "desc_en": "C#/.NET 10 BIM engine: parametric elements, IFC4, takeoffs, drawings and an MCP server",
+   "a": "Adriano Godoy",
+   "date": "2026-11-28",
+   "url": "https://lnkd.in/p/dDYnCkat",
+   "added": "2026-11-29",
+   "tags": [
+    "MCP",
+    "IFC",
+    "Coding",
+    "Computational Design"
+   ]
+  },
+  {
+   "id": "cfccab68",
+   "c": "mcp",
+   "title": "Claude + Revit: من 16 ساعة لـ 16 دقيقة",
+   "desc": "Claude راجع اللوحات وعمل 15 family كشاف من الـ cut sheets وحطها في الموديل بتشابه 85%",
+   "title_en": "Claude + Revit: 16 hours to 16 minutes",
+   "desc_en": "Claude reviewed drawings, built 15 fixture families from cut sheets and placed them",
+   "a": "Amr Adel",
+   "date": "2026-11-29",
+   "url": "https://lnkd.in/p/ddTZvYQu",
+   "added": "2026-11-29",
+   "tags": [
+    "Claude",
+    "Revit",
+    "Families",
+    "Electrical"
+   ]
+  },
+  {
+   "id": "2ba6c7a7",
+   "c": "addins",
+   "title": "AutoBracing: التربيط الحديد بـ pyRevit",
+   "desc": "بيولّد bracing بأنواع X وV وK على bays كتير بقواعد المشروع والـ family mapping",
+   "title_en": "AutoBracing: steel bracing via pyRevit",
+   "desc_en": "Generates X, V, K bracing across many bays from project rules and family mapping",
+   "a": "Tam Dang",
+   "date": "2026-11-27",
+   "url": "https://lnkd.in/p/dRTUFDns",
+   "added": "2026-11-29",
+   "tags": [
+    "pyRevit",
+    "Revit",
+    "Structural"
    ]
   }
  ],
