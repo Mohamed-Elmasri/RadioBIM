@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "sections": [
   {
    "id": "ai",
@@ -11430,6 +11430,357 @@
     "Revit",
     "Structural"
    ]
+  },
+  {
+   "id": "204c8b37",
+   "c": "addins",
+   "title": "3D Routing: كونديوت وتراي في أي اتجاه",
+   "desc": "أداة pyRevit بترسم Conduit وCable Tray أفقي ورأسي ومايل بمعاينة 3D وAuto-Elbow",
+   "title_en": "3D Routing: conduit and tray any direction",
+   "desc_en": "pyRevit tool draws conduit and cable tray at any angle with 3D preview and auto-elbows",
+   "a": "Tawfik Basyouni",
+   "date": "2026-11-30",
+   "url": "https://lnkd.in/p/dBNj4Vc2",
+   "added": "2026-11-30",
+   "tags": [
+    "pyRevit",
+    "Revit",
+    "MEP",
+    "Electrical",
+    "Free"
+   ],
+   "link": "https://drive.google.com/file/d/1h1j7ZWYhLnsiv23mQ-hpgJBQ5dBhiMuw/view",
+   "linkLabel": "Drive"
+  },
+  {
+   "id": "8b21a204",
+   "c": "ai",
+   "title": "APS GraphQL: app لموديلات Revit في ساعة",
+   "desc": "بـ Claude Code عملت app على الماك يقرا عناصر الموديل ويراجعها ويصدّر الداتا من غير Revit",
+   "title_en": "APS GraphQL: a Revit data app in an hour",
+   "desc_en": "Built with Claude Code on a Mac: query, validate and export model data without Revit",
+   "a": "Lejla Secerbegovic",
+   "date": "2026-11-29",
+   "url": "https://lnkd.in/p/dM-39Zvq",
+   "added": "2026-11-30",
+   "tags": [
+    "APS",
+    "Claude",
+    "Revit",
+    "Web App"
+   ],
+   "link": "https://autodesk.zoom.us/webinar/register/9417930125298/WN_PmVpqd6nS5mOqKJHbQzORA",
+   "linkLabel": "التسجيل"
+  },
+  {
+   "id": "0a8b653f",
+   "c": "ideas",
+   "title": "Navisworks: 1000 clash بـ Pivot Table",
+   "desc": "صدّرت تقرير الكلاشات لـ Excel وجمّعتها بالـ element ID فوقت المراجعة قل حوالي 50%",
+   "title_en": "Navisworks: 1,000 clashes via a pivot",
+   "desc_en": "Clash report exported to Excel and grouped by element ID cut review time by about 50%",
+   "a": "Aalaa M. Abdallah",
+   "date": "2026-11-29",
+   "url": "https://lnkd.in/p/dpWPZFHV",
+   "added": "2026-11-30",
+   "tags": [
+    "Navisworks",
+    "Excel",
+    "Clash Detection",
+    "Coordination"
+   ]
+  },
+  {
+   "id": "2199355e",
+   "c": "mcp",
+   "title": "AutoCAD + ChatGPT: بلان كامل بالجداول",
+   "desc": "ربط AutoCAD بـ ChatGPT عن طريق MCP فبيرسم بلان كامل ويطلع الجداول بالكلام",
+   "title_en": "AutoCAD + ChatGPT: full plan with tables",
+   "desc_en": "AutoCAD linked to ChatGPT through MCP draws a complete plan and its tables from prompts",
+   "a": "Salah Elbadawy",
+   "date": "2026-11-30",
+   "url": "https://lnkd.in/p/dYNacpKP",
+   "added": "2026-11-30",
+   "tags": [
+    "AutoCAD",
+    "ChatGPT",
+    "MCP"
+   ]
+  },
+  {
+   "id": "e27b3c36",
+   "c": "addins",
+   "title": "GBIM Clash Manager: الكلاشات الحرجة",
+   "desc": "بيلوّن الزونز اللي فيها clashes أعمق من معامل × الـ tolerance ويطلع أعمقها كـ viewpoints",
+   "title_en": "GBIM Clash Manager: critical clashes",
+   "desc_en": "Colours zones with clashes deeper than factor x tolerance and saves the deepest as viewpoints",
+   "a": "Mohamed Gheith",
+   "date": "2026-11-30",
+   "url": "https://lnkd.in/p/dRnAf5HP",
+   "added": "2026-11-30",
+   "tags": [
+    "Navisworks",
+    "Revit",
+    "Clash Detection",
+    "Coordination"
+   ],
+   "link": "https://gbimaddin.com",
+   "linkLabel": "الموقع"
+  },
+  {
+   "id": "c75b4afb",
+   "c": "addins",
+   "title": "AutoLISP: قطاعات الأعمدة الطولية",
+   "desc": "بيقرا الأعمدة من البلان ويرسم قطاع طولي لكل عمود بالمناسيب وتكثيف الكانات والريفرنس",
+   "title_en": "AutoLISP: column longitudinal sections",
+   "desc_en": "Reads columns from the plan and draws each section with levels, stirrup zones and references",
+   "a": "mona wageh",
+   "date": "2026-11-29",
+   "url": "https://lnkd.in/p/dWte5xsC",
+   "added": "2026-11-30",
+   "tags": [
+    "AutoLISP",
+    "AutoCAD",
+    "Structural",
+    "Shop Drawings"
+   ]
+  },
+  {
+   "id": "d78053d3",
+   "c": "addins",
+   "title": "Dynamo: نقط التقاطع على الـ profiles",
+   "desc": "script لـ Civil 3D بيسقط الـ intersection points على الـ profile views ويقرا أسماء الطرق",
+   "title_en": "Dynamo: intersections on road profiles",
+   "desc_en": "Civil 3D script projects intersection points onto profile views and reads road names",
+   "a": "Ahmed Magdy",
+   "date": "2026-11-29",
+   "url": "https://lnkd.in/p/dfUZKeq8",
+   "added": "2026-11-30",
+   "tags": [
+    "Dynamo",
+    "Civil 3D",
+    "Infrastructure",
+    "Automation"
+   ]
+  },
+  {
+   "id": "ab8314cc",
+   "c": "addins",
+   "title": "Revitaal: كل الأدوات مجانًا لمدة سنة",
+   "desc": "تاب واحد فيه tags وdimensions وQA/QC وexport وBOQ وAI bot وRevitaal MCP، مجاني سنة",
+   "title_en": "Revitaal: all tools free for a year",
+   "desc_en": "One tab with tagging, dimensions, QA/QC, export, BOQ, an AI bot and Revitaal MCP, free for a year",
+   "a": "Mohamed Hany",
+   "date": "2026-11-09",
+   "url": "https://lnkd.in/p/dJzZBah6",
+   "added": "2026-11-30",
+   "tags": [
+    "Revit",
+    "QA/QC",
+    "MCP",
+    "Free"
+   ],
+   "link": "https://revitaal.mohamed-hany-hashim.workers.dev/",
+   "linkLabel": "الموقع"
+  },
+  {
+   "id": "c20d2469",
+   "c": "addins",
+   "title": "KH Batch Export Manager: تصدير مجاني",
+   "desc": "بيصدّر sheets وviews لـ PDF وDWG وNWC وIFC مرة واحدة، بمقاس ورق لكل sheet وأسماء من الـ parameters",
+   "title_en": "KH Batch Export Manager: free export",
+   "desc_en": "Exports sheets and views to PDF, DWG, NWC, IFC in one run, paper size per sheet",
+   "a": "AYMAN KHALIFA",
+   "date": "2026-11-29",
+   "url": "https://lnkd.in/p/dhNrzfNw",
+   "added": "2026-11-30",
+   "tags": [
+    "Revit",
+    "Batch Export",
+    "Free",
+    "Sheets"
+   ]
+  },
+  {
+   "id": "662cf6d2",
+   "c": "addins",
+   "title": "Civil 3D: COGO points من الـ polylines",
+   "desc": "script بواجهة بسيطة بيحوّل vertices الـ polyline لـ COGO points في ثواني من غير تكرار",
+   "title_en": "Civil 3D: COGO points from polylines",
+   "desc_en": "Script with a small GUI turns polyline vertices into COGO points in seconds, no duplicates",
+   "a": "Aya Moftah",
+   "date": "2026-11-29",
+   "url": "https://lnkd.in/p/dsDE5fXc",
+   "added": "2026-11-30",
+   "tags": [
+    "Civil 3D",
+    "Dynamo",
+    "Infrastructure",
+    "Automation"
+   ]
+  },
+  {
+   "id": "25d09938",
+   "c": "addins",
+   "title": "Civil 3D: من CAD لـ corridor في دقيقة",
+   "desc": "أداة C# بتحوّل مخطط الكاد لـ 3D polylines وFaces وتعمل الـ corridor، من 2022 لـ 2027",
+   "title_en": "Civil 3D: CAD to corridor in a minute",
+   "desc_en": "C# tool turns CAD layouts into 3D polylines and faces, then builds the corridor (2022-2027)",
+   "a": "Karim Darwish",
+   "date": "2026-11-29",
+   "url": "https://lnkd.in/p/dqekK63s",
+   "added": "2026-11-30",
+   "tags": [
+    "Civil 3D",
+    "CAD to BIM",
+    "Infrastructure",
+    "Automation"
+   ]
+  },
+  {
+   "id": "b176794a",
+   "c": "addins",
+   "title": "MODREV: إدارة المواد والـ types",
+   "desc": "plugin بـ pyRevit: rename وduplicate وحذف للمواد والـ family types، keynotes وExcel import/export",
+   "title_en": "MODREV: materials and types manager",
+   "desc_en": "pyRevit plugin to rename, duplicate and delete materials and types, with keynotes and Excel I/O",
+   "a": "Hamza Siddiqui",
+   "date": "2026-11-30",
+   "url": "https://lnkd.in/p/dp3fqTcQ",
+   "added": "2026-11-30",
+   "tags": [
+    "pyRevit",
+    "Revit",
+    "Families",
+    "Excel"
+   ]
+  },
+  {
+   "id": "d8756cd5",
+   "c": "addins",
+   "title": "Tekla: نمذجة الـ gratings أوتوماتيك",
+   "desc": "macro بالـ Tekla API بيعمل الـ gratings في الموديل بدل الرسم اليدوي",
+   "title_en": "Tekla: automated grating modelling",
+   "desc_en": "A Tekla API macro models gratings automatically instead of by hand",
+   "a": "Dawid Dyrcz",
+   "date": "2026-11-29",
+   "url": "https://lnkd.in/p/duK2Aqij",
+   "added": "2026-11-30",
+   "tags": [
+    "Tekla",
+    "Structural",
+    "Automation"
+   ]
+  },
+  {
+   "id": "c8165d44",
+   "c": "ai",
+   "title": "مكتب وهمي من Claude: مشروع كامل",
+   "desc": "فريق كله Claude: معماري وداخلي ولاندسكيب وتكييف وسباكة وكهرباء ومراجعة خلّصوا مشروع",
+   "title_en": "A virtual Claude office: a full project",
+   "desc_en": "An all-Claude team of architect, interiors, landscape, MEP and review agents finished a project",
+   "a": "Sherif Salem",
+   "date": "2026-11-30",
+   "url": "https://lnkd.in/p/dpQG7wrK",
+   "added": "2026-11-30",
+   "tags": [
+    "Claude",
+    "AI Agents",
+    "MEP"
+   ]
+  },
+  {
+   "id": "2adbd225",
+   "c": "mcp",
+   "title": "NonicaTab MCP: Claude جوه Revit",
+   "desc": "ربطت Claude بـ Revit عن طريق NonicaTab وMCP للأسئلة على العناصر والـ QA/QC بالكلام",
+   "title_en": "NonicaTab MCP: Claude inside Revit",
+   "desc_en": "Claude connected to Revit via NonicaTab and MCP to query elements and run QA/QC by chat",
+   "a": "Mona Younis",
+   "date": "2026-11-29",
+   "url": "https://lnkd.in/p/dYjTMs84",
+   "added": "2026-11-30",
+   "tags": [
+    "Claude",
+    "Revit",
+    "MCP",
+    "QA/QC"
+   ]
+  },
+  {
+   "id": "042174d5",
+   "c": "opensource",
+   "title": "كتب تفاعلية: Nonlinear وStructural Dynamics",
+   "desc": "كتابين open-access في التحليل اللاخطي والديناميكا فيهم أمثلة وanimations وكود Python بيشتغل",
+   "title_en": "Interactive books: nonlinear and dynamics",
+   "desc_en": "Two open-access structural books with examples, animations and runnable Python code",
+   "a": "Mo Talebi, PhD",
+   "date": "2026-11-29",
+   "url": "https://lnkd.in/p/dTz769Fm",
+   "added": "2026-11-30",
+   "tags": [
+    "Structural",
+    "Open Source",
+    "Free",
+    "Coding"
+   ],
+   "link": "https://mtalebi.github.io/Nonlinear-Analysis-Book/",
+   "linkLabel": "الموقع"
+  },
+  {
+   "id": "9b623698",
+   "c": "opensource",
+   "title": "TornaWind: أحمال الرياح والأعاصير",
+   "desc": "برنامج ويندوز لأحمال الرياح والـ tornado حسب ASCE 7-22 بـ 3D، اتعمل بمساعدة AI ومفتوح للمساهمة",
+   "title_en": "TornaWind: wind and tornado loads",
+   "desc_en": "Windows app for ASCE 7-22 wind and tornado loads with 3D, built with AI help, open to contributors",
+   "a": "Hassan Tahir",
+   "date": "2026-11-29",
+   "url": "https://lnkd.in/p/dWK-tq4K",
+   "added": "2026-11-30",
+   "tags": [
+    "Structural",
+    "Open Source",
+    "Free"
+   ],
+   "link": "https://github.com/hassantahir275/TornaWind",
+   "linkLabel": "GitHub"
+  },
+  {
+   "id": "41d71608",
+   "c": "addins",
+   "title": "FoTherm: تحليل حراري للواجهات مجانًا",
+   "desc": "plugin لـ Rhino بيحسب U-values وfRsi ويرسم isotherms لقطاعات الشبابيك والكيرتن وول",
+   "title_en": "FoTherm: free facade thermal analysis",
+   "desc_en": "Rhino plugin computes U-values and fRsi and plots isotherms for window and curtain wall sections",
+   "a": "Jack Cruzado",
+   "date": "2026-11-30",
+   "url": "https://lnkd.in/p/dGdm-sqV",
+   "added": "2026-11-30",
+   "tags": [
+    "Rhino",
+    "Energy",
+    "Free"
+   ]
+  },
+  {
+   "id": "1274d888",
+   "c": "ai",
+   "title": "ATENEA: سباكة مبنى في Plant 3D بالوصف",
+   "desc": "من وصف لمبنى 5 أدوار طلع 583 pipe run و115 elbow في AutoCAD Plant 3D في دقيقتين",
+   "title_en": "ATENEA: building plumbing in Plant 3D",
+   "desc_en": "From a text description: 583 pipe runs and 115 elbows for a 5-storey building in 2 minutes",
+   "a": "Irving Resendiz",
+   "date": "2026-11-29",
+   "url": "https://lnkd.in/p/dYekqEws",
+   "added": "2026-11-30",
+   "tags": [
+    "AutoCAD",
+    "MEP",
+    "AI Agents"
+   ],
+   "link": "https://app.ateneaio.com",
+   "linkLabel": "الموقع"
   }
  ],
  "note": "المصدر: بوستات الـ 1st connections في بحث LinkedIn، وكل اللي بيظهر في الـ Feed (2nd degree والصفحات والـ reposts). التاريخ تقريبي حسب عمر البوست وقت المسح."
