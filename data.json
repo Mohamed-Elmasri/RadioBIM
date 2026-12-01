@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "sections": [
   {
    "id": "ai",
@@ -11781,6 +11781,700 @@
    ],
    "link": "https://app.ateneaio.com",
    "linkLabel": "الموقع"
+  },
+  {
+   "id": "3bb2ccc4",
+   "c": "ai",
+   "title": "Instinct: سكريبتات Dynamo لليوم الرابع",
+   "desc": "بنى الغرف والـ Tags والـ Color Scheme بـ Dynamo عن طريق Instinct، ومعاها مميزات وعيوب بصراحة",
+   "title_en": "Instinct: Dynamo scripts, day four",
+   "desc_en": "Rooms, tags and a color scheme built with Dynamo via Instinct, with honest pros and cons",
+   "a": "Sherif Muhammad Al-Zoghby",
+   "date": "2026-11-30",
+   "url": "https://lnkd.in/p/dj9uTJMr",
+   "added": "2026-12-01",
+   "tags": [
+    "Dynamo",
+    "Revit",
+    "AI Agents"
+   ]
+  },
+  {
+   "id": "83ca1f97",
+   "c": "ai",
+   "title": "Plamo: واجهات 3D من رسومات Concept",
+   "desc": "agentic modeling tool بيحوّل رسومات الواجهات لموديل تفصيلي ويطبّق الـ redlines",
+   "title_en": "Plamo: 3D facades from concept drawings",
+   "desc_en": "An agentic modeling tool turns facade drawings into detailed models and applies redlines",
+   "a": "Kristijan Vilibić",
+   "date": "2026-12-01",
+   "url": "https://lnkd.in/p/dRG-Y2KN",
+   "added": "2026-12-01",
+   "tags": [
+    "AI Agents",
+    "Visualization"
+   ]
+  },
+  {
+   "id": "3ec8a58e",
+   "c": "ideas",
+   "title": "AI والمصمم: فين الـ human checkpoint",
+   "desc": "الـ AI عمل مشهد 3ds Max وشيتات AutoCAD، بس المراجعة البشرية لقطت غلطة في الكرسي",
+   "title_en": "AI and designers: the human checkpoint",
+   "desc_en": "AI built the 3ds Max scene and AutoCAD sheets, yet human review caught a real error",
+   "a": "Moutaz El Nile",
+   "date": "2026-11-30",
+   "url": "https://lnkd.in/p/dpcC68WF",
+   "added": "2026-12-01",
+   "tags": [
+    "AutoCAD",
+    "Strategy",
+    "Gen AI"
+   ]
+  },
+  {
+   "id": "c556bba5",
+   "c": "ai",
+   "title": "ETABS: 56 يوم شغل بقوا 12 ساعة بـ Claude",
+   "desc": "أداة بـ Claude بتطلّع الرسومات وجداول التصميم والـ drift check في PDF واحد لـ 28 موديل",
+   "title_en": "ETABS: 56 days of work in 12 hours",
+   "desc_en": "A Claude-built tool exports drawings, design tables and drift checks to one PDF for 28 models",
+   "a": "Ahmed Nassrat, GM-ICE,PMP",
+   "date": "2026-11-30",
+   "url": "https://lnkd.in/p/d4ibK3Jj",
+   "added": "2026-12-01",
+   "tags": [
+    "ETABS",
+    "Claude",
+    "Structural",
+    "Automation"
+   ]
+  },
+  {
+   "id": "b6e24aca",
+   "c": "addins",
+   "title": "CSI Screenshot & Report لـ ETABS وSAFE",
+   "desc": "بيصوّر الموديل دور دور ويطلّع تقرير Word كامل بالنتايج والعناصر الفاشلة في run واحد",
+   "title_en": "CSI Screenshot & Report: ETABS and SAFE",
+   "desc_en": "Batch screenshots floor by floor plus a full Word report with failing members in one run",
+   "a": "Mahmoud Yousief",
+   "date": "2026-12-01",
+   "url": "https://lnkd.in/p/d8Wmqa7u",
+   "added": "2026-12-01",
+   "tags": [
+    "ETABS",
+    "SAFE",
+    "Structural",
+    "Automation"
+   ]
+  },
+  {
+   "id": "ee82d458",
+   "c": "addins",
+   "title": "Tekla: رسومات Beam & Column بضغطة",
+   "desc": "Beam & Column Auto Detail بيطلّع رسومات تصنيع جاهزة للورشة من الموديل مباشرة",
+   "title_en": "Tekla: one-click beam and column drawings",
+   "desc_en": "Beam & Column Auto Detail produces shop-ready fabrication drawings straight from the model",
+   "a": "Ismail Mahmoud, PMP®",
+   "date": "2026-11-30",
+   "url": "https://lnkd.in/p/dW7fSkne",
+   "added": "2026-12-01",
+   "tags": [
+    "Tekla",
+    "Shop Drawings",
+    "Structural",
+    "Automation"
+   ]
+  },
+  {
+   "id": "2a3de8be",
+   "c": "ideas",
+   "title": "Cable Tray: ارسم مساحة السحب في الموديل",
+   "desc": "ارسم مساحة شغل الفني فوق التراي كـ volume واختبره في الـ clash مع الدكت والمواسير",
+   "title_en": "Cable tray: model the pulling space",
+   "desc_en": "Model the space above trays as a volume and clash-test it against ducts and pipes",
+   "a": "Ahmed Abdelbaky",
+   "date": "2026-11-30",
+   "url": "https://lnkd.in/p/d6tYrBHM",
+   "added": "2026-12-01",
+   "tags": [
+    "Clash Detection",
+    "Electrical",
+    "MEP",
+    "Coordination"
+   ]
+  },
+  {
+   "id": "87d36635",
+   "c": "ideas",
+   "title": "ArcGIS GeoBIM: مزايا نوفمبر مع Forma",
+   "desc": "جرّب الـ issue والرسم والموديل في view واحد على الـ terrain، وملاحظتين عن مزامنة الـ issues",
+   "title_en": "ArcGIS GeoBIM: November features + Forma",
+   "desc_en": "Issue, drawing and model in one terrain view, plus two notes on syncing Forma issues",
+   "a": "Ayman Rezk",
+   "date": "2026-11-30",
+   "url": "https://lnkd.in/p/d_h56g9e",
+   "added": "2026-12-01",
+   "tags": [
+    "GIS",
+    "Forma",
+    "Coordination"
+   ]
+  },
+  {
+   "id": "f5c85452",
+   "c": "ai",
+   "title": "Claude: Lighting Layout بأسلوب مهندسك",
+   "desc": "من دور واحد عمله المهندس بيعمل إضاءة الدور الجديد: 99 fixture لـ 32 أوضة والحمل في حدود 6%",
+   "title_en": "Claude: lighting layouts in your style",
+   "desc_en": "Learns from one designed floor: 99 fixtures for 32 rooms, total load within 6%",
+   "a": "Hamza Abdul Jabbar",
+   "date": "2026-11-30",
+   "url": "https://lnkd.in/p/d_84Hp7e",
+   "added": "2026-12-01",
+   "tags": [
+    "Claude",
+    "Electrical",
+    "MEP"
+   ]
+  },
+  {
+   "id": "7ca0a015",
+   "c": "ai",
+   "title": "Claude Code: جملة واحدة = 6 رسومات بيت",
+   "desc": "من وصف بيت طلع مسقط وقطاع وaxonometric ودراسة شمس محسوبة لخط عرض فالنسيا",
+   "title_en": "Claude Code: one sentence, six drawings",
+   "desc_en": "A house description becomes plan, section, axonometric and a real sun study for Valencia",
+   "a": "Alejandro Barceló",
+   "date": "2026-11-30",
+   "url": "https://lnkd.in/p/dEgA7-d3",
+   "added": "2026-12-01",
+   "tags": [
+    "Claude",
+    "Skills",
+    "Energy"
+   ]
+  },
+  {
+   "id": "c8ce0165",
+   "c": "addins",
+   "title": "Shuttering QTO: الشدة الخشبية من Revit",
+   "desc": "pyRevit add-in بيعمل الشدة كعناصر حقيقية بجدول حصر؛ شغل يوم بقى نص ساعة",
+   "title_en": "Shuttering QTO: formwork from Revit",
+   "desc_en": "A pyRevit add-in models formwork as real elements with a QTO schedule: a day to 30 min",
+   "a": "Mohamed Ghanem",
+   "date": "2026-11-30",
+   "url": "https://lnkd.in/p/dSUhQHFw",
+   "added": "2026-12-01",
+   "tags": [
+    "Revit",
+    "pyRevit",
+    "Quantity Takeoff",
+    "Structural"
+   ]
+  },
+  {
+   "id": "226fa07b",
+   "c": "opensource",
+   "title": "6 IFC viewers مفتوحة المصدر: مقارنة",
+   "desc": "مقارنة That Open وIFClite وxeokit وBonsai وغيرهم بالـ licence وطريقة النشر",
+   "title_en": "6 open-source IFC viewers compared",
+   "desc_en": "That Open, IFClite, xeokit, Bonsai and more compared by licence and deployment",
+   "a": "Osama Ata",
+   "date": "2026-11-30",
+   "url": "https://lnkd.in/p/dBeG4rHv",
+   "added": "2026-12-01",
+   "tags": [
+    "IFC",
+    "Open Source",
+    "That Open",
+    "Bonsai"
+   ]
+  },
+  {
+   "id": "c44bb4c8",
+   "c": "addins",
+   "title": "Curtain Wall: الواجهة من خطوط CAD",
+   "desc": "بيقرأ layers الـ wireframe ويبني mullions وtransoms ومقاسات الزجاج وcutting list في ثواني",
+   "title_en": "Curtain wall: elevation from CAD lines",
+   "desc_en": "Reads wireframe layers to build mullions, transoms, glass sizes and a cutting list in seconds",
+   "a": "Shaban Mahmoud",
+   "date": "2026-12-01",
+   "url": "https://lnkd.in/p/dvFW3sFN",
+   "added": "2026-12-01",
+   "tags": [
+    "Rhino",
+    "Grasshopper",
+    "Automation",
+    "Shop Drawings"
+   ]
+  },
+  {
+   "id": "0b9e3bc3",
+   "c": "courses",
+   "title": "LRA AI-lab: Claude Code لـ Revit",
+   "desc": "كورس Claude Code لأتمتة Revit مفتوح لحد الجمعة، ومعاه نصيحة إزاي تحافظ على الـ context",
+   "title_en": "LRA AI-lab: Claude Code for Revit",
+   "desc_en": "Claude Code for Revit automation course open until Friday, plus a context-window tip",
+   "a": "Erik Frits",
+   "date": "2026-12-01",
+   "url": "https://lnkd.in/p/dyq9YKdY",
+   "added": "2026-12-01",
+   "tags": [
+    "Claude",
+    "Revit",
+    "Coding"
+   ]
+  },
+  {
+   "id": "f1049994",
+   "c": "mcp",
+   "title": "rvt-mcp: ربط Claude بالريفيت",
+   "desc": "فيديو خطوة بخطوة لتوصيل Claude بـ Revit عن طريق MCP والأكواد في الكومنتات",
+   "title_en": "rvt-mcp: connecting Claude to Revit",
+   "desc_en": "Step-by-step video linking Claude to Revit through MCP, with the commands in comments",
+   "a": "Ahmed Erfan",
+   "date": "2026-11-30",
+   "url": "https://lnkd.in/p/d-3isD-V",
+   "added": "2026-12-01",
+   "tags": [
+    "Revit",
+    "Claude",
+    "MCP"
+   ],
+   "link": "https://github.com/bimwright/rvt-mcp",
+   "linkLabel": "GitHub"
+  },
+  {
+   "id": "a5af32a2",
+   "c": "addins",
+   "title": "TA Roads Planner: الطرق من 17 centerline",
+   "desc": "في Civil 3D بيبني الحارات والتقاطعات والعلامات والمساحات: 37 تقاطع و332 لافتة في دقايق",
+   "title_en": "TA Roads Planner: roads from centerlines",
+   "desc_en": "In Civil 3D it builds lanes, junctions, markings and areas: 37 junctions, 332 signs",
+   "a": "Tarek Ahmed",
+   "date": "2026-11-30",
+   "url": "https://lnkd.in/p/dtMFAsh8",
+   "added": "2026-12-01",
+   "tags": [
+    "Civil 3D",
+    "Infrastructure",
+    "Automation"
+   ]
+  },
+  {
+   "id": "6bc6296a",
+   "c": "mcp",
+   "title": "Revit Operator: AI بينفّذ الـ redlines",
+   "desc": "مساعد AI جوه Revit بياخد PDF عليه redlines ويعدّل الشيتات والجداول، والـ core مفتوح",
+   "title_en": "Revit Operator: AI that fixes redlines",
+   "desc_en": "An AI assistant in Revit reads marked-up PDFs and edits sheets and schedules; open core",
+   "a": "Eli Powell",
+   "date": "2026-11-30",
+   "url": "https://lnkd.in/p/d4wgYmSt",
+   "added": "2026-12-01",
+   "tags": [
+    "Revit",
+    "AI Agents",
+    "Open Source"
+   ],
+   "link": "https://github.com/epowell40/revit-operator",
+   "linkLabel": "GitHub"
+  },
+  {
+   "id": "64c10cfa",
+   "c": "ideas",
+   "title": "Agent Manager: الدور بعد الـ BIM Manager",
+   "desc": "حد مسؤول يشغّل AI agents على بيانات المشروع ويربط الموديل والإيميلات والمحاضر",
+   "title_en": "Agent Manager: the role after BIM Manager",
+   "desc_en": "Someone who puts AI agents to work on project data and ties model, emails and minutes",
+   "a": "Salman Pey",
+   "date": "2026-11-30",
+   "url": "https://lnkd.in/p/df3jjPsY",
+   "added": "2026-12-01",
+   "tags": [
+    "AI Agents",
+    "Strategy",
+    "Careers"
+   ]
+  },
+  {
+   "id": "e89273e2",
+   "c": "addins",
+   "title": "BIMATION: حسابات الكهربا مع Revit",
+   "desc": "منصة مربوطة بـ Revit للـ Voltage Drop والـ Short Circuit واختيار الكابلات حسب BS 7671",
+   "title_en": "BIMATION: electrical design with Revit",
+   "desc_en": "A Revit-linked platform for voltage drop, short circuit and cable sizing to BS 7671",
+   "a": "Mohamed Enany",
+   "date": "2026-12-01",
+   "url": "https://lnkd.in/p/d7EKVwRe",
+   "added": "2026-12-01",
+   "tags": [
+    "Revit",
+    "Electrical",
+    "MEP",
+    "Web App"
+   ],
+   "link": "https://bimation.com",
+   "linkLabel": "الموقع"
+  },
+  {
+   "id": "6d537fae",
+   "c": "ai",
+   "title": "4D لبرج في 20 دقيقة",
+   "desc": "أداة bespoke ربطت موديل 3D وجدول زمني وطلّعت فيلم 4D لبرج في لندن في 20 دقيقة",
+   "title_en": "4D for a tower in 20 minutes",
+   "desc_en": "A bespoke tool linked the 3D model and schedule into a 4D film of a London tower in 20 min",
+   "a": "Lynton Sutton",
+   "date": "2026-11-30",
+   "url": "https://lnkd.in/p/dBM8BSaf",
+   "added": "2026-12-01",
+   "tags": [
+    "4D",
+    "AI Agents",
+    "Visualization"
+   ]
+  },
+  {
+   "id": "f7fa2b56",
+   "c": "ai",
+   "title": "AWP + AI Agent على موديل مصفاة",
+   "desc": "ربط الموديل والـ CDE والجدول والتكلفة والـ work packages وتسأل الـ agent فين التأخير",
+   "title_en": "AWP + AI agent on a refinery model",
+   "desc_en": "Model, CDE, schedule, cost and work packages linked; ask the agent where you are behind",
+   "a": "Luis Armando Hernández",
+   "date": "2026-11-30",
+   "url": "https://lnkd.in/p/duCnABuZ",
+   "added": "2026-12-01",
+   "tags": [
+    "AI Agents",
+    "Project Management",
+    "Dashboard"
+   ]
+  },
+  {
+   "id": "3ddb0c0c",
+   "c": "addins",
+   "title": "Rebar Wizard: تسليح Revit بـ Claude",
+   "desc": "plugin اتعمل بـ Claude بيطبّق SNI ويعمل التسليح في 5 دقايق بدل ساعة",
+   "title_en": "Rebar Wizard: Revit rebar via Claude",
+   "desc_en": "A Claude-built plugin applies SNI and lays out rebar in 5 minutes instead of an hour",
+   "a": "Ahmad Fauzi Faizal",
+   "date": "2026-11-30",
+   "url": "https://lnkd.in/p/dU8yHqCV",
+   "added": "2026-12-01",
+   "tags": [
+    "Revit",
+    "Claude",
+    "Structural",
+    "Revit API"
+   ]
+  },
+  {
+   "id": "5045b068",
+   "c": "addins",
+   "title": "Flash Reinforcement: Excel لـ AutoCAD",
+   "desc": "بيرسم ويسلّح كل كمرات البلان مرة واحدة من جداول Excel ويطلّع الـ BBS",
+   "title_en": "Flash Reinforcement: Excel to AutoCAD",
+   "desc_en": "Draws and reinforces every beam on a plan at once from Excel tables, with BBS",
+   "a": "Bassem Shalaby",
+   "date": "2026-11-30",
+   "url": "https://lnkd.in/p/dnsiZU7N",
+   "added": "2026-12-01",
+   "tags": [
+    "AutoCAD",
+    "Excel",
+    "Structural",
+    "Shop Drawings"
+   ],
+   "link": "https://github.com/bassemShalaby98/flash-license/releases/latest/download/Flash_Reinforcement_Setup.zip",
+   "linkLabel": "GitHub"
+  },
+  {
+   "id": "ff1ab6ef",
+   "c": "addins",
+   "title": "Dynamo: إعادة تسمية Layouts في Civil 3D",
+   "desc": "Dynamo workflow بيعيد تسمية 100+ layout بالترتيب ومن غير تعارض أسماء بضغطة",
+   "title_en": "Dynamo: bulk layout renaming in Civil 3D",
+   "desc_en": "A Dynamo workflow renames 100+ layouts in tab order without name conflicts",
+   "a": "Mohd Kashif",
+   "date": "2026-11-30",
+   "url": "https://lnkd.in/p/dEauEStK",
+   "added": "2026-12-01",
+   "tags": [
+    "Dynamo",
+    "Civil 3D",
+    "Batch Export",
+    "Automation"
+   ]
+  },
+  {
+   "id": "baec3388",
+   "c": "ai",
+   "title": "P7: جدول زمني بتكلّمه بالعربي",
+   "desc": "برنامج جدولة أونلاين فيه مساعد AI بيعدّل الأنشطة ويقولك ليه المشروع متأخر",
+   "title_en": "P7: a schedule you talk to",
+   "desc_en": "Online scheduling with an AI assistant that edits activities and explains delays",
+   "a": "Mahmoud Janem",
+   "date": "2026-12-01",
+   "url": "https://lnkd.in/p/dQT4KJiz",
+   "added": "2026-12-01",
+   "tags": [
+    "Project Management",
+    "AI Agents",
+    "Web App"
+   ]
+  },
+  {
+   "id": "18f0171d",
+   "c": "addins",
+   "title": "Planner: Site Analysis مربوط بـ Revit",
+   "desc": "أداة لتحليل الموقع في مرحلة الـ feasibility من open data ومربوطة بـ Revit وAutoCAD",
+   "title_en": "Planner: site analysis linked to Revit",
+   "desc_en": "A feasibility site-analysis tool on open data, linked to Revit and AutoCAD",
+   "a": "Khai Tran",
+   "date": "2026-11-30",
+   "url": "https://lnkd.in/p/dKDqcpdF",
+   "added": "2026-12-01",
+   "tags": [
+    "Revit",
+    "AutoCAD",
+    "GIS",
+    "Energy"
+   ]
+  },
+  {
+   "id": "5fa67064",
+   "c": "addins",
+   "title": "Drafting Standard QC جوه Revit",
+   "desc": "أداة بتراجع الشيتات على الـ standard جوه Revit من غير ما ترفعها لأي AI",
+   "title_en": "Drafting Standard QC inside Revit",
+   "desc_en": "Checks sheets against your drafting standard inside Revit, no upload to any AI",
+   "a": "Tram Nguyen Duc",
+   "date": "2026-11-30",
+   "url": "https://lnkd.in/p/da3R5CN6",
+   "added": "2026-12-01",
+   "tags": [
+    "Revit",
+    "QA/QC",
+    "Sheets",
+    "Claude"
+   ]
+  },
+  {
+   "id": "b7f70b3d",
+   "c": "mcp",
+   "title": "Esri MCP: تجربة على ArcGIS Pro",
+   "desc": "102 MCP call على شبكة مياه حقيقية: إيه اللي اشتغل وإيه لأ في ArcGIS Pro",
+   "title_en": "Esri MCP: tested in ArcGIS Pro",
+   "desc_en": "102 MCP calls on a real water network: what worked and what didn't in ArcGIS Pro",
+   "a": "Ahmed Mahmoud",
+   "date": "2026-11-30",
+   "url": "https://lnkd.in/p/dxKs_FHf",
+   "added": "2026-12-01",
+   "tags": [
+    "MCP",
+    "GIS",
+    "Infrastructure"
+   ]
+  },
+  {
+   "id": "e1ce52a4",
+   "c": "opensource",
+   "title": "DynLex: لغة برمجة بالإنجليزي العادي",
+   "desc": "لغة مفتوحة بسرعة C++ واتكتب بيها Open BIM Studio في 246 ألف سطر",
+   "title_en": "DynLex: programming in plain English",
+   "desc_en": "An open language as fast as C++; Open BIM Studio is 246,000 lines written in it",
+   "a": "OpenAEC Foundation",
+   "date": "2026-11-30",
+   "url": "https://lnkd.in/p/dHXbfPCQ",
+   "added": "2026-12-01",
+   "tags": [
+    "Open Source",
+    "Coding",
+    "Free"
+   ],
+   "link": "https://www.dynlex.com",
+   "linkLabel": "الموقع"
+  },
+  {
+   "id": "f14737e0",
+   "c": "addins",
+   "title": "MyTools: 16 أداة pyRevit بـ Claude",
+   "desc": "أبعاد وspot levels وExcel وPCC والعزل تحت القواعد كعناصر حقيقية لـ Revit 2025",
+   "title_en": "MyTools: 16 pyRevit tools with Claude",
+   "desc_en": "Dimensions, spot levels, Excel round-trip, PCC and waterproofing for Revit 2025",
+   "a": "Varun Ramachandran P.H.",
+   "date": "2026-11-30",
+   "url": "https://lnkd.in/p/daAfHbKf",
+   "added": "2026-12-01",
+   "tags": [
+    "pyRevit",
+    "Revit",
+    "Claude",
+    "Annotation"
+   ]
+  },
+  {
+   "id": "8dad18ee",
+   "c": "tools",
+   "title": "تكلفة المنصة لحظياً وأنت بتلف المبنى",
+   "desc": "حرّك المبنى على الأرض يحسب الحفر والردم والحوائط والأساس والتكلفة لحظياً",
+   "title_en": "Live site cost as you rotate a building",
+   "desc_en": "Move a building on terrain to get cut, fill, retaining walls, foundations and cost live",
+   "a": "David Beltrán",
+   "date": "2026-11-30",
+   "url": "https://lnkd.in/p/d7wWdauk",
+   "added": "2026-12-01",
+   "tags": [
+    "Web App",
+    "Cost Control",
+    "Construction"
+   ]
+  },
+  {
+   "id": "6a59f8fb",
+   "c": "tools",
+   "title": "Dalux: بيانات الموقع للموديل أوتوماتيك",
+   "desc": "بيحوّل بيانات الفورمز لملفات bdfx ويعمل Dalux Sync عشان التقدم يبان في الموديل",
+   "title_en": "Dalux: site data into the model",
+   "desc_en": "Turns form data into bdfx files and triggers Dalux Sync to show progress in 3D",
+   "a": "Sylvain Lemasson",
+   "date": "2026-11-30",
+   "url": "https://lnkd.in/p/d3u8S467",
+   "added": "2026-12-01",
+   "tags": [
+    "Automation",
+    "QA/QC",
+    "Construction"
+   ]
+  },
+  {
+   "id": "06890a35",
+   "c": "mcp",
+   "title": "MCP + ChatGPT: موديل Revit كامل من survey",
+   "desc": "موديل وdocumentation وشيتات اتعملوا كلهم بأوامر لـ ChatGPT عن طريق MCP",
+   "title_en": "MCP + ChatGPT: full Revit model",
+   "desc_en": "Model, documentation and sheets all made through ChatGPT instructions over MCP",
+   "a": "Osura Vithanage",
+   "date": "2026-11-30",
+   "url": "https://lnkd.in/p/dxi38b8f",
+   "added": "2026-12-01",
+   "tags": [
+    "MCP",
+    "ChatGPT",
+    "Revit"
+   ]
+  },
+  {
+   "id": "21390335",
+   "c": "mcp",
+   "title": "pyRevit MCP Installer: Claude بضغطة",
+   "desc": "installer واحد بيظبط pyRevit وPython وconfig لـ Claude Desktop وClaude Code أوفلاين",
+   "title_en": "pyRevit MCP Installer: one click",
+   "desc_en": "One offline installer sets up pyRevit, Python and config for Claude Desktop and Code",
+   "a": "Kyaw Tay Zar Moe",
+   "date": "2026-11-30",
+   "url": "https://lnkd.in/p/d35--c9H",
+   "added": "2026-12-01",
+   "tags": [
+    "pyRevit",
+    "MCP",
+    "Claude",
+    "Free"
+   ],
+   "link": "https://github.com/Neo007-Black/pyrevit-mcp-installer",
+   "linkLabel": "GitHub"
+  },
+  {
+   "id": "53a2055d",
+   "c": "addins",
+   "title": "Model Changes: تتبع تعديلات الموديل",
+   "desc": "بيتابع العناصر المضافة والممسوحة والمتحركة ومين عدّلها، مع تقارير Excel بالأدوار",
+   "title_en": "Model Changes: track model edits",
+   "desc_en": "Tracks added, deleted and moved elements and who changed them, with Excel reports",
+   "a": "Mostafa Ahmed Razak",
+   "date": "2026-11-30",
+   "url": "https://lnkd.in/p/d9FjaPME",
+   "added": "2026-12-01",
+   "tags": [
+    "Revit",
+    "Coordination",
+    "QA/QC"
+   ]
+  },
+  {
+   "id": "699b55fb",
+   "c": "ideas",
+   "title": "Tekla: الأتمتة بقت أسهل بـ AI",
+   "desc": "بـ Tekla Open API والـ AI، portal frame كان ساعة بقى أقل من 5 دقايق",
+   "title_en": "Tekla: automation got easier with AI",
+   "desc_en": "With the Tekla Open API and AI, a one-hour portal frame now takes under 5 minutes",
+   "a": "Celfrey Salamanes",
+   "date": "2026-11-30",
+   "url": "https://lnkd.in/p/dM7riYz8",
+   "added": "2026-12-01",
+   "tags": [
+    "Tekla",
+    "Coding",
+    "Automation"
+   ]
+  },
+  {
+   "id": "cc0c1c23",
+   "c": "mcp",
+   "title": "IDEA StatiCa: agent skills مفتوحة",
+   "desc": "وصف الوصلة الحديد بالكلام والـ agent يبنيها ويحسبها، مع Claude Code وCursor وCodex",
+   "title_en": "IDEA StatiCa: open-source agent skills",
+   "desc_en": "Describe a steel connection in words; the agent builds and checks it, with Claude Code",
+   "a": "Dominik Barič",
+   "date": "2026-11-30",
+   "url": "https://lnkd.in/p/dD2WMz-6",
+   "added": "2026-12-01",
+   "tags": [
+    "Skills",
+    "Structural",
+    "Claude",
+    "Open Source"
+   ],
+   "link": "https://github.com/idea-statica/agent-skills",
+   "linkLabel": "GitHub"
+  },
+  {
+   "id": "859fa4be",
+   "c": "ai",
+   "title": "Claude Code: حصر وتسعير من DWG",
+   "desc": "بيقرأ مسقط AutoCAD ويطلع المساحات والأبواب والبرايز ويحوّلها لبنود مقايسة",
+   "title_en": "Claude Code: takeoff and quote from DWG",
+   "desc_en": "Reads an AutoCAD plan for areas, doors and sockets, then turns them into quote lines",
+   "a": "Ugo Sartini",
+   "date": "2026-12-01",
+   "url": "https://lnkd.in/p/dTvxk-Ym",
+   "added": "2026-12-01",
+   "tags": [
+    "Claude",
+    "AutoCAD",
+    "Quantity Takeoff"
+   ]
+  },
+  {
+   "id": "97fa8e3e",
+   "c": "addins",
+   "title": "ABDO TOOLS: Clash Manager جوه Revit",
+   "desc": "فحص تعارضات حقيقي مع اللينكات ولوحة KPI و3D review من غير Navisworks",
+   "title_en": "ABDO TOOLS: Clash Manager inside Revit",
+   "desc_en": "Real solid clash checks against links, KPI board and 3D review without Navisworks",
+   "a": "Abdelfattah Medhat",
+   "date": "2026-12-01",
+   "url": "https://lnkd.in/p/d5rmRSpK",
+   "added": "2026-12-01",
+   "tags": [
+    "Revit",
+    "Clash Detection",
+    "Coordination"
+   ],
+   "link": "https://drive.google.com/file/d/1Hi2FstCPMZJSEefXdaNCwy8u__0xEwR6/view",
+   "linkLabel": "Drive"
   }
  ],
  "note": "المصدر: بوستات الـ 1st connections في بحث LinkedIn، وكل اللي بيظهر في الـ Feed (2nd degree والصفحات والـ reposts). التاريخ تقريبي حسب عمر البوست وقت المسح."
