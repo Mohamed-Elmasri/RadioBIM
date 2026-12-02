@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "sections": [
   {
    "id": "ai",
@@ -12475,6 +12475,386 @@
    ],
    "link": "https://drive.google.com/file/d/1Hi2FstCPMZJSEefXdaNCwy8u__0xEwR6/view",
    "linkLabel": "Drive"
+  },
+  {
+   "id": "45550b41",
+   "c": "addins",
+   "title": "A.E_Strux: Lap Split للحديد في Revit",
+   "desc": "add-in اتعمل بـ Claude بيقسم سيخ 17.7 م لقطع 12 م بـ lap 1350 وتاج ومسافات تلقائي",
+   "title_en": "A.E_Strux: rebar lap splits in Revit",
+   "desc_en": "Claude-built add-in splits a 17.7 m bar into 12 m stock with laps, tags and dims",
+   "a": "Abdelrhman Elgammal",
+   "date": "2026-12-02",
+   "url": "https://lnkd.in/p/duPZxZCt",
+   "added": "2026-12-02",
+   "tags": [
+    "Revit",
+    "Revit API",
+    "Claude",
+    "Structural",
+    "Automation"
+   ]
+  },
+  {
+   "id": "3f3bbfd4",
+   "c": "mcp",
+   "title": "Claude + AutoCAD MCP: لوحة بالكلام",
+   "desc": "رسم لوحة كاملة في AutoCAD من Claude عن طريق MCP، ومعاه شرح فيديو للربط",
+   "title_en": "Claude + AutoCAD MCP: drawing by chat",
+   "desc_en": "Drew a full AutoCAD sheet from Claude via MCP, with a video on how to connect it",
+   "a": "Ali Al Duwaiki",
+   "date": "2026-12-01",
+   "url": "https://lnkd.in/p/dR7gxR4k",
+   "added": "2026-12-02",
+   "tags": [
+    "AutoCAD",
+    "Claude",
+    "MCP",
+    "Civil 3D"
+   ],
+   "link": "https://www.youtube.com/watch?v=qTp7f1vFQyY",
+   "linkLabel": "YouTube"
+  },
+  {
+   "id": "11a63f0d",
+   "c": "mcp",
+   "title": "DIALux evo MCP: كلّم موديل الإضاءة",
+   "desc": "MCP server بيربط الـ AI بـ DIALux evo 14 فيقرا الأدوار والفراغات والكشافات في ثواني",
+   "title_en": "DIALux evo MCP: talk to the lighting model",
+   "desc_en": "An MCP server links AI to DIALux evo 14 to read floors, rooms and luminaires in seconds",
+   "a": "David Martínez Contreras",
+   "date": "2026-12-01",
+   "url": "https://lnkd.in/p/dMCeST93",
+   "added": "2026-12-02",
+   "tags": [
+    "MCP",
+    "Electrical",
+    "AI Agents",
+    "QA/QC"
+   ]
+  },
+  {
+   "id": "11b0ac25",
+   "c": "addins",
+   "title": "BIMNEXUS: 24 أداة Revit في tab واحد",
+   "desc": "add-in لـ Revit 2023-2027 فيه Auto Tag و\"ليه العنصر مخفي؟\" وMCP لـ Claude وCodex",
+   "title_en": "BIMNEXUS: 24 Revit tools on one tab",
+   "desc_en": "Revit 2023-2027 add-in with Auto Tag, a 'why hidden?' check and an MCP for Claude/Codex",
+   "a": "Sathish kumar Murugesan",
+   "date": "2026-12-01",
+   "url": "https://lnkd.in/p/dMBUpBB9",
+   "added": "2026-12-02",
+   "tags": [
+    "Revit",
+    "MCP",
+    "Annotation",
+    "Free"
+   ],
+   "link": "https://github.com/sathihs0023-cloud/bimnexus-revit/releases/latest",
+   "linkLabel": "GitHub"
+  },
+  {
+   "id": "8afb9bd9",
+   "c": "ai",
+   "title": "Opus 5.5: تقرير التقدم لفيلم 40 ثانية",
+   "desc": "حوّل 3 تقارير تقدم لـ time-lapse للمبنى والفلوس والـ variations في نفس الكادر",
+   "title_en": "Opus 5.5: progress report as a 40s film",
+   "desc_en": "Turned 3 progress reports into a build time-lapse with costs and variations in frame",
+   "a": "Chiang Ning (ARBV, PMP)",
+   "date": "2026-12-02",
+   "url": "https://lnkd.in/p/d4XrC8fA",
+   "added": "2026-12-02",
+   "tags": [
+    "Claude",
+    "Visualization",
+    "Video",
+    "Project Management"
+   ]
+  },
+  {
+   "id": "34994eb3",
+   "c": "mcp",
+   "title": "Civil 3D MCP: Claude بيراجع الـ grading",
+   "desc": "ظبط civil3d-mcp مفتوح المصدر على Civil 3D 2027 وزود أدوات فحص الميول والـ cut/fill",
+   "title_en": "Civil 3D MCP: Claude checks grading",
+   "desc_en": "Adapted open-source civil3d-mcp to Civil 3D 2027 and added slope and cut/fill QA tools",
+   "a": "Lucas Reyna",
+   "date": "2026-12-01",
+   "url": "https://lnkd.in/p/drydqTGq",
+   "added": "2026-12-02",
+   "tags": [
+    "Civil 3D",
+    "Claude",
+    "MCP",
+    "QA/QC",
+    "Open Source"
+   ],
+   "link": "https://claude.ai/artifact/BfG8X9vFXMVHBYngU9WqNB",
+   "linkLabel": "الموقع"
+  },
+  {
+   "id": "d75440ce",
+   "c": "addins",
+   "title": "Sprinkler Auto Connect على متجر Autodesk",
+   "desc": "بيوصّل الرشاشات بالمواسير الفرعية أوتوماتيك في Revit 2024-2027، ونزل على المتجر",
+   "title_en": "Sprinkler Auto Connect on Autodesk store",
+   "desc_en": "Auto-connects sprinklers to branch pipes in Revit 2024-2027, now on the Marketplace",
+   "a": "Omar Yousry Saleh",
+   "date": "2026-12-02",
+   "url": "https://lnkd.in/p/dGiAcw5e",
+   "added": "2026-12-02",
+   "tags": [
+    "Revit",
+    "MEP",
+    "Automation"
+   ],
+   "link": "https://marketplace.autodesk.com/apps/fd3de947-a6c8-4422-9622-55f1c61bb788",
+   "linkLabel": "App Store"
+  },
+  {
+   "id": "a4e599ac",
+   "c": "addins",
+   "title": "Echea: محاكاة الصوت جوه Revit",
+   "desc": "add-in بيتتبع الصوت في الغرف من الموديل ويطلع STI وT30 وC80 لكل كرسي، كله local",
+   "title_en": "Echea: room acoustics inside Revit",
+   "desc_en": "Add-in traces sound through Revit rooms and reports STI, T30, C80 per seat, all local",
+   "a": "Jerrold Stevens",
+   "date": "2026-12-01",
+   "url": "https://lnkd.in/p/d2tseHQK",
+   "added": "2026-12-02",
+   "tags": [
+    "Revit",
+    "Visualization",
+    "Families"
+   ],
+   "link": "https://bimacoustics.net",
+   "linkLabel": "الموقع"
+  },
+  {
+   "id": "9b324b9e",
+   "c": "opensource",
+   "title": "Detail-Twin: كل تفصيلة 2D بـ 3D حي",
+   "desc": "أداة مفتوحة بتحط viewer 3D جنب كل تفصيلة إنشائية وتقيس الـ clearances والتعارضات",
+   "title_en": "Detail-Twin: a live 3D view per detail",
+   "desc_en": "Free open-source tool pairs each structural 2D detail with a 3D viewer and clash checks",
+   "a": "Devansh Patel",
+   "date": "2026-12-01",
+   "url": "https://lnkd.in/p/dXNDp94V",
+   "added": "2026-12-02",
+   "tags": [
+    "Open Source",
+    "Structural",
+    "Shop Drawings",
+    "Web App",
+    "Free"
+   ],
+   "link": "https://dp8l.github.io/detail-twin",
+   "linkLabel": "الموقع"
+  },
+  {
+   "id": "83161352",
+   "c": "opensource",
+   "title": "ManageBIM: بديل Navisworks بـ Rust",
+   "desc": "viewer وcoordination مفتوح المصدر اتكتب بـ Rust ومعاه AI، خفيف وسريع",
+   "title_en": "ManageBIM: a Rust take on Navisworks",
+   "desc_en": "Open-source viewer and coordination app written in Rust with AI built in, fast and light",
+   "a": "Florin Rotaru",
+   "date": "2026-12-01",
+   "url": "https://lnkd.in/p/dz5sY7us",
+   "added": "2026-12-02",
+   "tags": [
+    "Open Source",
+    "Navisworks",
+    "Coordination",
+    "IFC",
+    "Coding"
+   ],
+   "link": "https://github.com/Latinu2020/ManageBIM",
+   "linkLabel": "GitHub"
+  },
+  {
+   "id": "c8658d2d",
+   "c": "tools",
+   "title": "KPin: الـ SPI على الـ desktop",
+   "desc": "widget شفاف بيثبت أرقام P6 زي الـ SPI قدامك بدل ما تفتح البرنامج كل مرة، وهيبقى مجاني",
+   "title_en": "KPin: your SPI pinned on the desktop",
+   "desc_en": "A see-through widget keeps P6 numbers like SPI on screen; the author plans it free",
+   "a": "Jehanzaib Rana, PMP",
+   "date": "2026-12-01",
+   "url": "https://lnkd.in/p/dYb669mt",
+   "added": "2026-12-02",
+   "tags": [
+    "Primavera P6",
+    "EVM",
+    "Project Management",
+    "Free"
+   ]
+  },
+  {
+   "id": "5b686c5f",
+   "c": "addins",
+   "title": "Civil 3D: كل الـ corridors في تشغيلة",
+   "desc": "أداة بتعمل corridors كتير في Civil 3D مرة واحدة بدل ما تتعمل واحدة واحدة",
+   "title_en": "Civil 3D: all corridors in one run",
+   "desc_en": "A tool that creates many Civil 3D corridors in one run instead of one by one",
+   "a": "Karim Essam",
+   "date": "2026-12-01",
+   "url": "https://lnkd.in/p/deMQZXAN",
+   "added": "2026-12-02",
+   "tags": [
+    "Civil 3D",
+    "Infrastructure",
+    "Automation"
+   ]
+  },
+  {
+   "id": "fa7f6ee9",
+   "c": "addins",
+   "title": "BOMAT: تسليح مبنى كامل في 7 دقايق",
+   "desc": "plugin لـ Revit سلّح 33 pilecap و151 عمود و110 كمرة وبلاطات مع حصر الحديد",
+   "title_en": "BOMAT: full building rebar in 7 minutes",
+   "desc_en": "Revit plugin rebared 33 pile caps, 151 columns, 110 beams and slabs, with rebar takeoff",
+   "a": "Maghfur Rozak",
+   "date": "2026-12-01",
+   "url": "https://lnkd.in/p/dxEJBsZX",
+   "added": "2026-12-02",
+   "tags": [
+    "Revit",
+    "pyRevit",
+    "Structural",
+    "Quantity Takeoff"
+   ]
+  },
+  {
+   "id": "780dc9c3",
+   "c": "ai",
+   "title": "CCP Quiz: مذاكرة الشهادة بـ Claude",
+   "desc": "تطبيق اتعمل بـ Claude فيه أسئلة CCP بصفحة الإجابة وسكور ووقت لكل chapter",
+   "title_en": "CCP Quiz: exam prep built with Claude",
+   "desc_en": "Claude-built quiz app for the CCP exam with answer pages, scores and timing per chapter",
+   "a": "Mohamed Rashad",
+   "date": "2026-12-02",
+   "url": "https://lnkd.in/p/dWT5zjg2",
+   "added": "2026-12-02",
+   "tags": [
+    "Claude",
+    "Cost Control",
+    "Web App",
+    "Free"
+   ],
+   "link": "https://claude.ai/artifact/GGrNWtLuSKHa3FWMtv2mec",
+   "linkLabel": "الموقع"
+  },
+  {
+   "id": "cd856d07",
+   "c": "mcp",
+   "title": "MCP: الـ AI يفتح الموديل بنفسه",
+   "desc": "ليه MCP بيخلّي الـ AI يقرا موديل Revit ويتعلم معايير المكتب بدل ما تشرحله كل مرة",
+   "title_en": "MCP: AI opens the model itself",
+   "desc_en": "Why MCP lets AI read the Revit model and learn office standards instead of being told",
+   "a": "Hanine S.",
+   "date": "2026-12-01",
+   "url": "https://lnkd.in/p/dHFUQeMU",
+   "added": "2026-12-02",
+   "tags": [
+    "MCP",
+    "Revit",
+    "Claude",
+    "Strategy"
+   ]
+  },
+  {
+   "id": "ae6d5fd9",
+   "c": "mcp",
+   "title": "MicroStation MCP: نحو OpenFlows",
+   "desc": "MCP في MicroStation 2026.2 مع Claude، وفكرة agent واحد يراجع شبكات المياه والصرف",
+   "title_en": "MicroStation MCP: toward OpenFlows",
+   "desc_en": "MCP in MicroStation 2026.2 with Claude, and one agent reviewing water and sewer models",
+   "a": "Mahmoud Gadelmawla",
+   "date": "2026-12-01",
+   "url": "https://lnkd.in/p/dkA8gUyX",
+   "added": "2026-12-02",
+   "tags": [
+    "MicroStation",
+    "MCP",
+    "Bentley",
+    "Infrastructure"
+   ]
+  },
+  {
+   "id": "08274684",
+   "c": "addins",
+   "title": "DynaForms: نوافذ اختيار لسكريبتات Dynamo",
+   "desc": "package بيضيف dropdown واختيار متعدد لسكريبتات Dynamo بدل تعديل الـ nodes يدوي",
+   "title_en": "DynaForms: input forms for Dynamo",
+   "desc_en": "A package adds dropdown and multi-select forms to Dynamo scripts instead of node edits",
+   "a": "Abid Sarfraz Khan",
+   "date": "2026-12-01",
+   "url": "https://lnkd.in/p/dSjpwcd5",
+   "added": "2026-12-02",
+   "tags": [
+    "Dynamo",
+    "Civil 3D",
+    "Automation"
+   ],
+   "link": "https://www.youtube.com/watch?v=B5Z1LU1SUiI",
+   "linkLabel": "YouTube"
+  },
+  {
+   "id": "1e8aa75b",
+   "c": "opensource",
+   "title": "IFC Georeferencer: موقع حقيقي للـ IFC",
+   "desc": "web app مجاني مفتوح من buildingSMART Nederland بيضيف ويراجع الـ georeferencing للـ IFC",
+   "title_en": "IFC Georeferencer: real location for IFC",
+   "desc_en": "Free open-source buildingSMART NL web app to add and check IFC georeferencing",
+   "a": "Tomas Polak",
+   "date": "2026-12-01",
+   "url": "https://lnkd.in/p/df9M2Ehy",
+   "added": "2026-12-02",
+   "tags": [
+    "IFC",
+    "Open Source",
+    "GIS",
+    "Free",
+    "Web App"
+   ],
+   "link": "https://youtu.be/5ur8mRrfgY0",
+   "linkLabel": "YouTube"
+  },
+  {
+   "id": "147938d5",
+   "c": "addins",
+   "title": "Facade Automation: قبة زجاج من 4 أرقام",
+   "desc": "نصف قطر وارتفاع وتقسيمات، والقبة تتبني بالـ mullions والزجاج والرسومات وقائمة القص",
+   "title_en": "Facade Automation: dome from 4 inputs",
+   "desc_en": "Radii, height and divisions rebuild mullions, glass, drawings and cut list for a dome",
+   "a": "Shaban Mahmoud",
+   "date": "2026-12-02",
+   "url": "https://lnkd.in/p/dcmj9x96",
+   "added": "2026-12-02",
+   "tags": [
+    "Computational Design",
+    "Automation",
+    "Shop Drawings"
+   ]
+  },
+  {
+   "id": "46f2fa77",
+   "c": "ideas",
+   "title": "AI في AEC: 3 أماكن بيكسب فيها فعلًا",
+   "desc": "الـ AI بيفيد في قراية الموجود من PDF وscan، والمراجعة بدل الرسم، والشغل المتكرر",
+   "title_en": "AI in AEC: 3 places it pays off",
+   "desc_en": "AI helps most in reading existing PDFs and scans, checking not drawing, repeat work",
+   "a": "B Venkateswara Raja (BVR)",
+   "date": "2026-12-01",
+   "url": "https://lnkd.in/p/dbzzd6Ur",
+   "added": "2026-12-02",
+   "tags": [
+    "Strategy",
+    "Scan to BIM",
+    "QA/QC",
+    "Automation"
+   ]
   }
  ],
  "note": "المصدر: بوستات الـ 1st connections في بحث LinkedIn، وكل اللي بيظهر في الـ Feed (2nd degree والصفحات والـ reposts). التاريخ تقريبي حسب عمر البوست وقت المسح."
