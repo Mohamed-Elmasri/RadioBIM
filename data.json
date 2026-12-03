@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "sections": [
   {
    "id": "ai",
@@ -12854,6 +12854,508 @@
     "Scan to BIM",
     "QA/QC",
     "Automation"
+   ]
+  },
+  {
+   "id": "aead21b1",
+   "c": "ai",
+   "title": "Chaseway: AI agents بتنسق الـ MEP",
+   "desc": "agents لكل تخصص بتمد الـ MEP على موديل 3D واحد وتحل الـ clashes وتراجع الكود، مجاني",
+   "title_en": "Chaseway: AI agents coordinate MEP",
+   "desc_en": "Trade agents route MEP on one 3D model, resolve clashes and check code; free to use",
+   "a": "Bret Jenny",
+   "date": "2026-11-27",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7532206544961118208",
+   "added": "2026-12-03",
+   "tags": [
+    "MEP",
+    "AI Agents",
+    "Clash Detection",
+    "IFC",
+    "Free"
+   ],
+   "link": "https://chaseway-production.up.railway.app/",
+   "linkLabel": "الموقع"
+  },
+  {
+   "id": "8065154c",
+   "c": "ai",
+   "title": "P6 Skill: شيت متابعة المتبقي للموقع",
+   "desc": "AI skill بتطلع من XER شيت Excel بالـ WBS والمتبقي وأعمدة فاضية لنسب الموقع الفعلية",
+   "title_en": "P6 Skill: remaining-work site sheet",
+   "desc_en": "AI skill builds an Excel sheet from XER with WBS, remaining work and blank site columns",
+   "a": "Abdulrahman Ahmed",
+   "date": "2026-12-03",
+   "url": "https://lnkd.in/p/dvDwDd-4",
+   "added": "2026-12-03",
+   "tags": [
+    "Primavera P6",
+    "Claude",
+    "Skills",
+    "Excel",
+    "Cost Control"
+   ]
+  },
+  {
+   "id": "a1d7e9cd",
+   "c": "ai",
+   "title": "Claude Opus 5.5: family مكتبة الملك فهد",
+   "desc": "عمل family معقدة لواجهة مكتبة الملك فهد بـ Claude من صور بس، في 3 ساعات على 3 مراحل",
+   "title_en": "Claude Opus 5.5: King Fahd Library family",
+   "desc_en": "Built a complex King Fahd Library facade family with Claude from photos in 3 hours, 3 stages",
+   "a": "Ibrahim Bader",
+   "date": "2026-12-03",
+   "url": "https://lnkd.in/p/dzYpJZR8",
+   "added": "2026-12-03",
+   "tags": [
+    "Claude",
+    "Revit",
+    "Families",
+    "Prompting"
+   ]
+  },
+  {
+   "id": "66c73151",
+   "c": "mcp",
+   "title": "CIVORA: AI assistant لـ Civil 3D",
+   "desc": "108 MCP tool و52 recipe جوه Civil 3D وAutoCAD: sample lines وsections وتصدير كميات Excel",
+   "title_en": "CIVORA: AI assistant for Civil 3D",
+   "desc_en": "108 MCP tools and 52 recipes in Civil 3D and AutoCAD: sections, profiles, Excel quantities",
+   "a": "Mohammed Ahmed Ibrahem Mohammed",
+   "date": "2026-12-03",
+   "url": "https://lnkd.in/p/d_xrunpn",
+   "added": "2026-12-03",
+   "tags": [
+    "Civil 3D",
+    "MCP",
+    "AutoCAD",
+    "Infrastructure",
+    "Excel"
+   ]
+  },
+  {
+   "id": "e1293e29",
+   "c": "ai",
+   "title": "Drafted AI: فيلا 2D و3D وBIM بالـ AI",
+   "desc": "شرح عربي لـ Drafted AI اللي بيصمم الفيلا ويطلع مخططات 2D و3D وموديل BIM",
+   "title_en": "Drafted AI: villa in 2D, 3D and BIM",
+   "desc_en": "Arabic walkthrough of Drafted AI designing a villa with 2D, 3D plans and a BIM model",
+   "a": "Omar Selim",
+   "date": "2026-12-02",
+   "url": "https://lnkd.in/p/dq7s_7bn",
+   "added": "2026-12-03",
+   "tags": [
+    "Gen AI",
+    "Visualization",
+    "BIM"
+   ],
+   "link": "https://www.youtube.com/watch?v=7dWcLlvaEyA",
+   "linkLabel": "YouTube"
+  },
+  {
+   "id": "a7e3639a",
+   "c": "courses",
+   "title": "AI + BIM: ويبينار كامل للمهندسين",
+   "desc": "تسجيل ويبينار عن AI في workflows الـ Revit والـ automation والمهارات المطلوبة، وكورس جاي",
+   "title_en": "AI + BIM: full engineers webinar",
+   "desc_en": "Webinar recording on AI in Revit workflows, automation and skills, plus an upcoming course",
+   "a": "Mohamad Jouma",
+   "date": "2026-12-02",
+   "url": "https://lnkd.in/p/du5XVC4q",
+   "added": "2026-12-03",
+   "tags": [
+    "Revit",
+    "Automation",
+    "Careers",
+    "Video"
+   ],
+   "link": "https://youtu.be/qLPLP4ZnslY",
+   "linkLabel": "YouTube"
+  },
+  {
+   "id": "26668b59",
+   "c": "opensource",
+   "title": "That Open: لوحات BIM في المتصفح",
+   "desc": "paper space على الويب بيولد لوحات بالـ dimensions ويصدّر vector في أقل من ثانية، ينزل 7 ديسمبر",
+   "title_en": "That Open: BIM sheets in the browser",
+   "desc_en": "Web paper space generates annotated plans and exports vectors in under 1s; out Dec 7",
+   "a": "Antonio González Viegas",
+   "date": "2026-12-02",
+   "url": "https://lnkd.in/p/dVx4PNme",
+   "added": "2026-12-03",
+   "tags": [
+    "That Open",
+    "IFC",
+    "Annotation",
+    "Web App"
+   ]
+  },
+  {
+   "id": "ed0ec8c3",
+   "c": "addins",
+   "title": "Rebar أوتوماتيك في Revit بضغطات",
+   "desc": "أداة automation بتولد تسليح الـ rebar في Revit بكليكات بسيطة بدل الـ detailing اليدوي",
+   "title_en": "Auto rebar in Revit with clicks",
+   "desc_en": "Automation tool generates Revit rebar with a few clicks instead of manual detailing",
+   "a": "Rafeek Saddak",
+   "date": "2026-12-03",
+   "url": "https://lnkd.in/p/dn4Hysx8",
+   "added": "2026-12-03",
+   "tags": [
+    "Revit",
+    "Structural",
+    "Automation"
+   ]
+  },
+  {
+   "id": "c6c3c424",
+   "c": "mcp",
+   "title": "Antigravity + rvt-mcp: واجهة في 20 دقيقة",
+   "desc": "وصل Google Antigravity بـ Revit عن طريق rvt-mcp وعمل واجهة fluted وجدول تكلفة من prompts",
+   "title_en": "Antigravity + rvt-mcp: facade in 20 min",
+   "desc_en": "Linked Google Antigravity to Revit via rvt-mcp to model a fluted facade and cost schedule",
+   "a": "Ar. Abubakar Afridi",
+   "date": "2026-12-02",
+   "url": "https://lnkd.in/p/dQ8rhY42",
+   "added": "2026-12-03",
+   "tags": [
+    "Revit",
+    "MCP",
+    "AI Agents",
+    "Visualization"
+   ]
+  },
+  {
+   "id": "cb38b9cd",
+   "c": "addins",
+   "title": "rhino.cloud.revit: RVT من Grasshopper",
+   "desc": "plugin لـ Grasshopper بيطلع ملفات RVT على السحابة بـ APS من غير Revit ولا رخصة",
+   "title_en": "rhino.cloud.revit: RVT from Grasshopper",
+   "desc_en": "Grasshopper plugin makes RVT files in the cloud via APS, no Revit install or licence",
+   "a": "Odysseas Georgiou",
+   "date": "2026-12-02",
+   "url": "https://lnkd.in/p/dz7_2n29",
+   "added": "2026-12-03",
+   "tags": [
+    "Grasshopper",
+    "Rhino",
+    "Revit",
+    "APS"
+   ],
+   "link": "https://www.food4rhino.com/en/app/rhinocloudrevit",
+   "linkLabel": "الموقع"
+  },
+  {
+   "id": "7aeaaf46",
+   "c": "ideas",
+   "title": "Revit AirControl: Revit بحركة الإيد",
+   "desc": "تجربة R&D بتتحكم في Revit بالإشارات: اختيار وzoom وorbit بالـ computer vision",
+   "title_en": "Revit AirControl: Revit by hand gestures",
+   "desc_en": "R&D prototype controls Revit by hand gestures: select, zoom and orbit via computer vision",
+   "a": "Chayan Paul",
+   "date": "2026-12-02",
+   "url": "https://lnkd.in/p/dHiEf4S4",
+   "added": "2026-12-03",
+   "tags": [
+    "Revit API",
+    "Machine Learning",
+    "Coding"
+   ]
+  },
+  {
+   "id": "f3b1a328",
+   "c": "addins",
+   "title": "Dynamo: 60 ملف Revit لـ NWC أوتوماتيك",
+   "desc": "script Dynamo بيربط ويصدّر حوالي 60 موديل Revit لـ NWC بالإحداثيات المشتركة لـ Navisworks",
+   "title_en": "Dynamo: 60 Revit files to NWC",
+   "desc_en": "Dynamo script links and exports ~60 Revit models to NWC on shared coordinates",
+   "a": "Miguel Angel Bedoya Montoya",
+   "date": "2026-12-02",
+   "url": "https://lnkd.in/p/dnuAjKhT",
+   "added": "2026-12-03",
+   "tags": [
+    "Dynamo",
+    "Navisworks",
+    "Revit",
+    "Batch Export"
+   ]
+  },
+  {
+   "id": "e77a1e40",
+   "c": "mcp",
+   "title": "MCP for Primavera P6: اسأل جدولك",
+   "desc": "برنامج مجاني مفتوح بيوصل Claude بـ P6: critical path وDCMA 14 وwhat-if من الجدول نفسه",
+   "title_en": "MCP for Primavera P6: ask your schedule",
+   "desc_en": "Free open-source MCP links Claude to P6: drivers, DCMA 14 checks and what-if answers",
+   "a": "Nizar Hamza",
+   "date": "2026-12-02",
+   "url": "https://lnkd.in/p/d9bMKp3C",
+   "added": "2026-12-03",
+   "tags": [
+    "Primavera P6",
+    "MCP",
+    "Claude",
+    "Open Source",
+    "Free"
+   ],
+   "link": "https://github.com/nizarhamza/p6-mcp/releases/latest",
+   "linkLabel": "GitHub"
+  },
+  {
+   "id": "54cc3443",
+   "c": "addins",
+   "title": "IN AEC CCTV: تصميم الكاميرات في Revit",
+   "desc": "add-in لمهندسي الـ ELV لتصميم كاميرات CCTV في Revit، نزل على Autodesk Marketplace",
+   "title_en": "IN AEC CCTV: camera design in Revit",
+   "desc_en": "Revit add-in for ELV engineers to design CCTV cameras, now on Autodesk Marketplace",
+   "a": "Ibrahim Nasr",
+   "date": "2026-12-02",
+   "url": "https://lnkd.in/p/d6mkX7pH",
+   "added": "2026-12-03",
+   "tags": [
+    "Revit",
+    "Electrical",
+    "MEP"
+   ],
+   "link": "https://marketplace.autodesk.com/apps/d4c016b7-8655-4a36-91de-66979bea9516",
+   "linkLabel": "App Store"
+  },
+  {
+   "id": "b99725c5",
+   "c": "ideas",
+   "title": "AI tools: سيب الحسابات للكود",
+   "desc": "في أدوات الـ BIM بالـ AI خلي الـ LLM يفسر ويصنف، والمساحات والحسابات للكود العادي",
+   "title_en": "AI tools: leave the maths to code",
+   "desc_en": "In AI BIM tools let the LLM interpret and classify; plain code should do areas and maths",
+   "a": "Ken Phuc Le, M.Eng, PMP",
+   "date": "2026-12-02",
+   "url": "https://lnkd.in/p/dHUU88mu",
+   "added": "2026-12-03",
+   "tags": [
+    "Strategy",
+    "Coding",
+    "Revit"
+   ]
+  },
+  {
+   "id": "b53e3d81",
+   "c": "tools",
+   "title": "PDFXRay: قارن 10 لوحات PDF فوق بعض",
+   "desc": "أداة أونلاين مجانية بتركّب لحد 10 PDF كطبقات ملونة وتظبطهم بنقطتين، من غير تسجيل",
+   "title_en": "PDFXRay: overlay up to 10 PDFs",
+   "desc_en": "Free online tool overlays up to 10 PDFs as colored layers aligned by two points, no sign-up",
+   "a": "Lubo Georgiev",
+   "date": "2026-12-02",
+   "url": "https://lnkd.in/p/da5mHzUq",
+   "added": "2026-12-03",
+   "tags": [
+    "Free",
+    "Web App",
+    "QA/QC"
+   ],
+   "link": "https://pdfxray.bimoset.com",
+   "linkLabel": "الموقع"
+  },
+  {
+   "id": "18c69ed2",
+   "c": "tools",
+   "title": "Earthing Sheet: حسابات أرضي المحطات",
+   "desc": "شيت Excel بيحسب earthing grid لمحطات HV حسب IEEE 80-2013 ويقولك Safe ولا لأ",
+   "title_en": "Earthing Sheet: HV substation grounding",
+   "desc_en": "Excel sheet calculates HV substation earthing grids per IEEE 80-2013 and flags safe/unsafe",
+   "a": "Ahmed Samih",
+   "date": "2026-12-03",
+   "url": "https://lnkd.in/p/dVUT6XtC",
+   "added": "2026-12-03",
+   "tags": [
+    "Excel",
+    "Electrical",
+    "Free"
+   ],
+   "link": "https://drive.google.com/file/d/1LYgeQ9IAIZM8ILjLGsyGqoUwuz6dmy3W/view",
+   "linkLabel": "Drive"
+  },
+  {
+   "id": "4247a170",
+   "c": "ai",
+   "title": "Hotel BIM من prompt واحد في 25 دقيقة",
+   "desc": "add-in بيبني فندق كامل 5 تخصصات في Revit من prompt واحد مع SBC وclash checks",
+   "title_en": "Hotel BIM from one prompt in 25 min",
+   "desc_en": "Add-in builds a five-discipline hotel model in Revit from one prompt, with SBC and clash checks",
+   "a": "Abdulaziz Alenezi",
+   "date": "2026-12-02",
+   "url": "https://lnkd.in/p/d8aemCf6",
+   "added": "2026-12-03",
+   "tags": [
+    "Revit",
+    "AI Agents",
+    "MEP",
+    "Code Compliance"
+   ]
+  },
+  {
+   "id": "bb92bffa",
+   "c": "ai",
+   "title": "Claude: app لفحص الأصول في 4 دقايق",
+   "desc": "Claude عمل app لسجل الأصول بدرجات الحالة وتكلفة الإحلال وأولوية الأسوأ، من غير كود",
+   "title_en": "Claude: asset inspection app in 4 min",
+   "desc_en": "Claude built an asset register app with condition scores, replacement cost and priorities",
+   "a": "Ruben Carvalho",
+   "date": "2026-12-02",
+   "url": "https://lnkd.in/p/dH_Pqq8u",
+   "added": "2026-12-03",
+   "tags": [
+    "Claude",
+    "Web App",
+    "Dashboard"
+   ]
+  },
+  {
+   "id": "ee33841d",
+   "c": "addins",
+   "title": "REVIT EXPORT TOOL: NWC وIFC وDWF مرة واحدة",
+   "desc": "أداة Revit بتصدّر NWC وIFC وDWF لكل الـ sheets بضغطة، مع تسمية تلقائية وفلترة",
+   "title_en": "REVIT EXPORT TOOL: NWC, IFC, DWF at once",
+   "desc_en": "Revit tool exports NWC, IFC and DWF for all sheets in one click with auto naming",
+   "a": "Sherif Said",
+   "date": "2026-12-02",
+   "url": "https://lnkd.in/p/d3yttd-m",
+   "added": "2026-12-03",
+   "tags": [
+    "Revit",
+    "Batch Export",
+    "Navisworks",
+    "IFC"
+   ]
+  },
+  {
+   "id": "5b0105bb",
+   "c": "mcp",
+   "title": "Antigravity sub-agents: توثيق السلالم",
+   "desc": "workflow بـ sub-agents متخصصين في Antigravity بيعمل dimensions وترقيم السلالم في Revit",
+   "title_en": "Antigravity sub-agents: stair docs",
+   "desc_en": "Specialised sub-agents in Antigravity dimension, number and tag stairs in Revit",
+   "a": "Reem Khaled Mahmoud",
+   "date": "2026-12-02",
+   "url": "https://lnkd.in/p/dqzkvanP",
+   "added": "2026-12-03",
+   "tags": [
+    "Revit",
+    "AI Agents",
+    "Annotation"
+   ]
+  },
+  {
+   "id": "defe4391",
+   "c": "tools",
+   "title": "WBS Builder: أداة مجانية لهيكل العمل",
+   "desc": "أداة ويب مجانية بتبني WBS للمالك أو المقاول في 6 خطوات مع أمثلة جاهزة",
+   "title_en": "WBS Builder: free work breakdown tool",
+   "desc_en": "Free web tool builds a WBS for owner or contractor in six steps with ready examples",
+   "a": "Diaa Khalaf",
+   "date": "2026-12-02",
+   "url": "https://lnkd.in/p/dcUrR5Mi",
+   "added": "2026-12-03",
+   "tags": [
+    "Project Management",
+    "Web App",
+    "Free",
+    "Primavera P6"
+   ],
+   "link": "https://diaakhalaf.com/ar/tools/wbs-builder/",
+   "linkLabel": "الموقع"
+  },
+  {
+   "id": "7eedddba",
+   "c": "courses",
+   "title": "Dynamo with AI: ورشة مجانية",
+   "desc": "ورشة live مجانية عن استخدام ChatGPT وClaude مع Dynamo لأتمتة مهام Revit",
+   "title_en": "Dynamo with AI: free workshop",
+   "desc_en": "Free live workshop on using ChatGPT and Claude with Dynamo to automate Revit tasks",
+   "a": "Rajesh Kumar",
+   "date": "2026-12-03",
+   "url": "https://lnkd.in/p/dgiuCsCq",
+   "added": "2026-12-03",
+   "tags": [
+    "Dynamo",
+    "Claude",
+    "ChatGPT",
+    "Revit",
+    "Free"
+   ]
+  },
+  {
+   "id": "ed66526c",
+   "c": "addins",
+   "title": "BeeGraphy: Panelization plugin",
+   "desc": "plugin بيقسم أي سطح أو mesh لعدد panels جاهزة للتصنيع في نفس الـ script",
+   "title_en": "BeeGraphy: Panelization plugin",
+   "desc_en": "Plugin splits any surface or mesh into fabrication-ready panels within one script",
+   "a": "Kavya Singh",
+   "date": "2026-12-02",
+   "url": "https://lnkd.in/p/dPW2V48R",
+   "added": "2026-12-03",
+   "tags": [
+    "Computational Design",
+    "Grasshopper"
+   ]
+  },
+  {
+   "id": "9b4b68cf",
+   "c": "opensource",
+   "title": "rvt-rs + IFClite: families من غير Revit",
+   "desc": "كتب families Revit native بارامترية من IFC من غير Revit، وقرا 68 موديل بنسبة 99.76%",
+   "title_en": "rvt-rs + IFClite: families without Revit",
+   "desc_en": "Wrote native parametric Revit families from IFC without Revit; read 68 models at 99.76%",
+   "a": "Louis Trümpler",
+   "date": "2026-12-03",
+   "url": "https://lnkd.in/p/dUCb5C-x",
+   "added": "2026-12-03",
+   "tags": [
+    "Open Source",
+    "Revit",
+    "IFC",
+    "Families"
+   ],
+   "link": "https://github.com/DrunkOnJava/rvt-rs",
+   "linkLabel": "GitHub"
+  },
+  {
+   "id": "b2f6a586",
+   "c": "opensource",
+   "title": "Dream BIM: تكلفة و4D على IFC",
+   "desc": "app على الويب بيقرا IFC ويعمل materials وميزانية وجدول بـ critical path و4D في طبقات IFCx",
+   "title_en": "Dream BIM: cost and 4D on IFC",
+   "desc_en": "Web app reads IFC, adds materials, budget, critical-path schedule and 4D in IFCx layers",
+   "a": "Maury Santiago Moreno Patino",
+   "date": "2026-12-03",
+   "url": "https://lnkd.in/p/dD7Z8ewG",
+   "added": "2026-12-03",
+   "tags": [
+    "IFC",
+    "4D",
+    "5D",
+    "Web App"
+   ],
+   "link": "https://dreambim.maudigitalconstructor.com/",
+   "linkLabel": "الموقع"
+  },
+  {
+   "id": "c5e83089",
+   "c": "mcp",
+   "title": "Claude + ETABS: موديل إنشائي بالـ MCP",
+   "desc": "Claude قرا الرسومات وبنى grids وأدوار وكمرات وأعمدة وحوائط قص في ETABS عن طريق MCP",
+   "title_en": "Claude + ETABS: structural model via MCP",
+   "desc_en": "Claude read drawings and built grids, stories, beams, columns and walls in ETABS via MCP",
+   "a": "Nazim ur rehman",
+   "date": "2026-12-03",
+   "url": "https://lnkd.in/p/dgGhj53a",
+   "added": "2026-12-03",
+   "tags": [
+    "ETABS",
+    "Claude",
+    "MCP",
+    "Structural"
    ]
   }
  ],
