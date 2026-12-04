@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "sections": [
   {
    "id": "ai",
@@ -13356,6 +13356,519 @@
     "Claude",
     "MCP",
     "Structural"
+   ]
+  },
+  {
+   "id": "d71f6c65",
+   "c": "addins",
+   "title": "Dynamo: علامات الطريق لـ 3D solids",
+   "desc": "graph Dynamo بيحوّل علامات الطريق الـ 2D لـ solids 3D على سطح Civil 3D أوتوماتيك",
+   "title_en": "Dynamo: road markings to 3D solids",
+   "desc_en": "Dynamo graph turns 2D road markings into 3D solids on the Civil 3D surface",
+   "a": "Ahmed Ali",
+   "date": "2026-12-04",
+   "url": "https://lnkd.in/p/dbnymwqE",
+   "added": "2026-12-04",
+   "tags": [
+    "Dynamo",
+    "Civil 3D",
+    "Infrastructure",
+    "Automation"
+   ]
+  },
+  {
+   "id": "01220863",
+   "c": "addins",
+   "title": "Ontologic Studio: dashboards في Grasshopper",
+   "desc": "plugin بيعمل dashboards بكنترولز وcharts جوه Grasshopper ويربط Rhino وExcel",
+   "title_en": "Ontologic Studio: Grasshopper dashboards",
+   "desc_en": "Plugin adds dashboards with controls and charts inside Grasshopper, linking Rhino and Excel",
+   "a": "Kristijan Vilibić",
+   "date": "2026-12-04",
+   "url": "https://lnkd.in/p/dfQ2mSR6",
+   "added": "2026-12-04",
+   "tags": [
+    "Grasshopper",
+    "Rhino",
+    "Dashboard",
+    "Computational Design"
+   ]
+  },
+  {
+   "id": "cf0fcc69",
+   "c": "ai",
+   "title": "Opus 5.5: family باب زجاج قابل للطي",
+   "desc": "اختبار Opus 5.5 يبني family بارامترية لباب زجاج قابل للطي من صورة 3D واحدة",
+   "title_en": "Opus 5.5: foldable glazed door family",
+   "desc_en": "Opus 5.5 test builds a parametric folding glass door family from a single 3D view",
+   "a": "Essam Kader",
+   "date": "2026-12-03",
+   "url": "https://lnkd.in/p/dKAa7YrR",
+   "added": "2026-12-04",
+   "tags": [
+    "Revit",
+    "Claude",
+    "Families",
+    "Automation"
+   ]
+  },
+  {
+   "id": "8f3b7e3b",
+   "c": "mcp",
+   "title": "Layal: زميل AI بمكالمة فيديو",
+   "desc": "agent بتكلمه صوت وصورة يراجع داتا AutoCAD مع Revit ويطلع PDF report بالفروق",
+   "title_en": "Layal: AI colleague on a video call",
+   "desc_en": "Voice-and-video agent checks AutoCAD vs Revit data and issues a PDF report",
+   "a": "Ramy Mahmoud",
+   "date": "2026-12-03",
+   "url": "https://lnkd.in/p/dttjbSBm",
+   "added": "2026-12-04",
+   "tags": [
+    "AI Agents",
+    "Revit",
+    "AutoCAD",
+    "QA/QC"
+   ],
+   "link": "https://youtu.be/9xGuzQ5t9r0",
+   "linkLabel": "YouTube"
+  },
+  {
+   "id": "a84a61a6",
+   "c": "ideas",
+   "title": "كفاية استعراض: add-ins مكررة وموديلات AI",
+   "desc": "رأي إن الـ multi export وأدوات الـ coordination وموديلات الـ AI بقت عادية ومش إنجاز",
+   "title_en": "Enough showing off repeat add-ins",
+   "desc_en": "Opinion: multi-export, coordination tools and AI-built models are no longer achievements",
+   "a": "Amr Fathy",
+   "date": "2026-12-03",
+   "url": "https://lnkd.in/p/d-wsTtyi",
+   "added": "2026-12-04",
+   "tags": [
+    "Strategy",
+    "Revit",
+    "Careers"
+   ]
+  },
+  {
+   "id": "1c8a3fdd",
+   "c": "mcp",
+   "title": "HZ-BIM: MCP واحد لـ 4 برامج Autodesk",
+   "desc": "MCP server لـ Revit وNavisworks وAutoCAD وCivil 3D فيه 330+ أداة ويدعم 2020 لـ 2027",
+   "title_en": "HZ-BIM: one MCP for 4 Autodesk apps",
+   "desc_en": "One MCP server for Revit, Navisworks, AutoCAD and Civil 3D with 330+ tools, 2020-2027",
+   "a": "Hazem Ahmed Ali ‏Ξ",
+   "date": "2026-12-03",
+   "url": "https://lnkd.in/p/drQUmyaf",
+   "added": "2026-12-04",
+   "tags": [
+    "MCP",
+    "Revit",
+    "Navisworks",
+    "Civil 3D",
+    "Ribbon"
+   ]
+  },
+  {
+   "id": "de7a0ac6",
+   "c": "mcp",
+   "title": "PC Control: Claude بيشتغل على Revit بالماوس",
+   "desc": "بدل MCP، الـ AI بياخد screenshot ويحرك الماوس والكيبورد، وصمم بيه مكتب كامل في Revit",
+   "title_en": "PC Control: Claude drives Revit by mouse",
+   "desc_en": "Not MCP: AI reads screenshots, drives mouse and keys, and designed an office in Revit",
+   "a": "Ahmed Kamal",
+   "date": "2026-12-03",
+   "url": "https://lnkd.in/p/dX8RhhJ3",
+   "added": "2026-12-04",
+   "tags": [
+    "Claude",
+    "Revit",
+    "AI Agents",
+    "Skills"
+   ],
+   "link": "https://youtu.be/77JQwyxnu9M",
+   "linkLabel": "YouTube"
+  },
+  {
+   "id": "2c3b9957",
+   "c": "ai",
+   "title": "Formatique: agents لإدارة ACC وBIM360",
+   "desc": "منصة agentic بتسرّع onboarding والصلاحيات ومراجعة RFIs على آلاف مشاريع ACC وBIM360",
+   "title_en": "Formatique: agents for ACC and BIM360",
+   "desc_en": "Agentic platform speeds onboarding, permissions and RFI reviews across ACC/BIM360 projects",
+   "a": "Deyan Nenov",
+   "date": "2026-12-03",
+   "url": "https://lnkd.in/p/dHPD5PSy",
+   "added": "2026-12-04",
+   "tags": [
+    "ACC",
+    "AI Agents",
+    "APS",
+    "RFIs"
+   ]
+  },
+  {
+   "id": "ba42cd9b",
+   "c": "opensource",
+   "title": "Open Planner Studio: بديل P6 مجاني",
+   "desc": "فيديو عن برنامج جداول زمنية مفتوح المصدر ومجاني بديل لـ MS Project وPrimavera P6",
+   "title_en": "Open Planner Studio: free P6 alternative",
+   "desc_en": "Video on a free open-source scheduling app replacing MS Project and Primavera P6",
+   "a": "Omar Selim",
+   "date": "2026-12-04",
+   "url": "https://lnkd.in/p/dWYK7TCb",
+   "added": "2026-12-04",
+   "tags": [
+    "Open Source",
+    "Primavera P6",
+    "Project Management",
+    "Free"
+   ],
+   "link": "https://www.youtube.com/watch?v=YGsesvH5oJM",
+   "linkLabel": "YouTube"
+  },
+  {
+   "id": "b0cbe39a",
+   "c": "ai",
+   "title": "Opus 5.5: كوبري من فيديو موبايل",
+   "desc": "Claude Code عمل scan وموديل وفيلم لكوبري في Melbourne من فيديو iPhone، والـ workflow في مقال",
+   "title_en": "Opus 5.5: bridge from phone footage",
+   "desc_en": "Claude Code scanned, modelled and filmed a Melbourne bridge from iPhone video",
+   "a": "Chiang Ning (ARBV, PMP)",
+   "date": "2026-12-04",
+   "url": "https://lnkd.in/p/dXidGW98",
+   "added": "2026-12-04",
+   "tags": [
+    "Claude",
+    "Visualization",
+    "Video",
+    "Prompting"
+   ]
+  },
+  {
+   "id": "166134e4",
+   "c": "ideas",
+   "title": "Claude وRevit: مين طالب التفاصيل دي؟",
+   "desc": "قبل ما تطلب AHU family بكل الأقسام الداخلية: LOD 400 وISO 19650 بيعتبروا الزيادة waste",
+   "title_en": "Claude + Revit: who asked for that detail?",
+   "desc_en": "Before asking Claude for a fully detailed AHU family: LOD 400 and ISO 19650 call it waste",
+   "a": "Mohammad Edwan, ACP",
+   "date": "2026-12-04",
+   "url": "https://lnkd.in/p/dHp76fiC",
+   "added": "2026-12-04",
+   "tags": [
+    "Claude",
+    "Revit",
+    "Families",
+    "ISO 19650",
+    "MEP"
+   ]
+  },
+  {
+   "id": "a54f8bc2",
+   "c": "ai",
+   "title": "WebCAD: تصميم كهربا في المتصفح",
+   "desc": "أداة BIM/CAD مجانية AI-native في المتصفح: cable tray وإنارة ودائرة بحساب الحمل في دقيقة",
+   "title_en": "WebCAD: electrical design in the browser",
+   "desc_en": "Free AI-native browser BIM/CAD: cable tray, lights and a circuit with load calc in a minute",
+   "a": "Mats Romblad",
+   "date": "2026-12-03",
+   "url": "https://lnkd.in/p/d6Yz9J7g",
+   "added": "2026-12-04",
+   "tags": [
+    "Web App",
+    "Electrical",
+    "MEP",
+    "Free"
+   ],
+   "link": "https://webcad-showcase.web.app/",
+   "linkLabel": "الموقع"
+  },
+  {
+   "id": "626087f8",
+   "c": "addins",
+   "title": "Civil 3D: موديل طريق بـ 4 Dynamo scripts",
+   "desc": "4 scripts Python في Dynamo بتعمل alignments وprofiles وedges وcorridors من خطوط CAD",
+   "title_en": "Civil 3D: road model with 4 Dynamo scripts",
+   "desc_en": "Four Dynamo Python scripts build alignments, profiles, edges and corridors from CAD lines",
+   "a": "Mohamed Saeed",
+   "date": "2026-12-03",
+   "url": "https://lnkd.in/p/dG5qaMt2",
+   "added": "2026-12-04",
+   "tags": [
+    "Civil 3D",
+    "Dynamo",
+    "Infrastructure",
+    "CAD to BIM"
+   ]
+  },
+  {
+   "id": "a9f71c1d",
+   "c": "mcp",
+   "title": "SketchUp + Claude: موديل ورندر بالـ AI",
+   "desc": "AI Assistant من صورة، وClaude connector يبني pavilion من prompt، وAI Render جوه SketchUp",
+   "title_en": "SketchUp + Claude: AI model and render",
+   "desc_en": "AI Assistant from an image, Claude connector builds a pavilion, AI Render inside SketchUp",
+   "a": "Sahil Jain",
+   "date": "2026-12-03",
+   "url": "https://lnkd.in/p/dGKD83Fj",
+   "added": "2026-12-04",
+   "tags": [
+    "SketchUp",
+    "Claude",
+    "MCP",
+    "Visualization"
+   ]
+  },
+  {
+   "id": "4167590a",
+   "c": "addins",
+   "title": "Sewage wizard: شبكات الانحدار في AutoCAD",
+   "desc": "إضافة بتحسب الميول والمناسيب وتعمل labels للمطابق وتطلع داتا الحصر، من 2020 لـ 2026",
+   "title_en": "Sewage wizard: gravity networks in AutoCAD",
+   "desc_en": "Add-in computes slopes and levels, labels manholes and exports takeoff data, 2020-2026",
+   "a": "Ahmed Abdelkhalek",
+   "date": "2026-12-04",
+   "url": "https://lnkd.in/p/dGiN3Dvj",
+   "added": "2026-12-04",
+   "tags": [
+    "AutoCAD",
+    "Infrastructure",
+    "Shop Drawings",
+    "Quantity Takeoff"
+   ]
+  },
+  {
+   "id": "d9b3fd11",
+   "c": "addins",
+   "title": "Citylith: context مدينة في 44 دقيقة",
+   "desc": "plugin لـ 3ds Max وBlender بنى 2×2 كم من Lower Manhattan بشوارع وشجر وعربيات في 44 دقيقة",
+   "title_en": "Citylith: city context in 44 minutes",
+   "desc_en": "3ds Max/Blender plugin built 2x2 km of Manhattan with streets, trees and cars in 44 min",
+   "a": "hadi mohammadi",
+   "date": "2026-12-03",
+   "url": "https://lnkd.in/p/dc6rVG2y",
+   "added": "2026-12-04",
+   "tags": [
+    "Blender",
+    "Visualization",
+    "GIS"
+   ],
+   "link": "https://citylith.com/",
+   "linkLabel": "الموقع"
+  },
+  {
+   "id": "21917b32",
+   "c": "ai",
+   "title": "AI Workflow: من سكتش لفيديو بناء",
+   "desc": "من سكتش لـ cartoon ورندر نهائي وفيديو المشروع وهو بيتبني، بالـ prompts خطوة بخطوة",
+   "title_en": "AI workflow: sketch to build video",
+   "desc_en": "From a sketch to cartoon, final render and a self-building project video, prompts included",
+   "a": "Mohamed Yousry",
+   "date": "2026-12-03",
+   "url": "https://lnkd.in/p/dWHB-A3x",
+   "added": "2026-12-04",
+   "tags": [
+    "Gen AI",
+    "Visualization",
+    "Video",
+    "Prompting"
+   ]
+  },
+  {
+   "id": "911357ca",
+   "c": "tools",
+   "title": "BIM-App: مراجعة IFC مجانية في المتصفح",
+   "desc": "app مجاني على IFC وIDS وBCF: model tree وقياس وsections وIDS validation وفحص الليفلات",
+   "title_en": "BIM-App: free IFC review in the browser",
+   "desc_en": "Free IFC/IDS/BCF web app: model tree, measuring, sections, IDS validation, level checks",
+   "a": "Jakub Buczek",
+   "date": "2026-12-04",
+   "url": "https://lnkd.in/p/dpzFwvhK",
+   "added": "2026-12-04",
+   "tags": [
+    "IFC",
+    "IDS",
+    "Web App",
+    "QA/QC",
+    "Free"
+   ],
+   "link": "https://bim-app.ranobim.eu",
+   "linkLabel": "الموقع"
+  },
+  {
+   "id": "a318fb79",
+   "c": "ai",
+   "title": "Claude: مراجعة لوحات الـ Shop Drawing",
+   "desc": "إزاي تستخدم Claude كعين تانية تراجع الـ shop drawings قبل الاستشاري مع خطوة أمان للبيانات",
+   "title_en": "Claude: reviewing shop drawings",
+   "desc_en": "Claude as a second reviewer of shop drawings before the consultant, with a privacy step",
+   "a": "Azza Ahmed El Hawash",
+   "date": "2026-12-03",
+   "url": "https://lnkd.in/p/dMKsqwV7",
+   "added": "2026-12-04",
+   "tags": [
+    "Claude",
+    "Shop Drawings",
+    "QA/QC",
+    "Data Security"
+   ]
+  },
+  {
+   "id": "427e599e",
+   "c": "opensource",
+   "title": "Lapin: فتح ملفات rvt بـ rvt-rs",
+   "desc": "extension لـ Lapin بتحوّل ملفات .rvt لـ geometry native باستخدام مكتبة rvt-rs المفتوحة",
+   "title_en": "Lapin: open rvt files via rvt-rs",
+   "desc_en": "Lapin extension converts .rvt files to native geometry using the open rvt-rs library",
+   "a": "Ionut Ciuntuc",
+   "date": "2026-12-03",
+   "url": "https://lnkd.in/p/dS9E2-rx",
+   "added": "2026-12-04",
+   "tags": [
+    "Open Source",
+    "Revit",
+    "Web App"
+   ]
+  },
+  {
+   "id": "6b7f9890",
+   "c": "ideas",
+   "title": "المهندس الإنشائي قدامه سنتين مع الـ AI",
+   "desc": "زي ما AutoCAD غيّر الرسامين: ALL-FEM وMCP في ANSYS وبرامج التحليل بتغيّر شغل الإنشائي",
+   "title_en": "Structural engineers have two years",
+   "desc_en": "Like AutoCAD did to drafters: ALL-FEM and MCP in ANSYS are reshaping structural work",
+   "a": "Meena Fareed",
+   "date": "2026-12-03",
+   "url": "https://lnkd.in/p/drXesH_N",
+   "added": "2026-12-04",
+   "tags": [
+    "Structural",
+    "MCP",
+    "Careers",
+    "Machine Learning"
+   ]
+  },
+  {
+   "id": "f9ebf94b",
+   "c": "ideas",
+   "title": "لو كل واحد بنى CAD بتاعه، ندفع لمين؟",
+   "desc": "لما الـ AI يخلّي أي شركة تبني برنامجها، الـ vendors هيبيعوا إيه؟ رأي في مستقبل السوفتوير",
+   "title_en": "If anyone can build CAD, who gets paid?",
+   "desc_en": "When AI lets any firm build its own software, what will vendors sell? A take on the future",
+   "a": "Alexander Borovikov",
+   "date": "2026-12-03",
+   "url": "https://lnkd.in/p/d3tvYK4U",
+   "added": "2026-12-04",
+   "tags": [
+    "Strategy",
+    "Coding",
+    "Autodesk"
+   ]
+  },
+  {
+   "id": "9b471b35",
+   "c": "ideas",
+   "title": "AI في BIM من غير processes = خطر",
+   "desc": "شركات بتطبّق AI قبل ما تثبّت عمليات BIM؛ جرّب بالتوازي بس افصل التجربة عن الإنتاج",
+   "title_en": "AI in BIM without processes is risky",
+   "desc_en": "Firms rush AI before BIM processes; experiment in parallel but keep it apart from production",
+   "a": "Anton Ozerov",
+   "date": "2026-12-03",
+   "url": "https://lnkd.in/p/dnmqhFQv",
+   "added": "2026-12-04",
+   "tags": [
+    "Strategy",
+    "AI Agents",
+    "ISO 19650"
+   ]
+  },
+  {
+   "id": "feb54d52",
+   "c": "mcp",
+   "title": "Nonica + AI agents: شيتات Revit في دقيقة",
+   "desc": "agents مع plugin Nonica بتعمل sheets بالتسمية وتحط الـ views عليها bulk في أقل من دقيقة",
+   "title_en": "Nonica + AI agents: Revit sheets fast",
+   "desc_en": "Agents with the Nonica plugin create named sheets and place views in bulk in under a minute",
+   "a": "Mastery of Digital",
+   "date": "2026-12-03",
+   "url": "https://lnkd.in/p/d__CrtbP",
+   "added": "2026-12-04",
+   "tags": [
+    "AI Agents",
+    "Revit",
+    "Sheets",
+    "Automation"
+   ]
+  },
+  {
+   "id": "c457bfef",
+   "c": "tools",
+   "title": "SAFE Pile Foundation Ultimate",
+   "desc": "app بيستورد من SAFE ويقيّم DCR الخوازيق لحظيًا ويحسّن توزيعها لحد DCR 1.00",
+   "title_en": "SAFE Pile Foundation Ultimate",
+   "desc_en": "App imports from SAFE, checks pile DCR live and optimizes layouts up to DCR 1.00",
+   "a": "Aditya Singh Chauhan",
+   "date": "2026-12-04",
+   "url": "https://lnkd.in/p/dMyXA23g",
+   "added": "2026-12-04",
+   "tags": [
+    "SAFE",
+    "Structural"
+   ],
+   "link": "https://eddylabs.netlify.app/",
+   "linkLabel": "الموقع"
+  },
+  {
+   "id": "86dd2945",
+   "c": "tools",
+   "title": "Excel: تصميم الشدات والـ back-propping",
+   "desc": "شيت Excel لتصميم ومراجعة الـ formwork والـ falsework وback-propping بعد حوادث في مصر",
+   "title_en": "Excel: formwork and back-propping design",
+   "desc_en": "Excel sheet to design and check formwork, falsework and slab back-propping after failures",
+   "a": "Ayman Shamseldein,GMICE",
+   "date": "2026-12-04",
+   "url": "https://lnkd.in/p/drNCaWJQ",
+   "added": "2026-12-04",
+   "tags": [
+    "Excel",
+    "Structural",
+    "Construction"
+   ]
+  },
+  {
+   "id": "9111b0ff",
+   "c": "tools",
+   "title": "NFPA 14: حاسبة Standpipe في Excel",
+   "desc": "شيت بيجمع حالات NFPA 14 ويحسب الـ flow المطلوب للـ risers حسب المساحة والرشاشات",
+   "title_en": "NFPA 14: standpipe calculator in Excel",
+   "desc_en": "Excel sheet with NFPA 14 cases that computes riser flow by floor area and sprinklers",
+   "a": "Abdelsalam Mohamed",
+   "date": "2026-12-03",
+   "url": "https://lnkd.in/p/dabNR74F",
+   "added": "2026-12-04",
+   "tags": [
+    "Excel",
+    "MEP",
+    "Free"
+   ],
+   "link": "https://docs.google.com/spreadsheets/d/1kiTWQpRdSSXeghsOvix2PR3J7ihBGadZ/edit",
+   "linkLabel": "Drive"
+  },
+  {
+   "id": "53ea1aab",
+   "c": "ideas",
+   "title": "IFC 4.3: الداتا قبل الـ AI",
+   "desc": "الـ AI ميقدرش يطلّع معلومة مش في الموديل؛ IFC 4.3 فيه 99 concept والمشاريع بتستخدم جزء",
+   "title_en": "IFC 4.3: data before AI",
+   "desc_en": "AI can't extract what isn't modelled; IFC 4.3 has 99 concepts and projects use few",
+   "a": "Marcin Pszczolka",
+   "date": "2026-12-03",
+   "url": "https://lnkd.in/p/dNwrVPW8",
+   "added": "2026-12-04",
+   "tags": [
+    "IFC",
+    "Infrastructure",
+    "Data Analytics"
    ]
   }
  ],
