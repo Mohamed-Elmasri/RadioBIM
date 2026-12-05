@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "sections": [
   {
    "id": "ai",
@@ -13870,6 +13870,463 @@
     "Infrastructure",
     "Data Analytics"
    ]
+  },
+  {
+   "id": "24167647",
+   "c": "tools",
+   "title": "Floor & Skirting Details: مكتبة تفاصيل",
+   "desc": "أول مجلد من تفاصيل الأرضيات والوزر، كل طبقة متسعّرة، بصيغ DWG وPDF وRevit 2024.",
+   "title_en": "Floor & Skirting Details: detail library",
+   "desc_en": "Vol. 1 of floor and skirting details, every layer dimensioned, in DWG, PDF and Revit 2024.",
+   "a": "Fatma Mohamed",
+   "date": "2026-12-04",
+   "url": "https://lnkd.in/p/e-vdRUPn",
+   "added": "2026-12-05",
+   "tags": [
+    "Revit",
+    "AutoCAD",
+    "Library",
+    "Shop Drawings"
+   ],
+   "link": "https://fouadfatma8.gumroad.com/l/efeffz",
+   "linkLabel": "الشراء"
+  },
+  {
+   "id": "38060192",
+   "c": "opensource",
+   "title": "Dynamo 4.4: تعديلات الـ AI ظاهرة",
+   "desc": "Autodesk Assistant بيعلّم الـ nodes اللي غيّرها بلون وبادج AI، ومعاه DynamoMCP 0.8.4 جوه Revit.",
+   "title_en": "Dynamo 4.4: AI edits highlighted",
+   "desc_en": "Assistant now marks the nodes it changed with a badge; ships DynamoMCP 0.8.4 inside Revit.",
+   "a": "John Pierson",
+   "date": "2026-12-04",
+   "url": "https://lnkd.in/p/eHtVvwFN",
+   "added": "2026-12-05",
+   "tags": [
+    "Dynamo",
+    "MCP",
+    "Autodesk",
+    "Open Source"
+   ],
+   "link": "https://dynamobim.org/dynamo-core-4-4-release/",
+   "linkLabel": "الموقع"
+  },
+  {
+   "id": "a5f56eff",
+   "c": "courses",
+   "title": "Claude + Revit MCP: جلسة عملي 11 ديسمبر",
+   "desc": "جلسة لايف مجانية على Google Meet: تركيب Revit MCP الرسمي والمجاني وتجربته على موديل حقيقي.",
+   "title_en": "Claude + Revit MCP: live session Dec 11",
+   "desc_en": "Free live session on Google Meet: set up official and free Revit MCP and test on a real model.",
+   "a": "Hamza Abdul Jabbar",
+   "date": "2026-12-04",
+   "url": "https://lnkd.in/p/eRDqkuqt",
+   "added": "2026-12-05",
+   "tags": [
+    "Claude",
+    "Revit",
+    "MCP",
+    "Free"
+   ]
+  },
+  {
+   "id": "db4f8732",
+   "c": "courses",
+   "title": "كتاب تفاعلي: ربط البرامج المعمارية بالـ AI",
+   "desc": "كتاب خطوة بخطوة بالصور ولينكات فيديو لربط Revit وباقي البرامج بالـ AI والـ MCP، و100 نسخة مجانية.",
+   "title_en": "Interactive book: AI for architecture apps",
+   "desc_en": "Step-by-step book with screenshots and video links to connect Revit and more to AI/MCP; 100 free copies.",
+   "a": "Ibrahim A.I. Abdelhady, Ph.D., AIA, PE",
+   "date": "2026-12-04",
+   "url": "https://lnkd.in/p/e7ip2W6g",
+   "added": "2026-12-05",
+   "tags": [
+    "AI",
+    "Revit",
+    "MCP",
+    "Claude"
+   ]
+  },
+  {
+   "id": "8842b157",
+   "c": "ideas",
+   "title": "Agentic AI: تصميم Data Centre بفريق agents",
+   "desc": "تصوّر لـ planner agent وagents لكل تخصص بيتفاوضوا على القيود، وبعدها checks ومراجعة بشرية.",
+   "title_en": "Agentic AI: data centre design by agents",
+   "desc_en": "A planner agent and discipline agents negotiate constraints, then automated checks and human review.",
+   "a": "Love Bhardwaj",
+   "date": "2026-12-04",
+   "url": "https://lnkd.in/p/eR7sdab4",
+   "added": "2026-12-05",
+   "tags": [
+    "AI Agents",
+    "Coordination",
+    "MEP",
+    "Strategy"
+   ]
+  },
+  {
+   "id": "16934441",
+   "c": "ai",
+   "title": "Claude: برنامج P6 كامل لبرج 15 دور",
+   "desc": "من الرسومات والـ BOQ: 814 نشاط و1,658 علاقة وcost loading بـ 155.6M درهم + dashboard على Power BI.",
+   "title_en": "Claude: full P6 programme for 15 floors",
+   "desc_en": "From drawings and BOQ: 814 activities, 1,658 links, cost-loaded AED 155.6M, plus a Power BI dashboard.",
+   "a": "Hamaad Nawaz",
+   "date": "2026-12-05",
+   "url": "https://lnkd.in/p/eKWJ_pQP",
+   "added": "2026-12-05",
+   "tags": [
+    "Claude",
+    "Primavera P6",
+    "Power BI",
+    "Cost Control"
+   ]
+  },
+  {
+   "id": "64080114",
+   "c": "courses",
+   "title": "Design Roads using AI: كورس طرق بالـ AI",
+   "desc": "كورس عربي وإنجليزي بيبني ويراجع مشروع طرق من 5 شوارع في 14 خطوة بـ Civil 3D وDynamo والـ AI.",
+   "title_en": "Design Roads using AI: roads course",
+   "desc_en": "Arabic/English course: build and review a 5-street road project in 14 steps with Civil 3D, Dynamo and AI.",
+   "a": "Ali Fathy",
+   "date": "2026-12-04",
+   "url": "https://lnkd.in/p/efvCUszf",
+   "added": "2026-12-05",
+   "tags": [
+    "Civil 3D",
+    "Dynamo",
+    "Roads",
+    "Infrastructure"
+   ]
+  },
+  {
+   "id": "7070bce0",
+   "c": "addins",
+   "title": "AutoCAD Parts Menu: لوحة كاملة في 10 ثواني",
+   "desc": "ملف exe بـ 80 KB بيرسم flange وshaft وplate وbushing بلوحة كاملة بالأبعاد والـ title block وPDF.",
+   "title_en": "AutoCAD Parts Menu: full sheet in 10 sec",
+   "desc_en": "An 80 KB .exe draws flanges, shafts, plates and bushings as full dimensioned sheets with PDF.",
+   "a": "Mohamed Essam",
+   "date": "2026-12-04",
+   "url": "https://lnkd.in/p/en_mHSX3",
+   "added": "2026-12-05",
+   "tags": [
+    "AutoCAD",
+    "Automation",
+    "Shop Drawings"
+   ]
+  },
+  {
+   "id": "b04c9be4",
+   "c": "mcp",
+   "title": "أدوات Revit + Claude: الفرق بينهم إيه؟",
+   "desc": "مقال بيشرح إن كل الأدوات MCP، والفرق في الأوامر المتاحة والأمان والخصوصية، وPublic MCP Server بـ 39 أداة.",
+   "title_en": "Revit + Claude tools: what differs?",
+   "desc_en": "All are MCP; they differ in exposed commands, safety and privacy. Covers the 39-tool public MCP server.",
+   "a": "Ibrahim Bader",
+   "date": "2026-12-05",
+   "url": "https://lnkd.in/p/eif69bTx",
+   "added": "2026-12-05",
+   "tags": [
+    "Revit",
+    "Claude",
+    "MCP",
+    "Data Security"
+   ]
+  },
+  {
+   "id": "9db308bf",
+   "c": "addins",
+   "title": "FlowArrows: أسهم اتجاه السريان في Revit",
+   "desc": "أول add-in ليه: تختار المواسير والأسهم تتحط على طول الخط في الـ plan والـ section والـ 3D.",
+   "title_en": "FlowArrows: pipe flow arrows in Revit",
+   "desc_en": "First add-in: pick pipes and flow arrows are placed along the run in plan, section and 3D.",
+   "a": "Abd Alfattah Gamal",
+   "date": "2026-12-04",
+   "url": "https://lnkd.in/p/eNEUShsD",
+   "added": "2026-12-05",
+   "tags": [
+    "Revit",
+    "MEP",
+    "Revit API",
+    "Annotation"
+   ]
+  },
+  {
+   "id": "8f77ab95",
+   "c": "addins",
+   "title": "Family Downgrade: إعادة بناء جوه Revit",
+   "desc": "بيقرا الـ family في النسخة الأحدث ويبنيها عنصر بعنصر في الأقدم ويختبرها type بـ type، من غير رفع.",
+   "title_en": "Family Downgrade: rebuilt inside Revit",
+   "desc_en": "Reads a family in the newer version and rebuilds it element by element in the older one, no upload.",
+   "a": "Malvina Stamatiadi",
+   "date": "2026-12-04",
+   "url": "https://lnkd.in/p/eE4eBsqj",
+   "added": "2026-12-05",
+   "tags": [
+    "Revit",
+    "Families",
+    "Downgrade",
+    "Revit API"
+   ]
+  },
+  {
+   "id": "2940f222",
+   "c": "tools",
+   "title": "Rust Steel Detailer: برنامج زي Tekla",
+   "desc": "برنامج detailing بـ Rust offline: Sketch للصالة، وصلات بضغطة، ولوحات PDF وDXF وتصدير STEP وIFC.",
+   "title_en": "Rust Steel Detailer: Tekla-style app",
+   "desc_en": "Offline Rust detailing app: sketch the hall, one-click connections, PDF/DXF drawings, STEP and IFC export.",
+   "a": "Wael Noaman",
+   "date": "2026-12-05",
+   "url": "https://lnkd.in/p/e6Pxbp_U",
+   "added": "2026-12-05",
+   "tags": [
+    "Tekla",
+    "Structural",
+    "Shop Drawings",
+    "IFC"
+   ]
+  },
+  {
+   "id": "4bf432dc",
+   "c": "addins",
+   "title": "MEP Copy Tags: نقل التاجات بين الـ scales",
+   "desc": "بينقل التاجات والـ text notes من views 1:100 لـ 1:200 مرة واحدة ويغيّر نوع النص حسب الـ scale.",
+   "title_en": "MEP Copy Tags: tags across view scales",
+   "desc_en": "Copies tags and text notes from 1:100 views to a 1:200 view at once and maps text types to scale.",
+   "a": "Mahmoud Saleh Shehata",
+   "date": "2026-12-04",
+   "url": "https://lnkd.in/p/e7iqdYAq",
+   "added": "2026-12-05",
+   "tags": [
+    "Revit",
+    "MEP",
+    "Annotation",
+    "Automation"
+   ]
+  },
+  {
+   "id": "011850f4",
+   "c": "addins",
+   "title": "IK STR Clash Manager: الكلاشات جوه Revit",
+   "desc": "pyRevit tools: clash مع الـ linked models وsection box وCSV، وأداة openings من MEP المربوط.",
+   "title_en": "IK STR Clash Manager: clashes in Revit",
+   "desc_en": "pyRevit tools: clashes with linked models, section boxes, CSV export, and openings from linked MEP.",
+   "a": "Ismail Kotb, Ph.D. STR.",
+   "date": "2026-12-04",
+   "url": "https://lnkd.in/p/emxKd7WU",
+   "added": "2026-12-05",
+   "tags": [
+    "Revit",
+    "pyRevit",
+    "Clash Detection",
+    "Structural"
+   ],
+   "link": "https://drive.google.com/file/d/1ibupxYOwSRIyfGCJDbjsGZw3viEx_SRf/view",
+   "linkLabel": "Drive"
+  },
+  {
+   "id": "81bbc902",
+   "c": "mcp",
+   "title": "Advance Design 2027.1: فيه MCP جاهز",
+   "desc": "كتب \"حط bracing في bay 3 و6\" فاتحطوا 24 bracing، وعمل load cases بجملة واحدة.",
+   "title_en": "Advance Design 2027.1: built-in MCP",
+   "desc_en": "One sentence placed 24 braces in bays 3 and 6; another created dead and live load cases.",
+   "a": "Daniel Gheorghe",
+   "date": "2026-12-04",
+   "url": "https://lnkd.in/p/e5t_WF9x",
+   "added": "2026-12-05",
+   "tags": [
+    "MCP",
+    "Structural",
+    "AI Agents"
+   ]
+  },
+  {
+   "id": "6792a84a",
+   "c": "ai",
+   "title": "385 برومبت للمكتب الفني والعقود",
+   "desc": "شيت برومبتات جاهزة للاعتمادات والـ RFI ومقارنة المستندات والمحاضر، وملف تاني للعقود والمطالبات.",
+   "title_en": "385 prompts for technical office",
+   "desc_en": "Ready prompts for submittals, RFIs, document comparison and minutes, plus a set for contracts and claims.",
+   "a": "Doha Abas",
+   "date": "2026-12-04",
+   "url": "https://lnkd.in/p/eXVVZW27",
+   "added": "2026-12-05",
+   "tags": [
+    "Prompting",
+    "ChatGPT",
+    "Claude",
+    "RFIs"
+   ],
+   "link": "https://docs.google.com/spreadsheets/d/1LFLmzbfbSvDc66C6recWLNKfsIYDeCqO/edit",
+   "linkLabel": "Drive"
+  },
+  {
+   "id": "06c78768",
+   "c": "courses",
+   "title": "AI لـ Project Controls: 5 workflows",
+   "desc": "جلسة عملية عن Agentic AI وClaude Artifacts وRAG وMCP في تحليل الجداول والعقود والـ BOQ.",
+   "title_en": "AI for project controls: 5 workflows",
+   "desc_en": "Practical session on agentic AI, Claude Artifacts, RAG and MCP for schedules, contracts and BOQ.",
+   "a": "Eman Khadim",
+   "date": "2026-12-04",
+   "url": "https://lnkd.in/p/eG6xKTPy",
+   "added": "2026-12-05",
+   "tags": [
+    "AI Agents",
+    "Claude",
+    "MCP",
+    "Project Management"
+   ]
+  },
+  {
+   "id": "e2b8f378",
+   "c": "mcp",
+   "title": "AutoCAD Architecture MCP: رسم الموناليزا",
+   "desc": "جسر MCP بين الـ agents وAutoCAD: رسم الموناليزا بـ 16,598 مستطيل و189 solid في 13 ثانية.",
+   "title_en": "AutoCAD Architecture MCP: Mona Lisa",
+   "desc_en": "MCP bridge for AI agents: drew the Mona Lisa as 16,598 rectangles and 189 solids in 13 seconds.",
+   "a": "Zhengqiao (Jason) Sun",
+   "date": "2026-12-04",
+   "url": "https://lnkd.in/p/e-X65b6V",
+   "added": "2026-12-05",
+   "tags": [
+    "AutoCAD",
+    "MCP",
+    "AI Agents"
+   ]
+  },
+  {
+   "id": "06908d85",
+   "c": "addins",
+   "title": "ASD 2014: من IFC لشوب دروينج",
+   "desc": "قريبًا: تفاصيل كمرات وأعمدة وبلاطات بأسياخ ASD وتقطيع بأقل هدر وBBS وExcel ومراجعة مع IFC.",
+   "title_en": "ASD 2014: from IFC to shop drawings",
+   "desc_en": "Coming soon: beams, columns, slabs with live ASD rebar, low-waste cutting, BBS, Excel and IFC review.",
+   "a": "Mohammed Ghonem",
+   "date": "2026-12-05",
+   "url": "https://lnkd.in/p/em6gX_-H",
+   "added": "2026-12-05",
+   "tags": [
+    "AutoCAD",
+    "Shop Drawings",
+    "Structural",
+    "Quantity Takeoff"
+   ]
+  },
+  {
+   "id": "be2c1b03",
+   "c": "tools",
+   "title": "Strut and Tie: فحص القص للقواعد والخوازيق",
+   "desc": "أداة مجانية للشداد والضاغط في القواعد المسلحة والـ Piles، التحميل من قناة تيليجرام.",
+   "title_en": "Strut and Tie: shear check tool",
+   "desc_en": "Free strut-and-tie shear check for RC footings and piles, downloadable from Telegram.",
+   "a": "Alaa Al-deen Khamis",
+   "date": "2026-12-04",
+   "url": "https://lnkd.in/p/eunhNpfR",
+   "added": "2026-12-05",
+   "tags": [
+    "Structural",
+    "Free"
+   ],
+   "link": "https://t.me/khamistr/582",
+   "linkLabel": "اللينك"
+  },
+  {
+   "id": "8b838c6e",
+   "c": "tools",
+   "title": "Hana Tool: تحليل التأخير من XER",
+   "desc": "بترفع XER من P6 وتطلع Windows Analysis وEOT وDCMA 14-Point وS-Curve و5 تقارير Word.",
+   "title_en": "Hana Tool: delay analysis from XER",
+   "desc_en": "Upload P6 XER files for windows analysis, EOT, DCMA 14-point, S-curves and five Word reports.",
+   "a": "Megahed El Nagar",
+   "date": "2026-12-04",
+   "url": "https://lnkd.in/p/eUbB6FY2",
+   "added": "2026-12-05",
+   "tags": [
+    "Primavera P6",
+    "XER",
+    "Project Management",
+    "Web App"
+   ]
+  },
+  {
+   "id": "a8f2f018",
+   "c": "opensource",
+   "title": "Open Stair Studio: 20 نوع سلم مجانًا",
+   "desc": "تطبيق مجاني من فتحة السلم للورشة: تصميم وفحص كود وparts list وبرامج CNC وتصدير IFC4.",
+   "title_en": "Open Stair Studio: 20 stair types, free",
+   "desc_en": "Free app from stair opening to workshop: design, code check, parts list, CNC programs and IFC4.",
+   "a": "OpenAEC Foundation",
+   "date": "2026-12-04",
+   "url": "https://lnkd.in/p/eNU5zbmT",
+   "added": "2026-12-05",
+   "tags": [
+    "Open Source",
+    "Free",
+    "IFC",
+    "Structural"
+   ],
+   "link": "https://github.com/OpenAEC-Foundation/open-stair-studio/releases/latest",
+   "linkLabel": "GitHub"
+  },
+  {
+   "id": "04ba7d49",
+   "c": "tools",
+   "title": "Member Designer: تصميم العناصر بدل Excel",
+   "desc": "12 شاشة للكمرات والأعمدة والقواعد بـ ACI وBS وEC2، موديل 3D حي، وربط مع Robot وETABS.",
+   "title_en": "Member Designer: RC design beyond Excel",
+   "desc_en": "12 member screens to ACI, BS and EC2 with live 3D, plus a Robot/ETABS link for grouped design.",
+   "a": "Anas Meki",
+   "date": "2026-12-04",
+   "url": "https://lnkd.in/p/ecws9RCN",
+   "added": "2026-12-05",
+   "tags": [
+    "Structural",
+    "ETABS",
+    "Excel"
+   ]
+  },
+  {
+   "id": "613110f2",
+   "c": "ideas",
+   "title": "AI للمراجعة الهندسية: الخطوة الجاية",
+   "desc": "شايف إن الحل الأنسب محركات برمجية بتحدد شغل الموديل: tokens أقل ومراجعة أسهل وأخطاء أقل.",
+   "title_en": "AI for engineering review: next step",
+   "desc_en": "Argues for software engines that constrain the model: fewer tokens, easier review, fewer errors.",
+   "a": "Fawaz Almalki",
+   "date": "2026-12-04",
+   "url": "https://lnkd.in/p/eDv9Q9gA",
+   "added": "2026-12-05",
+   "tags": [
+    "AI",
+    "QA/QC",
+    "Strategy"
+   ]
+  },
+  {
+   "id": "7379a06b",
+   "c": "addins",
+   "title": "InfoWorks ICM: Culverts بضغطة واحدة",
+   "desc": "User Action بـ Ruby بيعمل nodes و2D connects ومناسيب من الـ DEM وManning لكل culvert مرة واحدة.",
+   "title_en": "InfoWorks ICM: culverts in one click",
+   "desc_en": "Ruby User Action creates nodes, 2D connects, DEM inverts and Manning values for every culvert.",
+   "a": "Musa Ibrahim",
+   "date": "2026-12-05",
+   "url": "https://lnkd.in/p/eJw7dwfF",
+   "added": "2026-12-05",
+   "tags": [
+    "Hydrology",
+    "Infrastructure",
+    "Automation",
+    "Coding"
+   ],
+   "link": "https://drive.google.com/file/d/1u1yUzPgkZD8yoj6g6rqFJQCGiBe5lIza/view",
+   "linkLabel": "Drive"
   }
  ],
  "note": "المصدر: بوستات الـ 1st connections في بحث LinkedIn، وكل اللي بيظهر في الـ Feed (2nd degree والصفحات والـ reposts). التاريخ تقريبي حسب عمر البوست وقت المسح."
