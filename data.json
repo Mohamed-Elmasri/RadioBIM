@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "sections": [
   {
    "id": "ai",
@@ -14327,6 +14327,300 @@
    ],
    "link": "https://drive.google.com/file/d/1u1yUzPgkZD8yoj6g6rqFJQCGiBe5lIza/view",
    "linkLabel": "Drive"
+  },
+  {
+   "id": "524759a7",
+   "c": "mcp",
+   "title": "Claude + Power BI: ربط بـ MCP في 6 خطوات",
+   "desc": "دليل عربي وإنجليزي لربط Claude بـ Power BI Desktop عن طريق Modeling MCP، فيعدّل الـ measures والـ DAX.",
+   "title_en": "Claude + Power BI: MCP setup in 6 steps",
+   "desc_en": "AR/EN guide to connect Claude to Power BI Desktop via the Modeling MCP to edit measures and DAX.",
+   "a": "A GHALLAB GHALLAB",
+   "date": "2026-12-04",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534552316134363136",
+   "added": "2026-12-06",
+   "tags": [
+    "Claude",
+    "Power BI",
+    "MCP",
+    "Skills"
+   ],
+   "link": "https://www.mediafire.com/file/xx5dkrm1ak45jbs/Connect-Claude-to-Power-BI-Guide-EN-AR+(2).pdf/file",
+   "linkLabel": "اللينك"
+  },
+  {
+   "id": "50541f6f",
+   "c": "addins",
+   "title": "Navisworks BIM Tools: 7 أدوات في تاب",
+   "desc": "Batch Edit لإعدادات الـ clash tests، وتصدير عناصر الكلاش DWG، وتجميع الكلاشات، في installer واحد.",
+   "title_en": "Navisworks BIM Tools: 7 tools in one tab",
+   "desc_en": "Batch-edit clash tests, export clash geometry to DWG and auto-group clashes, in one installer.",
+   "a": "Mazen Anwar",
+   "date": "2026-12-06",
+   "url": "https://lnkd.in/p/dy8RtM3T",
+   "added": "2026-12-06",
+   "tags": [
+    "Navisworks",
+    "Clash Detection",
+    "Coordination",
+    "Automation"
+   ],
+   "link": "https://drive.google.com/file/d/1Az2Gt52V5v9iM9eSu1R5qp4VqJzkwfMi/view",
+   "linkLabel": "Drive"
+  },
+  {
+   "id": "9d713b19",
+   "c": "ai",
+   "title": "Render-it: رندر مجاني بـ Blender و agent",
+   "desc": "agent بيبني ويرندر في Blender: 35 نسخة من برج إيفل في أقل من ساعة بموديل مفتوح وتكلفة سنتات.",
+   "title_en": "Render-it: free renders via Blender agent",
+   "desc_en": "An agent models and renders in Blender: 35 Eiffel Tower iterations in under an hour for cents.",
+   "a": "Jed Sanford",
+   "date": "2026-12-06",
+   "url": "https://lnkd.in/p/deSTwt_a",
+   "added": "2026-12-06",
+   "tags": [
+    "Blender",
+    "AI Agents",
+    "Visualization",
+    "Open Source"
+   ]
+  },
+  {
+   "id": "04f9c81f",
+   "c": "ai",
+   "title": "Claude skill: Back-check للـ redlines",
+   "desc": "بيقارن الـ markups بالإصدار الجديد ويحكم \"اتنفذ ولا لأ\" مع log، صح 12 من 12 على لوحات حقيقية.",
+   "title_en": "Claude skill: redline back-check",
+   "desc_en": "Compares markups with the next issue, gives a done/not-done verdict and log; 12 of 12 right.",
+   "a": "Hamza Abdul Jabbar",
+   "date": "2026-12-05",
+   "url": "https://lnkd.in/p/dtFfSsPi",
+   "added": "2026-12-06",
+   "tags": [
+    "Claude",
+    "Skills",
+    "QA/QC",
+    "Bluebeam"
+   ]
+  },
+  {
+   "id": "19747587",
+   "c": "ai",
+   "title": "Revit + Fable 5.2: موديل بيبني نفسه",
+   "desc": "قواعد وأعمدة وبلاطات وسلالم وMEP بتتحط لوحدها بالترتيب، والـ QC بيحصل وقت البناء مش بعده.",
+   "title_en": "Revit + Fable 5.2: a self-building model",
+   "desc_en": "Footings, columns, slabs, stairs and MEP place themselves in order, with QC during the build.",
+   "a": "Naman Mehta",
+   "date": "2026-12-05",
+   "url": "https://lnkd.in/p/dcf2wdAA",
+   "added": "2026-12-06",
+   "tags": [
+    "Revit",
+    "AI Agents",
+    "Automation"
+   ]
+  },
+  {
+   "id": "d8694ade",
+   "c": "addins",
+   "title": "MEP Clash Preventor: كلاش لحظي في Revit",
+   "desc": "بيراقب الموديل وانت شغال ويمسك الكلاش بين MEP والإنشائي والمعماري بعد 0.3 ثانية من رسمه.",
+   "title_en": "MEP Clash Preventor: live clashes in Revit",
+   "desc_en": "Monitors the model while you work and flags MEP vs structure clashes 0.3 s after you draw.",
+   "a": "amr antar",
+   "date": "2026-12-05",
+   "url": "https://lnkd.in/p/dEf-cp_q",
+   "added": "2026-12-06",
+   "tags": [
+    "Revit",
+    "MEP",
+    "Clash Detection",
+    "Coordination"
+   ],
+   "link": "https://drive.google.com/file/d/1McQnXS-HF74vkhkRXo0ZxUVTKagtc9Ck/view",
+   "linkLabel": "Drive"
+  },
+  {
+   "id": "4d4251ed",
+   "c": "mcp",
+   "title": "Grasshopper MCP v2: agent يرتّب الـ definition",
+   "desc": "جسر MCP لـ Rhino 8 بيخلّي الـ agent يقرا ويرتّب ويوثّق Grasshopper definition من غير ما يكسر سلك.",
+   "title_en": "Grasshopper MCP v2: agent tidies scripts",
+   "desc_en": "MCP bridge for Rhino 8 lets an agent inspect, refactor and document live definitions safely.",
+   "a": "Abanob Youssef",
+   "date": "2026-12-05",
+   "url": "https://lnkd.in/p/dBPT9rgg",
+   "added": "2026-12-06",
+   "tags": [
+    "Grasshopper",
+    "Rhino",
+    "MCP",
+    "Computational Design"
+   ]
+  },
+  {
+   "id": "f177ade2",
+   "c": "addins",
+   "title": "Dynamo: 300 عمود من CAD في دقيقة",
+   "desc": "سكريبت بيقرا حدود الأعمدة من الـ CAD ويعمل ~20 type بأسمائها ويحط كل عمود بمكانه وزاويته.",
+   "title_en": "Dynamo: 300 columns from CAD in a minute",
+   "desc_en": "Reads column outlines from CAD, creates ~20 named types and places each with position and angle.",
+   "a": "Mohamed Magdy",
+   "date": "2026-12-05",
+   "url": "https://lnkd.in/p/daM_96Fa",
+   "added": "2026-12-06",
+   "tags": [
+    "Dynamo",
+    "Revit",
+    "CAD to BIM",
+    "Structural"
+   ]
+  },
+  {
+   "id": "0ee3e861",
+   "c": "ai",
+   "title": "Claude + Dynamo: قوى الأعمدة من ETABS",
+   "desc": "سكريبت Dynamo اتعمل مع Claude بيسحب قوى الأعمدة من ETABS API ويفلتر الـ combos ويربطها بـ Revit.",
+   "title_en": "Claude + Dynamo: ETABS column forces",
+   "desc_en": "A Claude-built Dynamo script pulls column forces via the ETABS API and maps them to Revit.",
+   "a": "Omar Yaseen",
+   "date": "2026-12-05",
+   "url": "https://lnkd.in/p/d2eKx7x2",
+   "added": "2026-12-06",
+   "tags": [
+    "Claude",
+    "Dynamo",
+    "ETABS",
+    "Structural"
+   ]
+  },
+  {
+   "id": "55648c2d",
+   "c": "tools",
+   "title": "Veresk Duct Calculator: من صورة اسكتش",
+   "desc": "تصوّر اسكتش الدكت بالموبايل فيطلع schematic بكل المقاسات مع فحص السرعة والـ friction.",
+   "title_en": "Veresk Duct Calculator: from a sketch photo",
+   "desc_en": "Snap a hand sketch of a duct layout and get a sized schematic with velocity and friction checks.",
+   "a": "Pedram Pourzeynali",
+   "date": "2026-12-06",
+   "url": "https://lnkd.in/p/dcy-G_Rz",
+   "added": "2026-12-06",
+   "tags": [
+    "HVAC",
+    "MEP",
+    "Web App"
+   ],
+   "link": "https://veresk.com.au",
+   "linkLabel": "الموقع"
+  },
+  {
+   "id": "9f93de76",
+   "c": "mcp",
+   "title": "Crayon: اسكتش + agentic AI في Rhino",
+   "desc": "plugin من هاكاثون AEC Tech بيخلّيك ترسم وتعلّق على الموديل عشان توصّل للـ agent نيتك بدقة.",
+   "title_en": "Crayon: sketching + agentic AI in Rhino",
+   "desc_en": "Hackathon plugin pairs sketches and comments with an AI agent to convey design intent precisely.",
+   "a": "Varun S.",
+   "date": "2026-12-05",
+   "url": "https://lnkd.in/p/dySRT55d",
+   "added": "2026-12-06",
+   "tags": [
+    "Rhino",
+    "AI Agents",
+    "Computational Design"
+   ],
+   "link": "https://valleyvarun.github.io/rhino-sketching-tool/",
+   "linkLabel": "الموقع"
+  },
+  {
+   "id": "4964f0ee",
+   "c": "addins",
+   "title": "VNTool 2D Flow: خرايط فيضان في Civil 3D",
+   "desc": "add-in بيعمل 2D flow على سطح Civil 3D بمعادلات HEC-RAS 2D ويربطه بشبكة الصرف ويرسم الأعماق.",
+   "title_en": "VNTool 2D Flow: flood maps in Civil 3D",
+   "desc_en": "Civil 3D add-in runs 2D flow on the surface per HEC-RAS 2D, couples to storm drains, maps depth.",
+   "a": "Tien Nhat Vo",
+   "date": "2026-12-05",
+   "url": "https://lnkd.in/p/dN5ZQUKn",
+   "added": "2026-12-06",
+   "tags": [
+    "Civil 3D",
+    "Hydrology",
+    "Infrastructure"
+   ]
+  },
+  {
+   "id": "93d6f051",
+   "c": "ai",
+   "title": "Wakil Studio: AI بيبني الموديل واللوحات",
+   "desc": "تطبيق desktop بتوصفله اللي عايزه فيبني الموديل في Rhino أو Revit أو 3ds Max ويطلع اللوحات، مع undo.",
+   "title_en": "Wakil Studio: AI builds models and sheets",
+   "desc_en": "Desktop app: describe it and it builds in Rhino, Revit or 3ds Max and draws sheets, with undo.",
+   "a": "Hayder Al-Beer",
+   "date": "2026-12-05",
+   "url": "https://lnkd.in/p/dqZXtCVU",
+   "added": "2026-12-06",
+   "tags": [
+    "AI Agents",
+    "Revit",
+    "Rhino"
+   ],
+   "link": "https://a4a.tools",
+   "linkLabel": "الموقع"
+  },
+  {
+   "id": "3bff9357",
+   "c": "addins",
+   "title": "Duct Design: من السنجل لاين بضغطة",
+   "desc": "أداة AutoCAD بطريقة Equal Friction بتطلع الدكت كامل بالمقاسات والتاجات وجدول كميات لكل FCU.",
+   "title_en": "Duct Design: from single line in one click",
+   "desc_en": "AutoCAD tool sizes a full duct layout by equal friction with tags and a BOQ per FCU.",
+   "a": "Ahmed Maher",
+   "date": "2026-12-05",
+   "url": "https://lnkd.in/p/dRc4N9TW",
+   "added": "2026-12-06",
+   "tags": [
+    "AutoCAD",
+    "HVAC",
+    "MEP",
+    "Quantity Takeoff"
+   ]
+  },
+  {
+   "id": "45638dac",
+   "c": "opensource",
+   "title": "RebarCuttingOptimizer: تقطيع بأقل هالك",
+   "desc": "تطبيق مفتوح المصدر لـ cutting optimization لأسياخ الحديد مع تقارير الموقع ومتابعة المخزن.",
+   "title_en": "RebarCuttingOptimizer: less rebar waste",
+   "desc_en": "Open-source app for rebar cutting optimization with site reports and stock tracking.",
+   "a": "Ahmed Abdelkhalek",
+   "date": "2026-12-06",
+   "url": "https://lnkd.in/p/dyV2QYwX",
+   "added": "2026-12-06",
+   "tags": [
+    "Open Source",
+    "Structural",
+    "Free"
+   ]
+  },
+  {
+   "id": "6d41f247",
+   "c": "addins",
+   "title": "ETABS → Revit: تسليح الأعمدة لحد الجدول",
+   "desc": "4 أدوات بتربط الأعمدة بالـ Unique Name، تختار الحديد وتكتبه في Revit وتطلع التفاصيل على لوحة.",
+   "title_en": "ETABS to Revit: column rebar to schedule",
+   "desc_en": "Four tools link columns by unique name, pick bars, write them to Revit and lay details on a sheet.",
+   "a": "Hossam Salah",
+   "date": "2026-12-06",
+   "url": "https://lnkd.in/p/dinG4yg9",
+   "added": "2026-12-06",
+   "tags": [
+    "ETABS",
+    "Revit",
+    "Structural",
+    "Shop Drawings"
+   ]
   }
  ],
  "note": "المصدر: بوستات الـ 1st connections في بحث LinkedIn، وكل اللي بيظهر في الـ Feed (2nd degree والصفحات والـ reposts). التاريخ تقريبي حسب عمر البوست وقت المسح."
