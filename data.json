@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "sections": [
   {
    "id": "ai",
@@ -14620,6 +14620,452 @@
     "Revit",
     "Structural",
     "Shop Drawings"
+   ]
+  },
+  {
+   "id": "9a61c2b8",
+   "c": "ai",
+   "title": "AI Samurai: من sketch لموديل Revit",
+   "desc": "بيحوّل الاسكتش والصور لموديل Revit ويعدّل العناصر بالـ prompts في 10 دقايق",
+   "title_en": "AI Samurai: from a sketch to a Revit model",
+   "desc_en": "Turns sketches and images into a Revit model and edits elements by prompt in 10 minutes",
+   "a": "Kristijan Vilibić",
+   "date": "2026-12-07",
+   "url": "https://lnkd.in/p/das2gr-A",
+   "added": "2026-12-07",
+   "tags": [
+    "AI",
+    "Revit",
+    "Sketch-to-BIM",
+    "Automation"
+   ]
+  },
+  {
+   "id": "b9f30526",
+   "c": "mcp",
+   "title": "BIM AGENT: 8 agents بيبنوا جوه Revit",
+   "desc": "Coordinator و8 agents (إنشائي ومعماري وكهرباء وصحي وتكييف) بيبنوا بيت بالترتيب ويقروا الكود",
+   "title_en": "BIM AGENT: 8 AI agents model in Revit",
+   "desc_en": "A coordinator and 8 discipline agents model a house in build order and cite local codes",
+   "a": "Felipe Saavedra",
+   "date": "2026-12-07",
+   "url": "https://lnkd.in/p/daG8grcf",
+   "added": "2026-12-07",
+   "tags": [
+    "AI Agents",
+    "Revit",
+    "Multi-agent",
+    "Coordination"
+   ]
+  },
+  {
+   "id": "23b4cff9",
+   "c": "ideas",
+   "title": "4D: كمبوند فلل بـ 109 ألف عنصر",
+   "desc": "Revit وNavisworks وP6 في Unreal Engine: المشروع بيتبني يوم بيوم قبل التنفيذ",
+   "title_en": "4D: a villa compound with 109k elements",
+   "desc_en": "Revit, Navisworks and P6 linked in Unreal Engine so the project builds day by day before site work",
+   "a": "Maisra Ali",
+   "date": "2026-12-07",
+   "url": "https://lnkd.in/p/dRrca-z2",
+   "added": "2026-12-07",
+   "tags": [
+    "4D",
+    "Unreal Engine",
+    "Primavera P6",
+    "Navisworks"
+   ]
+  },
+  {
+   "id": "af724a5b",
+   "c": "ideas",
+   "title": "Power BI + BIM: متابعة التقدم",
+   "desc": "داشبورد Power BI مربوط بالموديل بيوضح تقدم كل تخصص بالنسبة والألوان",
+   "title_en": "Power BI + BIM: progress tracking",
+   "desc_en": "A Power BI dashboard tied to the BIM model shows each discipline progress by percent and color",
+   "a": "Sarim Shoaib",
+   "date": "2026-12-07",
+   "url": "https://lnkd.in/p/dRaktjdq",
+   "added": "2026-12-07",
+   "tags": [
+    "Power BI",
+    "BIM",
+    "Progress",
+    "Dashboard"
+   ]
+  },
+  {
+   "id": "19c00656",
+   "c": "ai",
+   "title": "VIKTOR: أتمتة التصميم بالـ AI",
+   "desc": "شرح بالعربي لمنصة VIKTOR اللي بتبني تطبيقات تصميم هندسي بالذكاء الاصطناعي",
+   "title_en": "VIKTOR: design automation with AI",
+   "desc_en": "An Arabic walkthrough of VIKTOR, a platform for building engineering design apps with AI",
+   "a": "Omar Selim",
+   "date": "2026-12-07",
+   "url": "https://lnkd.in/p/dJYpgVvt",
+   "added": "2026-12-07",
+   "tags": [
+    "AI",
+    "Automation",
+    "Engineering Apps"
+   ]
+  },
+  {
+   "id": "59eb675b",
+   "c": "ideas",
+   "title": "AI في الـ FM: 4 استخدامات",
+   "desc": "التنبؤ بالأعطال وفرز البلاغات وترشيد الطاقة وتقارير الـ CMMS، بشرط بيانات نضيفة",
+   "title_en": "AI in FM: 4 practical uses",
+   "desc_en": "Predictive maintenance, ticket triage, energy savings and CMMS reports, if the data is clean",
+   "a": "Sanhory Mohamed",
+   "date": "2026-12-07",
+   "url": "https://lnkd.in/p/dyr2Eqyx",
+   "added": "2026-12-07",
+   "tags": [
+    "AI",
+    "Facility Management",
+    "Maintenance"
+   ]
+  },
+  {
+   "id": "1dd02dc1",
+   "c": "ai",
+   "title": "Claude: مجسم Samsara جوه Revit",
+   "desc": "أعاد بناء القطعة الفنية المتحركة Samsara في Revit بـ Claude في حوالي 3 ساعات",
+   "title_en": "Claude: the Samsara kinetic piece in Revit",
+   "desc_en": "Rebuilt the moving art piece Samsara inside Revit with Claude in about three hours",
+   "a": "Ibrahim Bader",
+   "date": "2026-12-07",
+   "url": "https://lnkd.in/p/deeh6Ukr",
+   "added": "2026-12-07",
+   "tags": [
+    "Claude",
+    "Revit",
+    "Parametric"
+   ]
+  },
+  {
+   "id": "b42bf42f",
+   "c": "tools",
+   "title": "Baukit: snapping بيفهم نيتك",
+   "desc": "أداة تصميم بيوت بتدّي أولوية للنقطة اللي بتتحرك ناحيتها وتمد خطوط المحاذاة",
+   "title_en": "Baukit: intent-aware snapping",
+   "desc_en": "A house design tool that weights snap points by where you move and extends alignment guides",
+   "a": "Wojciech Dobry",
+   "date": "2026-12-07",
+   "url": "https://lnkd.in/p/d-kaQRpU",
+   "added": "2026-12-07",
+   "tags": [
+    "House Design",
+    "ConTech",
+    "Modeling"
+   ]
+  },
+  {
+   "id": "80473634",
+   "c": "addins",
+   "title": "GBIM: إدارة الـ clashes بين Navis وRevit",
+   "desc": "Clash Map وتقارير Excel وتحديث الحالات وClash Sync يفتح الـ clash في Revit بـ section box",
+   "title_en": "GBIM: clash workflow Navisworks to Revit",
+   "desc_en": "Clash map, Excel response sheets, status updates and Clash Sync that opens each clash in Revit",
+   "a": "Mohamed Ghaith",
+   "date": "2026-12-07",
+   "url": "https://lnkd.in/p/dSMXRM-b",
+   "added": "2026-12-07",
+   "tags": [
+    "Navisworks",
+    "Revit",
+    "Clash Detection",
+    "Coordination"
+   ]
+  },
+  {
+   "id": "b84e26bf",
+   "c": "addins",
+   "title": "Dynamo: Model-in-Place لـ Family",
+   "desc": "سكريبت Dynamo + Python بيحوّل عناصر الـ In-Place لـ RFA بالاسم والكاتيجوري",
+   "title_en": "Dynamo: Model-in-Place to family",
+   "desc_en": "A Dynamo + Python script converts in-place elements into reusable RFA families",
+   "a": "Rutuja Pardeshi",
+   "date": "2026-12-06",
+   "url": "https://lnkd.in/p/dup9B2eE",
+   "added": "2026-12-07",
+   "tags": [
+    "Dynamo",
+    "Python",
+    "Revit",
+    "Families"
+   ]
+  },
+  {
+   "id": "407882cb",
+   "c": "ai",
+   "title": "أداة تصميم بالطرح اتعملت بالـ AI",
+   "desc": "زعانف 100 مم وفراغ بيضة بتحركه فيطلع عقود وقبوات لحظيًا في المتصفح",
+   "title_en": "An AI-built tool that designs by subtraction",
+   "desc_en": "Fins plus a movable egg void carve arches and vaults live in the browser",
+   "a": "Chiang Ning (ARBV, PMP)",
+   "date": "2026-12-07",
+   "url": "https://lnkd.in/p/d5m2UiXX",
+   "added": "2026-12-07",
+   "tags": [
+    "AI",
+    "Parametric",
+    "three.js",
+    "Concept Design"
+   ]
+  },
+  {
+   "id": "7f03632d",
+   "c": "ai",
+   "title": "Claude: أداة relief بارامترية",
+   "desc": "بكرتين على ورقة بيطلع relief ثلاثي الأبعاد بالـ attractor point من غير Grasshopper",
+   "title_en": "Claude: a parametric relief tool",
+   "desc_en": "Two balls on a sheet drive a live 3D relief via an attractor point, no Grasshopper",
+   "a": "Chiang Ning (ARBV, PMP)",
+   "date": "2026-12-06",
+   "url": "https://lnkd.in/p/dfEgfmmx",
+   "added": "2026-12-07",
+   "tags": [
+    "Claude",
+    "Parametric",
+    "three.js"
+   ]
+  },
+  {
+   "id": "39e9ace1",
+   "c": "opensource",
+   "title": "P6 XER Viewer: الجدول في المتصفح",
+   "desc": "ملف HTML واحد بيفتح الـ xer لأي حد في الفريق ويتتبع العلاقات بين الأنشطة",
+   "title_en": "P6 XER Viewer: schedules in the browser",
+   "desc_en": "A single HTML file lets anyone open a .xer and trace activity links",
+   "a": "Indra Pandu Prasetyo",
+   "date": "2026-12-06",
+   "url": "https://lnkd.in/p/du2duFPP",
+   "added": "2026-12-07",
+   "tags": [
+    "Primavera P6",
+    "Scheduling",
+    "Open Source"
+   ],
+   "link": "https://github.com/indrapandu/project-toolkit/tree/main/tools/p6-xer-viewer",
+   "linkLabel": "GitHub"
+  },
+  {
+   "id": "7044a98e",
+   "c": "ai",
+   "title": "Probe Lab: فحص Revit بالـ prompt",
+   "desc": "مع Antigravity فحص Fire Rating لـ 441 عنصر وعمل check قابل للتكرار بيروح للعنصر",
+   "title_en": "Probe Lab: Revit QA by prompt",
+   "desc_en": "With Antigravity it audited fire ratings on 441 elements and built a reusable check",
+   "a": "Han (sangbeom) Han",
+   "date": "2026-12-06",
+   "url": "https://lnkd.in/p/dGkpTGeh",
+   "added": "2026-12-07",
+   "tags": [
+    "AI",
+    "Revit",
+    "QA",
+    "Antigravity"
+   ]
+  },
+  {
+   "id": "8937450c",
+   "c": "ai",
+   "title": "AI: من اسكتش لمشروع Revit كامل",
+   "desc": "في 20 دقيقة من اسكتش بالقلم: جريدات وحوائط وأسقف وغرف وشيتات PDF",
+   "title_en": "AI: from a pencil sketch to a full Revit project",
+   "desc_en": "In 20 minutes one sketch became grids, walls, roofs, rooms, tags and PDF sheets",
+   "a": "Chuong Ho",
+   "date": "2026-12-07",
+   "url": "https://lnkd.in/p/d2iGuq_z",
+   "added": "2026-12-07",
+   "tags": [
+    "AI",
+    "Revit",
+    "Sketch-to-BIM"
+   ]
+  },
+  {
+   "id": "50510ad4",
+   "c": "opensource",
+   "title": "pyArchitect 1.5.0 لـ pyRevit",
+   "desc": "إصدار جديد من الإضافة المفتوحة المصدر، والتحديث من جوه pyRevit",
+   "title_en": "pyArchitect 1.5.0 for pyRevit",
+   "desc_en": "A new release of the open-source extension, updated straight from pyRevit",
+   "a": "Roman Golev",
+   "date": "2026-12-07",
+   "url": "https://lnkd.in/p/dCaPDaT6",
+   "added": "2026-12-07",
+   "tags": [
+    "pyRevit",
+    "Revit",
+    "Open Source"
+   ],
+   "link": "https://github.com/romangolev/pyArchitect/releases/tag/v1.5.0",
+   "linkLabel": "GitHub"
+  },
+  {
+   "id": "320172a5",
+   "c": "mcp",
+   "title": "pyRevit + MCP: agent بيبني G+2",
+   "desc": "AI agent بنى مناسيب وجريدات وقواعد وبلاطات من prompt، والمهندس بيراجع",
+   "title_en": "pyRevit + MCP: an agent models a G+2",
+   "desc_en": "An AI agent built levels, grids, footings and slabs from a prompt; the engineer still reviews",
+   "a": "Gourav Sakharkar",
+   "date": "2026-12-06",
+   "url": "https://lnkd.in/p/d-59X9nZ",
+   "added": "2026-12-07",
+   "tags": [
+    "MCP",
+    "pyRevit",
+    "AI Agents",
+    "Structural"
+   ]
+  },
+  {
+   "id": "a5447e9d",
+   "c": "ideas",
+   "title": "4D كامل جوه Power BI",
+   "desc": "IFC بـ 484 MB بيتبني أسبوع بأسبوع في Power BI جنب تقارير التكلفة والتقدم",
+   "title_en": "A full 4D model inside Power BI",
+   "desc_en": "A 484 MB IFC plays week by week in Power BI next to cost and progress reports",
+   "a": "Flinker",
+   "date": "2026-12-07",
+   "url": "https://lnkd.in/p/dTQByG9N",
+   "added": "2026-12-07",
+   "tags": [
+    "4D",
+    "Power BI",
+    "IFC"
+   ]
+  },
+  {
+   "id": "bb58e65d",
+   "c": "addins",
+   "title": "MOSTAFA-TOOL: مكتبة لوحات الكهرباء",
+   "desc": "MDB وSMDB وDB وATS وUPS بالمقاسات حسب IEC أو أبوظبي أو دبي أو NEMA",
+   "title_en": "MOSTAFA-TOOL: electrical panel library",
+   "desc_en": "MDB, SMDB, DB, ATS and UPS sized to IEC, Abu Dhabi, Dubai or NEMA standards",
+   "a": "Mostafa Ahmed Razak",
+   "date": "2026-12-06",
+   "url": "https://lnkd.in/p/debyVvqc",
+   "added": "2026-12-07",
+   "tags": [
+    "Revit",
+    "Electrical",
+    "MEP",
+    "Families"
+   ]
+  },
+  {
+   "id": "075e312c",
+   "c": "addins",
+   "title": "Dynamo: Toposolid من Point Cloud",
+   "desc": "بيختار الـ point cloud وكثافة النقاط ويعمل Toposolid أوتوماتيك",
+   "title_en": "Dynamo: Toposolid from a point cloud",
+   "desc_en": "Pick the point cloud and density and it builds the Revit toposolid automatically",
+   "a": "Mayur Rathod",
+   "date": "2026-12-06",
+   "url": "https://lnkd.in/p/drT3NCzi",
+   "added": "2026-12-07",
+   "tags": [
+    "Dynamo",
+    "Revit",
+    "Point Cloud",
+    "Scan-to-BIM"
+   ]
+  },
+  {
+   "id": "ae2345f2",
+   "c": "ideas",
+   "title": "سايب رخص سوفت وير بـ 5000 يورو",
+   "desc": "بعد 14 سنة بيبني أدواته بالـ AI، وبيسأل: هل ده هروب من vendor lock-in ولا قيد جديد؟",
+   "title_en": "Dropping €5,000 software licenses",
+   "desc_en": "After 14 years he builds his own tools with AI and asks if this is a new lock-in",
+   "a": "Marcin Pszczolka",
+   "date": "2026-12-07",
+   "url": "https://lnkd.in/p/dXEpzqMw",
+   "added": "2026-12-07",
+   "tags": [
+    "AI",
+    "Software",
+    "Vendor lock-in"
+   ]
+  },
+  {
+   "id": "8896cda0",
+   "c": "tools",
+   "title": "SketchDeck 3.0: حصر من القطاعات",
+   "desc": "دبل كليك على callout القطاع يفتح جنب البلان وتروح الكميات لبند القطاع",
+   "title_en": "SketchDeck 3.0: section takeoffs",
+   "desc_en": "Double-click a section callout to open it beside the plan and file quantities under it",
+   "a": "SketchDeck.ai",
+   "date": "2026-12-07",
+   "url": "https://lnkd.in/p/dEi_kRGT",
+   "added": "2026-12-07",
+   "tags": [
+    "Estimating",
+    "Takeoff",
+    "Quantities"
+   ],
+   "link": "https://www.sketchdeck.ai",
+   "linkLabel": "sketchdeck.ai"
+  },
+  {
+   "id": "616e5b51",
+   "c": "courses",
+   "title": "ورشة Power BI with AI مجانية",
+   "desc": "تسجيل ورشة: تصميم بالـ AI ورسومات SVG وPower BI Desktop for App",
+   "title_en": "Free Power BI with AI workshop",
+   "desc_en": "A workshop recording: AI design help, SVG visuals and Power BI Desktop for App",
+   "a": "Abdullah Abu Elayyan",
+   "date": "2026-12-06",
+   "url": "https://lnkd.in/p/daQNxBU4",
+   "added": "2026-12-07",
+   "tags": [
+    "Power BI",
+    "AI",
+    "Dashboard"
+   ],
+   "link": "https://drive.google.com/drive/folders/1dAKY_etEHapyh6F6J3erUmZU-NDgvJdC",
+   "linkLabel": "Google Drive"
+  },
+  {
+   "id": "363c72eb",
+   "c": "ai",
+   "title": "Claude Code + Google Earth: Testfit",
+   "desc": "من أرض فاضية لـ envelope و3 massing وحساب FSI و19 rule check في أقل من 10 دقايق",
+   "title_en": "Claude Code + Google Earth: test fit",
+   "desc_en": "From an empty plot to an envelope, 3 massing options, FSI and 19 rule checks in 10 minutes",
+   "a": "Naman Mehta",
+   "date": "2026-12-06",
+   "url": "https://lnkd.in/p/dRGdm5dc",
+   "added": "2026-12-07",
+   "tags": [
+    "Claude Code",
+    "Feasibility",
+    "Massing",
+    "Python"
+   ]
+  },
+  {
+   "id": "98c1b890",
+   "c": "ideas",
+   "title": "4D/5D لمسجد Palm Jebel Ali",
+   "desc": "87 نشاط مربوطين بـ 5496 عنصر مع الـ BoQ عشان تشوف الخطة بتتبني",
+   "title_en": "4D/5D for the Palm Jebel Ali Mosque",
+   "desc_en": "87 activities linked to 5,496 elements and the BoQ so the plan can be watched",
+   "a": "Muhammad Asif, PMP, OSE, PEC",
+   "date": "2026-12-07",
+   "url": "https://lnkd.in/p/dEXnkdV9",
+   "added": "2026-12-07",
+   "tags": [
+    "4D",
+    "5D",
+    "Scheduling",
+    "IFC"
    ]
   }
  ],
