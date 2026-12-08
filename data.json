@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "sections": [
   {
    "id": "ai",
@@ -15066,6 +15066,435 @@
     "5D",
     "Scheduling",
     "IFC"
+   ]
+  },
+  {
+   "id": "59b8d942",
+   "c": "addins",
+   "title": "Gravity Network: شبكة صرف في Civil 3D",
+   "desc": "أداة مجانية بتعمل 220 مانهول و239 ماسورة أوتوماتيك في دقايق",
+   "title_en": "Gravity Network: sewer networks in Civil 3D",
+   "desc_en": "A free tool that places 220 manholes and 239 pipes automatically in minutes",
+   "a": "Ahmed Ali",
+   "date": "2026-12-08",
+   "url": "https://lnkd.in/p/dzpxfZUH",
+   "added": "2026-12-08",
+   "tags": [
+    "Civil 3D",
+    "Infrastructure",
+    "Drainage",
+    "Automation"
+   ]
+  },
+  {
+   "id": "5c111aa4",
+   "c": "addins",
+   "title": "Split Floor: تقسيم الأرضيات بالـ sketch",
+   "desc": "أول plugin ليه على Autodesk App Store بيقسم الفلور لـ floors حسب حدود الـ sketch",
+   "title_en": "Split Floor: split floors by sketch lines",
+   "desc_en": "His first App Store plugin splits one floor into separate floors per sketch region",
+   "a": "Karim Bakry",
+   "date": "2026-12-08",
+   "url": "https://lnkd.in/p/dVY9VWFQ",
+   "added": "2026-12-08",
+   "tags": [
+    "Revit",
+    "Floors",
+    "Autodesk App Store"
+   ],
+   "link": "https://marketplace.autodesk.com/apps/2f7be2f5-50e7-4a82-9eda-1992daffddf5",
+   "linkLabel": "Autodesk App Store"
+  },
+  {
+   "id": "5bb5f8cf",
+   "c": "tools",
+   "title": "Facade Automation: منصة الواجهات أونلاين",
+   "desc": "5 أدوات تصنيع للزجاج والفلاشينج والكيرتن وول والقباب من المتصفح والموبايل",
+   "title_en": "Facade Automation: a facade platform online",
+   "desc_en": "Five fabrication tools for glass, flashing, curtain walls and domes in the browser",
+   "a": "Shaban Mahmoud",
+   "date": "2026-12-08",
+   "url": "https://lnkd.in/p/djB_2wgd",
+   "added": "2026-12-08",
+   "tags": [
+    "Facade",
+    "Fabrication",
+    "Curtain Wall"
+   ],
+   "link": "https://facadeautomation.com",
+   "linkLabel": "facadeautomation.com"
+  },
+  {
+   "id": "ba41d150",
+   "c": "opensource",
+   "title": "That Open Platform: الإطلاق الرسمي",
+   "desc": "محرك 3D وتطبيق Coordinator وتطبيق drafting وCDE كامل وموديلر متوافق مع IFC",
+   "title_en": "That Open Platform: official launch",
+   "desc_en": "A 3D engine, coordinator, drafting app, full CDE and an IFC-compatible modeller",
+   "a": "Antonio González Viegas",
+   "date": "2026-12-07",
+   "url": "https://lnkd.in/p/dqkEQZJV",
+   "added": "2026-12-08",
+   "tags": [
+    "That Open",
+    "IFC",
+    "CDE",
+    "Web BIM"
+   ]
+  },
+  {
+   "id": "b9673351",
+   "c": "ideas",
+   "title": "C4D: الـ P6 بيحرك موديل برج 15 دور",
+   "desc": "814 نشاط مربوطين بـ 1757 عنصر مع Baseline مقابل Actual والتأخير بالأحمر",
+   "title_en": "C4D: P6 drives a 15-storey tower model",
+   "desc_en": "814 activities linked to 1,757 elements, baseline vs actual with delays in red",
+   "a": "Hamaad Nawaz",
+   "date": "2026-12-07",
+   "url": "https://lnkd.in/p/dtnrB2f6",
+   "added": "2026-12-08",
+   "tags": [
+    "4D",
+    "Primavera P6",
+    "Scheduling"
+   ]
+  },
+  {
+   "id": "f35eff85",
+   "c": "ai",
+   "title": "Spacio: دراسة جدوى واختبار القوانين",
+   "desc": "شرح بالعربي لـ Spacio للمصممين: feasibility واختبار اشتراطات البناء قبل التنفيذ",
+   "title_en": "Spacio: feasibility and code checks",
+   "desc_en": "An Arabic walkthrough of Spacio for designers: feasibility and zoning checks early",
+   "a": "Omar Selim",
+   "date": "2026-12-07",
+   "url": "https://lnkd.in/p/dvbjXPj5",
+   "added": "2026-12-08",
+   "tags": [
+    "AI",
+    "Feasibility",
+    "Zoning"
+   ]
+  },
+  {
+   "id": "6d34f8b3",
+   "c": "ideas",
+   "title": "Autodesk: إعدادات Advanced AI للـ Hubs",
+   "desc": "نصيحة لمديري الـ Hubs يراجعوا إعدادات الـ AI الجديدة لـ Forma حسب متطلبات العميل",
+   "title_en": "Autodesk: Advanced AI settings for hubs",
+   "desc_en": "Hub admins should review the new Forma AI settings against client requirements",
+   "a": "Adam Sheather",
+   "date": "2026-12-07",
+   "url": "https://lnkd.in/p/dth-swAU",
+   "added": "2026-12-08",
+   "tags": [
+    "Autodesk",
+    "Forma",
+    "AI",
+    "Governance"
+   ]
+  },
+  {
+   "id": "dbd5b7f2",
+   "c": "ideas",
+   "title": "الفرق بين إنك تعمل حاجة وتبني نظام",
+   "desc": "أدواته بتتجمع في نظام واحد وبتتحسن بالاستخدام، والـ recursion الأوتوماتيك بالـ agents ما نفعش",
+   "title_en": "Making things vs building systems",
+   "desc_en": "His apps roll up into one system that improves with use; automatic agent recursion failed",
+   "a": "Jed Sanford",
+   "date": "2026-12-07",
+   "url": "https://lnkd.in/p/dWkNQGAF",
+   "added": "2026-12-08",
+   "tags": [
+    "AI",
+    "Tools",
+    "Systems"
+   ],
+   "link": "https://designs-os.com/tools/",
+   "linkLabel": "designs-os.com"
+  },
+  {
+   "id": "0636e09d",
+   "c": "mcp",
+   "title": "مكتب فيه 11 AI partner",
+   "desc": "فريق agents بأدوار وقواعد: مالية وتخطيط وقانوني وهندسة، والصعب كان كتابة القواعد",
+   "title_en": "An office of 11 AI partners",
+   "desc_en": "A team of agents with roles and rule books; writing the rules was the hard part",
+   "a": "Mahmoud Fikry",
+   "date": "2026-12-07",
+   "url": "https://lnkd.in/p/dyNFnscK",
+   "added": "2026-12-08",
+   "tags": [
+    "AI Agents",
+    "Management",
+    "Multi-agent"
+   ]
+  },
+  {
+   "id": "3d836402",
+   "c": "mcp",
+   "title": "Tekla MCP Server: Claude بيبني في Tekla",
+   "desc": "شرح بالعربي لربط Claude بـ Tekla Structures: جريدات وكمرات وأعمدة وكونكشنز من غير ماوس",
+   "title_en": "Tekla MCP Server: Claude models in Tekla",
+   "desc_en": "An Arabic guide to linking Claude with Tekla: grids, beams, columns and connections",
+   "a": "Abdullah Ali",
+   "date": "2026-12-07",
+   "url": "https://lnkd.in/p/d9kssEHa",
+   "added": "2026-12-08",
+   "tags": [
+    "MCP",
+    "Tekla",
+    "Claude",
+    "Steel"
+   ]
+  },
+  {
+   "id": "5581a477",
+   "c": "addins",
+   "title": "PT Shop 26.07: البنشنج أوتوماتيك",
+   "desc": "بيقرا الـ Stud Rails من RAM Concept ويضيف الحد الأدنى حسب ACI 318 في جدول",
+   "title_en": "PT Shop 26.07: automatic punching details",
+   "desc_en": "Reads RAM Concept stud rails and adds ACI 318 minimum punching in a schedule",
+   "a": "Ahmed Fayez",
+   "date": "2026-12-08",
+   "url": "https://lnkd.in/p/d6JK7fKN",
+   "added": "2026-12-08",
+   "tags": [
+    "Post-Tensioning",
+    "RAM Concept",
+    "Shop Drawings"
+   ]
+  },
+  {
+   "id": "eb229a81",
+   "c": "mcp",
+   "title": "DeSimone: Claude بيعمل التفاصيل في Revit",
+   "desc": "MCP server بيخلي Claude يعمل drafting views وأبعاد وannotations والمهندس بيراجع",
+   "title_en": "DeSimone: Claude drafts details in Revit",
+   "desc_en": "An MCP server lets Claude build drafting views, dimensions and notes for review",
+   "a": "Dileep Chandrashekhar",
+   "date": "2026-12-07",
+   "url": "https://lnkd.in/p/df9Fa8X5",
+   "added": "2026-12-08",
+   "tags": [
+    "MCP",
+    "Claude",
+    "Revit",
+    "Detailing"
+   ]
+  },
+  {
+   "id": "64fe5ae6",
+   "c": "opensource",
+   "title": "Open CAD Studio على Android",
+   "desc": "برنامج CAD مفتوح المصدر بـ Rust: افتح وارسم وعدّل DWG/DXF على الموبايل",
+   "title_en": "Open CAD Studio on Android",
+   "desc_en": "An open-source Rust CAD app: open, draw and edit DWG/DXF on your phone",
+   "a": "Hakan Seven",
+   "date": "2026-12-07",
+   "url": "https://lnkd.in/p/dhmiYEZY",
+   "added": "2026-12-08",
+   "tags": [
+    "CAD",
+    "DWG",
+    "Open Source",
+    "Mobile"
+   ],
+   "link": "https://www.opencadstudio.com/download/",
+   "linkLabel": "opencadstudio.com"
+  },
+  {
+   "id": "a37dd36a",
+   "c": "addins",
+   "title": "SAFE FROM ETABS: موديلات SAFE أوتوماتيك",
+   "desc": "اتعمل بالـ AI: بيصدّر الأدوار ويعمل موديل SAFE لكل دور بالأحمال والتسليح",
+   "title_en": "SAFE FROM ETABS: SAFE models in one click",
+   "desc_en": "Built with AI, it exports each storey to its own SAFE model with loads and rebar",
+   "a": "Ahmed Mekawey",
+   "date": "2026-12-07",
+   "url": "https://lnkd.in/p/dghGWDQi",
+   "added": "2026-12-08",
+   "tags": [
+    "ETABS",
+    "SAFE",
+    "Structural",
+    "AI"
+   ]
+  },
+  {
+   "id": "ba4a9dd2",
+   "c": "ai",
+   "title": "Opus 5.5: نفس الفيلم بأسلوب رسم",
+   "desc": "حوّل فيلم الكابينة الجاهزة لنسخة axonometric بخطوط زرقا عشان تتعرض على العميل",
+   "title_en": "Opus 5.5: the same film as a drawing",
+   "desc_en": "He turned his prefab cabin film into a blue-line axonometric version for clients",
+   "a": "Chiang Ning (ARBV, PMP)",
+   "date": "2026-12-08",
+   "url": "https://lnkd.in/p/dsqAsewD",
+   "added": "2026-12-08",
+   "tags": [
+    "Claude",
+    "Visualization",
+    "Prefab"
+   ]
+  },
+  {
+   "id": "d9e811ce",
+   "c": "addins",
+   "title": "Live Clash Alert: تنبيه وانت بترسم",
+   "desc": "أداة جديدة في IK STR بتنبهك بالـ clash لحظة الموديلينج في Revit",
+   "title_en": "Live Clash Alert: clashes while you model",
+   "desc_en": "A new IK STR tool flags clashes in Revit the moment you model them",
+   "a": "Ismail Kotb, Ph.D. STR.",
+   "date": "2026-12-07",
+   "url": "https://lnkd.in/p/dRCJ5J_H",
+   "added": "2026-12-08",
+   "tags": [
+    "Revit",
+    "Clash Detection",
+    "Coordination"
+   ]
+  },
+  {
+   "id": "6847310c",
+   "c": "ideas",
+   "title": "5D مربوط بجدول P6",
+   "desc": "الموقع بيتبني بالوقت مع S-curve والتكلفة والمسار الحرج في شاشة واحدة",
+   "title_en": "5D model linked to the P6 schedule",
+   "desc_en": "The site builds over time with S-curves, cost and critical path on one screen",
+   "a": "Mohanad Said PMP® I RMP®",
+   "date": "2026-12-07",
+   "url": "https://lnkd.in/p/dSKv7WJP",
+   "added": "2026-12-08",
+   "tags": [
+    "5D",
+    "Primavera P6",
+    "Cost"
+   ]
+  },
+  {
+   "id": "2a199a75",
+   "c": "addins",
+   "title": "Dynamo: Balance أحمال اللوحة",
+   "desc": "سكريبت بيوزع الأحمال على الفازات أوتوماتيك في الـ Panel Schedule",
+   "title_en": "Dynamo: balance panel loads",
+   "desc_en": "A script that spreads loads across phases on the chosen panel schedule",
+   "a": "Tawfek Bhns",
+   "date": "2026-12-08",
+   "url": "https://lnkd.in/p/dRGc8Pvh",
+   "added": "2026-12-08",
+   "tags": [
+    "Dynamo",
+    "Electrical",
+    "MEP"
+   ],
+   "link": "https://www.mediafire.com/file/4p1gbqw79vj4fyp/BALANCE.dyn/file",
+   "linkLabel": "MediaFire"
+  },
+  {
+   "id": "08caa28e",
+   "c": "addins",
+   "title": "FKFlow Connect: Revit ⇄ SketchUp",
+   "desc": "مزامنة لحظية في الاتجاهين بين Revit وSketchUp بضغطة واحدة",
+   "title_en": "FKFlow Connect: Revit to SketchUp sync",
+   "desc_en": "Real-time two-way sync between Revit and SketchUp in one click",
+   "a": "bariq wani",
+   "date": "2026-12-07",
+   "url": "https://lnkd.in/p/dR4uRDhF",
+   "added": "2026-12-08",
+   "tags": [
+    "Revit",
+    "SketchUp",
+    "Interoperability"
+   ],
+   "link": "https://fkflow.io",
+   "linkLabel": "fkflow.io"
+  },
+  {
+   "id": "6c470276",
+   "c": "ai",
+   "title": "Cosmic Studio: تصميم إنشائي أوتوماتيك",
+   "desc": "بعد تصميم البيت وملف الترخيص، بقى بيعمل التصميم الإنشائي للأحمال والزلازل",
+   "title_en": "Cosmic Studio: automated structural design",
+   "desc_en": "After the home design and permit set, it now designs structure for loads and quakes",
+   "a": "Sasha Jokic",
+   "date": "2026-12-07",
+   "url": "https://lnkd.in/p/dEKRh2Ff",
+   "added": "2026-12-08",
+   "tags": [
+    "AI",
+    "Structural",
+    "Permitting"
+   ]
+  },
+  {
+   "id": "9cd4be18",
+   "c": "tools",
+   "title": "P6 لـ HTML: تقرير التقدم الشهري",
+   "desc": "بيصدّر بيانات التقدم من Primavera لداشبورد HTML تفاعلي سهل المشاركة",
+   "title_en": "P6 to HTML: monthly progress reports",
+   "desc_en": "Exports P6 progress into an interactive HTML dashboard that is easy to share",
+   "a": "Abuzar PE",
+   "date": "2026-12-07",
+   "url": "https://lnkd.in/p/dywZdi56",
+   "added": "2026-12-08",
+   "tags": [
+    "Primavera P6",
+    "Reporting",
+    "Dashboard"
+   ],
+   "link": "https://drive.google.com/drive/folders/1FHVCjX2j-9ZRhxXM_MWupeHftl4AzLRv",
+   "linkLabel": "Google Drive"
+  },
+  {
+   "id": "1807b4c7",
+   "c": "ideas",
+   "title": "AI للحصر: من 20 يوم لـ 2",
+   "desc": "Kencopa اليابانية: agent الحصر بيلوّن مصدر كل كمية ويعلّم اللي محتاج مراجعة",
+   "title_en": "AI takeoff: from 20 days to 2",
+   "desc_en": "Kencopa found an AI takeoff agent cut work 10x and marks what needs review",
+   "a": "Kareem Safwat",
+   "date": "2026-12-07",
+   "url": "https://lnkd.in/p/dbwzD6js",
+   "added": "2026-12-08",
+   "tags": [
+    "AI",
+    "Quantity Takeoff",
+    "Estimating"
+   ]
+  },
+  {
+   "id": "4d4d3d5a",
+   "c": "ai",
+   "title": "AIBIMTool + Fable 5.2: مبنى 8 أدوار",
+   "desc": "من prompt واحد: 370 حائط و222 باب و15 سلم و90 غرفة في أقل من 5 دقايق",
+   "title_en": "AIBIMTool + Fable 5.2: an 8-storey model",
+   "desc_en": "One prompt: 370 walls, 222 doors, 15 stairs and 90 rooms in under 5 minutes",
+   "a": "Mastery of Digital",
+   "date": "2026-12-07",
+   "url": "https://lnkd.in/p/dUJxYtGA",
+   "added": "2026-12-08",
+   "tags": [
+    "AI",
+    "Text-to-BIM",
+    "Revit"
+   ]
+  },
+  {
+   "id": "933c3893",
+   "c": "tools",
+   "title": "أداة تحليل أسعار البنود",
+   "desc": "خامات بالهالك وعمالة ومعدات ومصروفات وربح لحد سعر الوحدة والضريبة",
+   "title_en": "A tool for unit price analysis",
+   "desc_en": "Materials with waste, labour, plant, overheads and profit up to the unit rate and VAT",
+   "a": "Ramiz Awamry",
+   "date": "2026-12-08",
+   "url": "https://lnkd.in/p/damwPcjB",
+   "added": "2026-12-08",
+   "tags": [
+    "Estimating",
+    "Pricing",
+    "Cost"
    ]
   }
  ],
