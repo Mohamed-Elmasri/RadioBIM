@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "sections": [
   {
    "id": "ai",
@@ -15496,6 +15496,400 @@
     "Pricing",
     "Cost"
    ]
+  },
+  {
+   "id": "c19a65ce",
+   "c": "tools",
+   "title": "TeamSync: إدارة الـ issues في BIM",
+   "desc": "منصة لمتابعة مشاكل التنسيق بين الفرق وتوزيعها ومتابعة حلها في مكان واحد",
+   "title_en": "TeamSync: BIM issue management",
+   "desc_en": "A platform to log, assign and track coordination issues across teams in one place",
+   "a": "Waleed Yasin",
+   "date": "2026-12-08",
+   "url": "https://lnkd.in/p/dycwkSwd",
+   "added": "2026-12-09",
+   "tags": [
+    "BIM",
+    "Issues",
+    "Coordination"
+   ],
+   "link": "https://teamsync.top-matrix.com/",
+   "linkLabel": "teamsync.top-matrix.com"
+  },
+  {
+   "id": "0dd69c87",
+   "c": "ai",
+   "title": "LookX AI: شرح للمعماريين",
+   "desc": "شرح بالعربي لأداة LookX لتوليد صور وتصورات معمارية بالـ AI",
+   "title_en": "LookX AI: a guide for architects",
+   "desc_en": "An Arabic walkthrough of LookX for generating architectural visuals with AI",
+   "a": "Omar Selim",
+   "date": "2026-12-08",
+   "url": "https://lnkd.in/p/dQURgzQs",
+   "added": "2026-12-09",
+   "tags": [
+    "AI",
+    "Visualization",
+    "Architecture"
+   ]
+  },
+  {
+   "id": "d58fa43d",
+   "c": "ai",
+   "title": "Rayon: تخطيط المساقط أونلاين",
+   "desc": "شرح بالعربي لـ Rayon لرسم وتوزيع المساقط من المتصفح بمساعدة الـ AI",
+   "title_en": "Rayon: floor plans in the browser",
+   "desc_en": "An Arabic walkthrough of Rayon for drawing and laying out plans in the browser",
+   "a": "Omar Selim",
+   "date": "2026-12-08",
+   "url": "https://lnkd.in/p/dXHQC4sq",
+   "added": "2026-12-09",
+   "tags": [
+    "AI",
+    "Floor Plans",
+    "Web"
+   ]
+  },
+  {
+   "id": "6035de11",
+   "c": "ideas",
+   "title": "بلدية دبي: فحص الاشتراطات بالـ AI",
+   "desc": "BLSA بيراجع المخططات على اشتراطات البناء أوتوماتيك قبل الترخيص",
+   "title_en": "Dubai Municipality: AI code checks",
+   "desc_en": "BLSA reviews drawings against building rules automatically before permits",
+   "a": "Dr. Ibrahim Fahdah",
+   "date": "2026-12-08",
+   "url": "https://lnkd.in/p/dRph2pYW",
+   "added": "2026-12-09",
+   "tags": [
+    "AI",
+    "Code Compliance",
+    "Permitting",
+    "Dubai"
+   ]
+  },
+  {
+   "id": "3d59de16",
+   "c": "mcp",
+   "title": "PMO فيه 13 موظف AI",
+   "desc": "مكتب إدارة مشروعات كامل بـ agents ليهم أدوار: تخطيط وتكاليف وتقارير ومخاطر",
+   "title_en": "A PMO staffed by 13 AI agents",
+   "desc_en": "A full project management office run by role-based agents for planning, cost and risk",
+   "a": "Mostafa Abdelmonem",
+   "date": "2026-12-08",
+   "url": "https://lnkd.in/p/dTyKrduz",
+   "added": "2026-12-09",
+   "tags": [
+    "AI Agents",
+    "PMO",
+    "Project Management"
+   ]
+  },
+  {
+   "id": "5748c6ea",
+   "c": "ideas",
+   "title": "Clash detection: من 9 دقايق لـ 15 ثانية",
+   "desc": "فحص التعارضات شغال في المتصفح مباشرة وبسرعة أعلى بكتير من الحلول المعتادة",
+   "title_en": "Clash detection: 9 minutes down to 15 s",
+   "desc_en": "Clash detection running right in the browser, far faster than the usual tools",
+   "a": "Sébastien GOUBIER",
+   "date": "2026-12-08",
+   "url": "https://lnkd.in/p/d9FFVNGG",
+   "added": "2026-12-09",
+   "tags": [
+    "Clash Detection",
+    "Web BIM",
+    "Performance"
+   ]
+  },
+  {
+   "id": "588cade5",
+   "c": "ai",
+   "title": "Spotscale: من رسومات 2D لـ 3D بالـ AI",
+   "desc": "بيدمج رسومات الكباري القديمة مع الفوتوجرامتري ويطلع موديل 3D",
+   "title_en": "Spotscale: 2D drawings to 3D with AI",
+   "desc_en": "Generative AI merges legacy bridge drawings with photogrammetry into a 3D model",
+   "a": "Ludvig Emgård",
+   "date": "2026-12-08",
+   "url": "https://lnkd.in/p/dcqvaVJv",
+   "added": "2026-12-09",
+   "tags": [
+    "AI",
+    "Reality Capture",
+    "Bridges"
+   ],
+   "link": "https://www.spotscale.com/",
+   "linkLabel": "spotscale.com"
+  },
+  {
+   "id": "db9f188a",
+   "c": "addins",
+   "title": "Manhole Studio لـ Civil 3D",
+   "desc": "بديل أسهل من Part Builder لعمل مقاسات المانهولات والغرف المخصصة",
+   "title_en": "Manhole Studio for Civil 3D",
+   "desc_en": "An easier alternative to Part Builder for custom manhole and chamber sizes",
+   "a": "Fathi Waled Ali",
+   "date": "2026-12-08",
+   "url": "https://lnkd.in/p/dYFB9uCU",
+   "added": "2026-12-09",
+   "tags": [
+    "Civil 3D",
+    "Infrastructure",
+    "Drainage"
+   ]
+  },
+  {
+   "id": "60b88038",
+   "c": "addins",
+   "title": "من Revit لحسابات الحريق الهيدروليكية",
+   "desc": "بياخد شبكة الإطفاء من الموديل ويطلع الحسابات الهيدروليكية في دقايق",
+   "title_en": "Revit to fire hydraulic calculations",
+   "desc_en": "Takes the fire network from the model and runs hydraulic calcs in minutes",
+   "a": "Mostafa Hamdy",
+   "date": "2026-12-08",
+   "url": "https://lnkd.in/p/d9HBFurf",
+   "added": "2026-12-09",
+   "tags": [
+    "Revit",
+    "Fire Fighting",
+    "MEP",
+    "Hydraulics"
+   ]
+  },
+  {
+   "id": "69debcc8",
+   "c": "ai",
+   "title": "HMA BIM: منصة IFC اتبنت بالـ AI",
+   "desc": "مهندس مكانش بيبرمج عمل منصة لعرض وفحص ملفات IFC بمساعدة الـ AI",
+   "title_en": "HMA BIM: an IFC platform built with AI",
+   "desc_en": "An engineer who could not code built an IFC viewing and checking platform with AI",
+   "a": "Hector Muñoz",
+   "date": "2026-12-08",
+   "url": "https://lnkd.in/p/dbSPsUuh",
+   "added": "2026-12-09",
+   "tags": [
+    "AI",
+    "IFC",
+    "Web BIM"
+   ]
+  },
+  {
+   "id": "77fde861",
+   "c": "tools",
+   "title": "مراجعة تصميم أوتوماتيك 24/7",
+   "desc": "pipeline بيراجع ملفات المقاولين باستمرار من غير LLM ومع تتبع كامل",
+   "title_en": "24/7 automated design review",
+   "desc_en": "A pipeline that audits subcontractor files nonstop, without LLMs, fully traceable",
+   "a": "Edmundo Herrera, M.S.,P.E.",
+   "date": "2026-12-08",
+   "url": "https://lnkd.in/p/dcV9WMpC",
+   "added": "2026-12-09",
+   "tags": [
+    "QA/QC",
+    "Design Review",
+    "Automation"
+   ]
+  },
+  {
+   "id": "da8ba6fe",
+   "c": "ai",
+   "title": "AI بيعمل تسليح القواعد في Revit",
+   "desc": "prompt بسيط والـ agent سأل أسئلة وعمل حديد القاعدة المختارة",
+   "title_en": "AI creates foundation rebar in Revit",
+   "desc_en": "A simple prompt; the agent asked questions, then placed rebar in the foundation",
+   "a": "Gábor Schnierer",
+   "date": "2026-12-08",
+   "url": "https://lnkd.in/p/dY5bUj3T",
+   "added": "2026-12-09",
+   "tags": [
+    "AI",
+    "Revit",
+    "Rebar",
+    "AI Agents"
+   ]
+  },
+  {
+   "id": "e89beee1",
+   "c": "tools",
+   "title": "Dashboard المكتب الفني: إصدار جديد",
+   "desc": "متابعة المستخلصات والتقدم المالي بالـ charts والحضور ومهام المكتب الفني",
+   "title_en": "Technical office dashboard: new release",
+   "desc_en": "Tracks invoices and financial progress in charts, attendance and office tasks",
+   "a": "Ahmed Abdelkhalek",
+   "date": "2026-12-09",
+   "url": "https://lnkd.in/p/daRy5sXM",
+   "added": "2026-12-09",
+   "tags": [
+    "Dashboard",
+    "Technical Office",
+    "Excel"
+   ]
+  },
+  {
+   "id": "1b2b84e0",
+   "c": "opensource",
+   "title": "ifc2ca اتدمج في IfcOpenShell",
+   "desc": "بيحوّل موديل IFC الإنشائي لموديل تحليل، والتحديث بقى جزء من المشروع",
+   "title_en": "ifc2ca merged into IfcOpenShell",
+   "desc_en": "Turns a structural IFC model into an analysis model; his update is now merged",
+   "a": "Ioannis Christovasilis",
+   "date": "2026-12-08",
+   "url": "https://lnkd.in/p/dggx2NcW",
+   "added": "2026-12-09",
+   "tags": [
+    "IfcOpenShell",
+    "IFC",
+    "Structural",
+    "Open Source"
+   ],
+   "link": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10389",
+   "linkLabel": "GitHub"
+  },
+  {
+   "id": "9834d5c6",
+   "c": "tools",
+   "title": "Rhino Sync: viewer في المتصفح",
+   "desc": "افتح ملف 3dm للمشروع وشوف الموديل بيتحدث لحظيا والفريق شغال",
+   "title_en": "Rhino Sync: a live web viewer",
+   "desc_en": "Open the project 3dm in a browser and watch it update while the team works",
+   "a": "Mauro Sabiu",
+   "date": "2026-12-08",
+   "url": "https://lnkd.in/p/dhQZairQ",
+   "added": "2026-12-09",
+   "tags": [
+    "Rhino",
+    "Collaboration",
+    "Web Viewer"
+   ],
+   "link": "http://sync.mksdtech.com/viewer",
+   "linkLabel": "sync.mksdtech.com"
+  },
+  {
+   "id": "caa67959",
+   "c": "opensource",
+   "title": "تصميم إنشائي بالكود البيروفي: مفتوح",
+   "desc": "تطبيق تصميم عناصر إنشائية هينزل مجاني ومفتوح المصدر على GitHub قريب",
+   "title_en": "Peruvian-code structural app: open source",
+   "desc_en": "His structural element design app will be free and open source on GitHub soon",
+   "a": "Luis Enrique Maldonado de la Torre",
+   "date": "2026-12-08",
+   "url": "https://lnkd.in/p/d3zH4Ksj",
+   "added": "2026-12-09",
+   "tags": [
+    "Structural",
+    "Open Source",
+    "Design Codes"
+   ]
+  },
+  {
+   "id": "4094f639",
+   "c": "addins",
+   "title": "BBS من Tekla بدل Excel",
+   "desc": "جداول تكسيح الحديد بتطلع من موديل Tekla وتتحدث مع كل revision",
+   "title_en": "BBS from Tekla instead of Excel",
+   "desc_en": "Bar bending schedules come from the Tekla model and update with each revision",
+   "a": "Ali Alfaraj",
+   "date": "2026-12-09",
+   "url": "https://lnkd.in/p/duBvWa5E",
+   "added": "2026-12-09",
+   "tags": [
+    "Tekla",
+    "Rebar",
+    "BBS"
+   ]
+  },
+  {
+   "id": "32262cf4",
+   "c": "opensource",
+   "title": "Commonplace Kernel: kernel مفتوح للعمارة",
+   "desc": "kernel موديلينج مفتوح المصدر مبني على أسطح \"ورقية\" زي أغلب مواد المباني",
+   "title_en": "Commonplace Kernel: open kernel for AEC",
+   "desc_en": "An open-source modeling kernel for architecture built around paper-like surfaces",
+   "a": "John Bacus",
+   "date": "2026-12-08",
+   "url": "https://lnkd.in/p/d-w-xxPm",
+   "added": "2026-12-09",
+   "tags": [
+    "Open Source",
+    "Geometry Kernel",
+    "Modeling"
+   ],
+   "link": "https://github.com/commonplace-technologies/kernel",
+   "linkLabel": "GitHub"
+  },
+  {
+   "id": "4fbe9d9b",
+   "c": "ai",
+   "title": "AutoBOM: BOQ من المخططات بالـ AI",
+   "desc": "بيقرا كل شيت ويطلع الكميات وكل كمية ليها مصدر تقدر تراجعه",
+   "title_en": "AutoBOM: BOQs from drawings with AI",
+   "desc_en": "Reads every sheet and builds quantities, each one traced back for review",
+   "a": "Saleh Ahmad",
+   "date": "2026-12-08",
+   "url": "https://lnkd.in/p/dU-N4iq3",
+   "added": "2026-12-09",
+   "tags": [
+    "AI",
+    "Quantity Takeoff",
+    "BOQ"
+   ],
+   "link": "https://autobom.aafaq.ai",
+   "linkLabel": "autobom.aafaq.ai"
+  },
+  {
+   "id": "7499300a",
+   "c": "tools",
+   "title": "Parametric Play: واجهات بارامترية",
+   "desc": "كتل حرة بجلود voronoi وdiagrid وpatterns بمعادلات وحركة",
+   "title_en": "Parametric Play: parametric facades",
+   "desc_en": "Free-form volumes with voronoi, diagrid or pattern skins driven by formulas",
+   "a": "Alessandro Miele",
+   "date": "2026-12-08",
+   "url": "https://lnkd.in/p/dxrptcMW",
+   "added": "2026-12-09",
+   "tags": [
+    "Parametric",
+    "Facade",
+    "Computational Design"
+   ]
+  },
+  {
+   "id": "6da1d42d",
+   "c": "ai",
+   "title": "KS Studio: AI بيراجع التصميم الإنشائي",
+   "desc": "بيعلّم العمود اللي فوق طاقته حسب BS 8110 ويشرح السبب بالأرقام",
+   "title_en": "KS Studio: AI checks the structure",
+   "desc_en": "Flags an over-capacity column under BS 8110 and shows why with the numbers",
+   "a": "Kehinde Ayobade",
+   "date": "2026-12-08",
+   "url": "https://lnkd.in/p/dzkqhaEv",
+   "added": "2026-12-09",
+   "tags": [
+    "AI",
+    "Structural",
+    "Design Check"
+   ],
+   "link": "https://studio.ksdigital.tech",
+   "linkLabel": "studio.ksdigital.tech"
+  },
+  {
+   "id": "d8fa0fee",
+   "c": "tools",
+   "title": "Swept Path Lab: مسارات دوران العربيات",
+   "desc": "أداة ويب لرسم مسارات دوران المركبات مع دليل استخدام كامل",
+   "title_en": "Swept Path Lab: vehicle swept paths",
+   "desc_en": "A web tool for vehicle swept path analysis, with a full user manual",
+   "a": "Ricardo _Pombo",
+   "date": "2026-12-08",
+   "url": "https://lnkd.in/p/dJFJiygv",
+   "added": "2026-12-09",
+   "tags": [
+    "Roads",
+    "Swept Path",
+    "Web Tool"
+   ],
+   "link": "https://rpomboiol-png.github.io/Swept-Path-Lab/",
+   "linkLabel": "GitHub Pages"
   }
  ],
  "note": "المصدر: بوستات الـ 1st connections في بحث LinkedIn، وكل اللي بيظهر في الـ Feed (2nd degree والصفحات والـ reposts). التاريخ تقريبي حسب عمر البوست وقت المسح."
