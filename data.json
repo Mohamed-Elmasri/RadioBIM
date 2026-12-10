@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "sections": [
   {
    "id": "ai",
@@ -15890,6 +15890,447 @@
    ],
    "link": "https://rpomboiol-png.github.io/Swept-Path-Lab/",
    "linkLabel": "GitHub Pages"
+  },
+  {
+   "id": "dd6fa538",
+   "c": "addins",
+   "title": "TwinMark: تأشير برج واحد والباقي يتبعه",
+   "desc": "add-in مجاني للبوديوم بأبراج متكررة: التاجات والأبعاد بتتنقل للنسخ المعكوسة والملفوفة",
+   "title_en": "TwinMark: annotate one tower, twins follow",
+   "desc_en": "A free add-in for podiums with repeated towers: tags and dimensions follow every copy",
+   "a": "Eslam Fayez",
+   "date": "2026-12-10",
+   "url": "https://lnkd.in/p/dJ7HMt22",
+   "added": "2026-12-10",
+   "tags": [
+    "Revit",
+    "Annotation",
+    "Linked Models"
+   ]
+  },
+  {
+   "id": "d1c3ed76",
+   "c": "mcp",
+   "title": "باب منزلق بارامتري بـ MCP في Revit",
+   "desc": "عيلة SD-01 كاملة بالفتحة والهاردوير والتثبيت اتبنت بـ OpenCode وMCP والـ API",
+   "title_en": "A parametric sliding door via MCP",
+   "desc_en": "A full SD-01 Revit family with opening, hardware and fixings built with OpenCode and MCP",
+   "a": "Mohab Sameh",
+   "date": "2026-12-09",
+   "url": "https://lnkd.in/p/dc7ND-y5",
+   "added": "2026-12-10",
+   "tags": [
+    "MCP",
+    "Revit",
+    "Families",
+    "OpenCode"
+   ]
+  },
+  {
+   "id": "46dc6b26",
+   "c": "ai",
+   "title": "SiteTwin AI: توأم رقمي بتكلمه",
+   "desc": "نموذج digital twin للموقع بـ ArcGIS: بتسأل والـ orchestrator بيوزع على 8 agents",
+   "title_en": "SiteTwin AI: a digital twin you talk to",
+   "desc_en": "A construction twin on ArcGIS: you ask, an orchestrator routes it to one of 8 agents",
+   "a": "Hesham Gamal Gaafar",
+   "date": "2026-12-09",
+   "url": "https://lnkd.in/p/dkfk5SnF",
+   "added": "2026-12-10",
+   "tags": [
+    "AI Agents",
+    "Digital Twin",
+    "GIS"
+   ]
+  },
+  {
+   "id": "f20113d8",
+   "c": "addins",
+   "title": "أداة طباعة شيتات زي DiRoots",
+   "desc": "عملت أداتها للطباعة في Revit بدل ما تدفع في add-in جاهز",
+   "title_en": "A DiRoots-style sheet printing tool",
+   "desc_en": "She built her own Revit printing tool instead of paying for a ready add-in",
+   "a": "khloud diab",
+   "date": "2026-12-09",
+   "url": "https://lnkd.in/p/dtHuhj8s",
+   "added": "2026-12-10",
+   "tags": [
+    "Revit",
+    "Printing",
+    "Sheets"
+   ]
+  },
+  {
+   "id": "30296786",
+   "c": "ai",
+   "title": "Claude: من اسكتش لـ 9 لوحات DXF",
+   "desc": "اسكتش يدوي من غير مقياس بيتحول في 29 ثانية لمساقط وكهربا وهروب وقطاع",
+   "title_en": "Claude: a sketch to 9 DXF sheets",
+   "desc_en": "A hand sketch without scale becomes plans, electrical, egress and a section in 29 s",
+   "a": "Alejandro Barceló",
+   "date": "2026-12-10",
+   "url": "https://lnkd.in/p/deQddgH5",
+   "added": "2026-12-10",
+   "tags": [
+    "Claude",
+    "DXF",
+    "Drawings",
+    "AI"
+   ]
+  },
+  {
+   "id": "85d1956e",
+   "c": "mcp",
+   "title": "AI Catalyst Hub: شركة بموظفين AI",
+   "desc": "مقر افتراضي فيه 18 agent بأدوار وصلاحيات، وKanban وصندوق موافقات للمراجعة",
+   "title_en": "AI Catalyst Hub: a company of AI staff",
+   "desc_en": "A virtual HQ with 18 role-based agents, a Kanban board and an approvals inbox",
+   "a": "BASEM MAGDY",
+   "date": "2026-12-10",
+   "url": "https://lnkd.in/p/dRFY4Fx6",
+   "added": "2026-12-10",
+   "tags": [
+    "AI Agents",
+    "Management",
+    "Multi-agent"
+   ]
+  },
+  {
+   "id": "c9a29511",
+   "c": "addins",
+   "title": "Abbild: من IFC لـ Revit native",
+   "desc": "بيحوّل موديلات IFC من ArchiCAD وغيره لعناصر Revit أصلية بدل إعادة الموديلينج",
+   "title_en": "Abbild: IFC to native Revit",
+   "desc_en": "Converts IFC models from ArchiCAD and others into native Revit elements, no remodelling",
+   "a": "Elena Efremova",
+   "date": "2026-12-09",
+   "url": "https://lnkd.in/p/dFyFRdry",
+   "added": "2026-12-10",
+   "tags": [
+    "IFC",
+    "Revit",
+    "Interoperability"
+   ]
+  },
+  {
+   "id": "7bffdfcf",
+   "c": "addins",
+   "title": "Scan-to-BIM: المواسير بضغطة",
+   "desc": "نموذج أولي بيعمل الحوائط والكابل تراي والمواسير من الـ point cloud أوتوماتيك",
+   "title_en": "Scan-to-BIM: all pipes in one click",
+   "desc_en": "A prototype that builds walls, cable trays and pipes from point clouds automatically",
+   "a": "Amit Kumar",
+   "date": "2026-12-09",
+   "url": "https://lnkd.in/p/dGc9J66N",
+   "added": "2026-12-10",
+   "tags": [
+    "Scan to BIM",
+    "Point Cloud",
+    "Revit",
+    "MEP"
+   ]
+  },
+  {
+   "id": "8c23ab16",
+   "c": "mcp",
+   "title": "MR MCP HUB: أكتر من 1700 أداة MCP",
+   "desc": "موقع بيجمع MCP tools لـ Revit وAutoCAD وETABS وSAP2000 وTekla وPrimavera",
+   "title_en": "MR MCP HUB: 1,700+ MCP tools",
+   "desc_en": "A site collecting MCP tools for Revit, AutoCAD, ETABS, SAP2000, Tekla and Primavera",
+   "a": "Mahmoud Reda",
+   "date": "2026-12-09",
+   "url": "https://lnkd.in/p/du-cTaTJ",
+   "added": "2026-12-10",
+   "tags": [
+    "MCP",
+    "Revit",
+    "ETABS",
+    "Library"
+   ],
+   "link": "https://mr-mcp-hub.vercel.app/",
+   "linkLabel": "mr-mcp-hub.vercel.app"
+  },
+  {
+   "id": "70e0806c",
+   "c": "addins",
+   "title": "Other Files: عائلات من مشاريع قديمة",
+   "desc": "هات العائلات من مشاريعك السابقة من غير ما تفتح الملفات",
+   "title_en": "Other Files: families from old projects",
+   "desc_en": "Pull families from previous projects without opening the files",
+   "a": "Ramanohisoa ANDRIANIRINA",
+   "date": "2026-12-10",
+   "url": "https://lnkd.in/p/dCWuKxYb",
+   "added": "2026-12-10",
+   "tags": [
+    "Revit",
+    "Families",
+    "Productivity"
+   ]
+  },
+  {
+   "id": "6b27c2a3",
+   "c": "addins",
+   "title": "FlexiData: أكواد التصنيف في Revit",
+   "desc": "بيكتب أكواد DIN 276 وUniclass وCoClass في البارامترات ويبني IDs بنمط",
+   "title_en": "FlexiData: classification codes in Revit",
+   "desc_en": "Writes DIN 276, Uniclass or CoClass codes to parameters and builds IDs from patterns",
+   "a": "Taras Vyslotskyj",
+   "date": "2026-12-10",
+   "url": "https://lnkd.in/p/dnMqmHFr",
+   "added": "2026-12-10",
+   "tags": [
+    "Revit",
+    "Classification",
+    "Parameters"
+   ]
+  },
+  {
+   "id": "83456a15",
+   "c": "addins",
+   "title": "Dynamo: Alignments وProfiles في Civil 3D",
+   "desc": "سكريبت بواجهة بيحوّل خطوط الطرق لـ Alignments ويعمل Profiles وViews",
+   "title_en": "Dynamo: alignments and profiles in Civil 3D",
+   "desc_en": "A script with a UI turns road centerlines into alignments, profiles and views",
+   "a": "Aya Moftah",
+   "date": "2026-12-09",
+   "url": "https://lnkd.in/p/dMuMacT5",
+   "added": "2026-12-10",
+   "tags": [
+    "Dynamo",
+    "Civil 3D",
+    "Roads"
+   ]
+  },
+  {
+   "id": "bcc436e0",
+   "c": "addins",
+   "title": "MH Navisworks Add-in: تنسيق أسرع",
+   "desc": "add-in لـ Navisworks 2024-2027 بيختصر الخطوات المتكررة في إدارة الـ clashes",
+   "title_en": "MH Navisworks Add-in: faster coordination",
+   "desc_en": "A Navisworks 2024-2027 add-in that cuts repetitive clicks in clash management",
+   "a": "Mohamed Hassan",
+   "date": "2026-12-09",
+   "url": "https://lnkd.in/p/dCrvFbnE",
+   "added": "2026-12-10",
+   "tags": [
+    "Navisworks",
+    "Clash Detection",
+    "Coordination"
+   ],
+   "link": "https://drive.google.com/file/d/1wgtIq6eo-QjqCh5OoY2q6vb6_RifesM-/view",
+   "linkLabel": "Google Drive"
+  },
+  {
+   "id": "64bc7f96",
+   "c": "opensource",
+   "title": "Racine-Lidar-F: موديل مفتوح للـ LiDAR",
+   "desc": "موديل open-weight بيصنّف كل نقطة في LiDAR الجوي لـ 7 فئات ويطلع توأم 3D",
+   "title_en": "Racine-Lidar-F: open model for LiDAR",
+   "desc_en": "An open-weight model labels every aerial LiDAR point in 7 classes for a 3D twin",
+   "a": "André-Louis ROCHET",
+   "date": "2026-12-09",
+   "url": "https://lnkd.in/p/dzj6vhG9",
+   "added": "2026-12-10",
+   "tags": [
+    "LiDAR",
+    "Point Cloud",
+    "AI",
+    "Open Source"
+   ]
+  },
+  {
+   "id": "55db6ba6",
+   "c": "tools",
+   "title": "Progress KPI 3D: موديل 4D في Power BI",
+   "desc": "visual مخصص بيعرض موديل GLB بألوان الحالة والكميات من غير برامج 4D",
+   "title_en": "Progress KPI 3D: 4D inside Power BI",
+   "desc_en": "A custom visual shows a GLB model with status colours and quantities, no 4D software",
+   "a": "Jensen Antony (PMP, MMUP)",
+   "date": "2026-12-10",
+   "url": "https://lnkd.in/p/daE8Nqb9",
+   "added": "2026-12-10",
+   "tags": [
+    "Power BI",
+    "4D",
+    "Progress Tracking"
+   ]
+  },
+  {
+   "id": "7a1eb34a",
+   "c": "ai",
+   "title": "Digital twin فيزيائي للتصميم الإنشائي",
+   "desc": "الـ LLM بيغلط أقل لما يبني twin من الرسومات، ومعاه فحص لمسار الأحمال",
+   "title_en": "Physics digital twins for structures",
+   "desc_en": "LLMs err less once a twin is built from drawings, plus an automated load path check",
+   "a": "Devansh Patel",
+   "date": "2026-12-09",
+   "url": "https://lnkd.in/p/darY4KWP",
+   "added": "2026-12-10",
+   "tags": [
+    "AI Agents",
+    "Structural",
+    "Digital Twin"
+   ]
+  },
+  {
+   "id": "6f2907c0",
+   "c": "ai",
+   "title": "Adarcus: من CAD لـ Revit بالـ AI",
+   "desc": "3 لوحات CAD معمارية وصحية وتكييف بتتحول لموديل Revit من غير إعادة رسم",
+   "title_en": "Adarcus: CAD to Revit with AI",
+   "desc_en": "Three CAD sheets for architecture, plumbing and HVAC become a Revit model, no redrawing",
+   "a": "Jose María Salcedo Sánchez",
+   "date": "2026-12-10",
+   "url": "https://lnkd.in/p/dgnvNCjf",
+   "added": "2026-12-10",
+   "tags": [
+    "AI",
+    "CAD to BIM",
+    "Revit"
+   ]
+  },
+  {
+   "id": "2a77103c",
+   "c": "tools",
+   "title": "Excel: 9 تحققات زلازل ورياح",
+   "desc": "Modal Mass وPeriod والـ Drift والـ Irregularities بمعادلات شغالة من مشروع 22 دور",
+   "title_en": "Excel: 9 seismic and wind checks",
+   "desc_en": "Modal mass, period, drift and irregularity checks with live formulas from a 22-storey job",
+   "a": "Fathy Gamal",
+   "date": "2026-12-09",
+   "url": "https://lnkd.in/p/df7nVzqx",
+   "added": "2026-12-10",
+   "tags": [
+    "Excel",
+    "Seismic",
+    "Structural"
+   ]
+  },
+  {
+   "id": "8b564573",
+   "c": "tools",
+   "title": "Typical Cross-Sections: قطاعات الطرق",
+   "desc": "أداة بتجمع القطاع النموذجي من بلوكات جاهزة للحارات والأرصفة والجزر",
+   "title_en": "Typical Cross-Sections: road sections",
+   "desc_en": "Builds road typical sections from ready blocks for lanes, kerbs, footways and medians",
+   "a": "Ricardo _Pombo",
+   "date": "2026-12-09",
+   "url": "https://lnkd.in/p/dKaQFvnN",
+   "added": "2026-12-10",
+   "tags": [
+    "Roads",
+    "CAD",
+    "Drawings"
+   ]
+  },
+  {
+   "id": "6fcf152d",
+   "c": "ai",
+   "title": "Geopogo + GPT-6.2: جولة من Revit",
+   "desc": "prompt واحد بيعمل جولة تفاعلية ray-traced بخامات واقعية ونهار وليل",
+   "title_en": "Geopogo + GPT-6.2: a tour from Revit",
+   "desc_en": "One prompt makes an interactive ray-traced tour with real materials, day and night",
+   "a": "Mike Hoppe",
+   "date": "2026-12-10",
+   "url": "https://lnkd.in/p/dY5m9bug",
+   "added": "2026-12-10",
+   "tags": [
+    "AI",
+    "Visualization",
+    "Revit"
+   ],
+   "link": "http://geopogo.ai",
+   "linkLabel": "geopogo.ai"
+  },
+  {
+   "id": "9e5b64c0",
+   "c": "mcp",
+   "title": "Rhino 9 MCP: تتبع رسومات قديمة",
+   "desc": "Claude قرا الرسومات والمقاسات المكتوبة بخط اليد ورسم المسقط والواجهات بالـ layers",
+   "title_en": "Rhino 9 MCP: tracing old drawings",
+   "desc_en": "Claude read old drawings and handwritten sizes, then drew plans and elevations in layers",
+   "a": "Morten Sylvest Nøhr",
+   "date": "2026-12-09",
+   "url": "https://lnkd.in/p/dupFw78i",
+   "added": "2026-12-10",
+   "tags": [
+    "MCP",
+    "Rhino",
+    "Claude",
+    "Drawings"
+   ]
+  },
+  {
+   "id": "e47da8db",
+   "c": "opensource",
+   "title": "Rhino Dock: Visual Studio مع Rhino",
+   "desc": "extension مجاني مفتوح المصدر بيربط Visual Studio بـ Rhino 8 و9 لتطوير Python",
+   "title_en": "Rhino Dock: Visual Studio for Rhino",
+   "desc_en": "A free open-source extension linking Visual Studio to Rhino 8 and 9 for Python work",
+   "a": "Johannes Kuhnen",
+   "date": "2026-12-09",
+   "url": "https://lnkd.in/p/d7aEhJ_5",
+   "added": "2026-12-10",
+   "tags": [
+    "Rhino",
+    "Python",
+    "Open Source"
+   ],
+   "link": "https://github.com/jkuhnen/RhinoDock",
+   "linkLabel": "GitHub"
+  },
+  {
+   "id": "10e67ad8",
+   "c": "courses",
+   "title": "ملخصات كورس AI Architecture Design",
+   "desc": "ملفات PDF لملخص المحاضرة السادسة والـ diagrams، اتعملت بـ Claude",
+   "title_en": "AI Architecture Design course notes",
+   "desc_en": "PDF summaries of session 6 and its diagrams, written with Claude",
+   "a": "Kerolos Yacoub",
+   "date": "2026-12-09",
+   "url": "https://lnkd.in/p/dZdSeRBg",
+   "added": "2026-12-10",
+   "tags": [
+    "Course",
+    "AI",
+    "Architecture"
+   ],
+   "link": "https://drive.google.com/drive/folders/1LJ5FrmCLMl6xa8ALG4tgGCgUAfpJaq42",
+   "linkLabel": "Google Drive"
+  },
+  {
+   "id": "e54bdfef",
+   "c": "tools",
+   "title": "Qonic: أول أدوات MEP",
+   "desc": "بيتا ديسمبر فيها أدوات للدكت والمواسير على نفس أساس الموديلينج المباشر",
+   "title_en": "Qonic: first MEP tools",
+   "desc_en": "The December beta adds duct and pipe tools on its direct solid modelling base",
+   "a": "Tiemen Strobbe",
+   "date": "2026-12-10",
+   "url": "https://lnkd.in/p/d4PzYD7W",
+   "added": "2026-12-10",
+   "tags": [
+    "Qonic",
+    "MEP",
+    "Cloud BIM"
+   ]
+  },
+  {
+   "id": "08b8833e",
+   "c": "ai",
+   "title": "Nano Banana 3 + Opus 5.5: إضاءة حية",
+   "desc": "رندر واحد بيتحول لصفحة فيها نور شمس وإضاءات بتتغير وparallax في المتصفح",
+   "title_en": "Nano Banana 3 + Opus 5.5: live relighting",
+   "desc_en": "One render becomes a page with live sunlight, switchable lamps and parallax",
+   "a": "Chiang Ning (ARBV, PMP)",
+   "date": "2026-12-10",
+   "url": "https://lnkd.in/p/djcpdnRA",
+   "added": "2026-12-10",
+   "tags": [
+    "AI",
+    "Visualization",
+    "Claude"
+   ]
   }
  ],
  "note": "المصدر: بوستات الـ 1st connections في بحث LinkedIn، وكل اللي بيظهر في الـ Feed (2nd degree والصفحات والـ reposts). التاريخ تقريبي حسب عمر البوست وقت المسح."
