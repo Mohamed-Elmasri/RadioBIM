@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-12",
  "sections": [
   {
    "id": "ai",
@@ -16330,6 +16330,417 @@
     "AI",
     "Visualization",
     "Claude"
+   ]
+  },
+  {
+   "id": "cd85764e",
+   "c": "addins",
+   "title": "Smart Lintel Generator: أعتاب LOD 400",
+   "desc": "أداة pyRevit بتعمل الأعتاب بمقاسها ومتمركزة ومربوطة صح لمئات الفتحات",
+   "title_en": "Smart Lintel Generator: LOD 400 lintels",
+   "desc_en": "A pyRevit tool that sizes, centres and joins lintels for hundreds of openings",
+   "a": "Hamdy Ashour",
+   "date": "2026-12-12",
+   "url": "https://lnkd.in/p/devw3F53",
+   "added": "2026-12-12",
+   "tags": [
+    "pyRevit",
+    "Revit",
+    "Lintels",
+    "Shop Drawings"
+   ]
+  },
+  {
+   "id": "7e0b1fbe",
+   "c": "mcp",
+   "title": "Structural Assistant: Claude جوه ETABS",
+   "desc": "بيربط Claude بـ ETABS وSAFE وSAP2000 وRevit وAutoCAD، و10 تراخيص مجانية لأسبوع",
+   "title_en": "Structural Assistant: Claude inside ETABS",
+   "desc_en": "Links Claude to ETABS, SAFE, SAP2000, Revit and AutoCAD; 10 free one-week licences",
+   "a": "Bola Melad Shawky",
+   "date": "2026-12-11",
+   "url": "https://lnkd.in/p/dUEhhk6x",
+   "added": "2026-12-12",
+   "tags": [
+    "Claude",
+    "ETABS",
+    "SAP2000",
+    "Structural"
+   ]
+  },
+  {
+   "id": "6873e409",
+   "c": "ideas",
+   "title": "pyRevit قرّب من سرعة C#",
+   "desc": "اختبار أداء على WebView2 3D Previewer ووصل لأداء قريب من C# بالتحسينات",
+   "title_en": "pyRevit gets close to C# speed",
+   "desc_en": "A WebView2 3D previewer test shows optimised pyRevit nearly matching C#",
+   "a": ".Erik Frits",
+   "date": "2026-12-11",
+   "url": "https://lnkd.in/p/dEdMzMT8",
+   "added": "2026-12-12",
+   "tags": [
+    "pyRevit",
+    "Performance",
+    "C#"
+   ]
+  },
+  {
+   "id": "877b6294",
+   "c": "courses",
+   "title": "Autodesk Forma: كورس عملي بالعربي",
+   "desc": "كورس مختصر على Udemy: إدارة المشروع والأعضاء والصلاحيات والداتا على الـ Cloud",
+   "title_en": "Autodesk Forma: a practical Arabic course",
+   "desc_en": "A short Udemy course on project admin, members, permissions and cloud data",
+   "a": "Mohamed Gamal",
+   "date": "2026-12-11",
+   "url": "https://lnkd.in/p/dB2JxyUc",
+   "added": "2026-12-12",
+   "tags": [
+    "Course",
+    "Autodesk Forma",
+    "Cloud BIM"
+   ],
+   "link": "https://www.udemy.com/course/autodeskforma/",
+   "linkLabel": "Udemy"
+  },
+  {
+   "id": "1f3c065e",
+   "c": "addins",
+   "title": "Combined & Raft: تسليح اللبشة أوتوماتيك",
+   "desc": "أداة بتولد تسليح اللبشة والقواعد المشتركة في Revit حتى للأشكال الصعبة",
+   "title_en": "Combined & Raft: automatic raft rebar",
+   "desc_en": "Generates rebar for rafts and combined footings in Revit, even complex shapes",
+   "a": "Hossam Khalaf",
+   "date": "2026-12-11",
+   "url": "https://lnkd.in/p/dev5jC4u",
+   "added": "2026-12-12",
+   "tags": [
+    "Revit",
+    "Rebar",
+    "Foundations"
+   ],
+   "link": "https://drive.google.com/drive/folders/1T_7sQnQyMSs-IK2S6ob9f3M5a0dx8Wvo",
+   "linkLabel": "Google Drive"
+  },
+  {
+   "id": "06fbcc52",
+   "c": "addins",
+   "title": "Dynamo: Station وOffset لنقط COGO",
+   "desc": "Dynamo Player بيكتب الـ station والـ offset في property set ويعرضها في الـ labels",
+   "title_en": "Dynamo: station and offset for COGO points",
+   "desc_en": "Dynamo Player writes station and offset to a property set and shows them in labels",
+   "a": "Ahmed Ali",
+   "date": "2026-12-11",
+   "url": "https://lnkd.in/p/dkRAV7MS",
+   "added": "2026-12-12",
+   "tags": [
+    "Dynamo",
+    "Civil 3D",
+    "Survey"
+   ]
+  },
+  {
+   "id": "2a58eaf6",
+   "c": "ai",
+   "title": "AI skill: شيت العمالة الشهري",
+   "desc": "بيقرا 4 تقارير أسبوعية ويملا إجمالي العمالة لكل فريق في التقرير الشهري",
+   "title_en": "AI skill: the monthly manpower sheet",
+   "desc_en": "Reads four weekly reports and fills each crew total in the monthly report",
+   "a": "Abdulrahman Ahmed",
+   "date": "2026-12-11",
+   "url": "https://lnkd.in/p/df-hqjs2",
+   "added": "2026-12-12",
+   "tags": [
+    "AI",
+    "Reporting",
+    "Site Management"
+   ]
+  },
+  {
+   "id": "63e3066a",
+   "c": "ai",
+   "title": "Claude skill: قراية الرسومات كاملة",
+   "desc": "بيقرا نص الـ PDF المخفي: كل tag وجدول بدل ما Claude يبص على صورة الصفحة",
+   "title_en": "Claude skill: read every drawing fully",
+   "desc_en": "Reads the hidden PDF text, every tag and schedule, not just a page image",
+   "a": "Hamza Abdul Jabbar",
+   "date": "2026-12-11",
+   "url": "https://lnkd.in/p/dt9gB7zi",
+   "added": "2026-12-12",
+   "tags": [
+    "Claude",
+    "Drawings",
+    "PDF"
+   ]
+  },
+  {
+   "id": "9e67805d",
+   "c": "mcp",
+   "title": "dos-win-mcp: Windows MCP أسرع",
+   "desc": "بناه بنفسه عشان الـ agentic testing يبقى أسرع وأرخص وأثبت من البدائل",
+   "title_en": "dos-win-mcp: a faster Windows MCP",
+   "desc_en": "He built his own Windows MCP for faster, cheaper, steadier agentic testing",
+   "a": "Jed Sanford",
+   "date": "2026-12-11",
+   "url": "https://lnkd.in/p/dusT2GHn",
+   "added": "2026-12-12",
+   "tags": [
+    "MCP",
+    "Windows",
+    "AI Agents"
+   ],
+   "link": "https://github.com/jedbjorn/dos-win-mcp",
+   "linkLabel": "GitHub"
+  },
+  {
+   "id": "720fa0fc",
+   "c": "mcp",
+   "title": "MCP for Revit: اسأل الموديل",
+   "desc": "سيرفر MCP محلي جوه Revit: هات المناسيب واعمل شيتات وعدّل البارامترات",
+   "title_en": "MCP for Revit: ask your model",
+   "desc_en": "A local MCP server inside Revit: list levels, create sheets, edit parameters",
+   "a": "Hady Hesham",
+   "date": "2026-12-11",
+   "url": "https://lnkd.in/p/d9qdGWvy",
+   "added": "2026-12-12",
+   "tags": [
+    "MCP",
+    "Revit",
+    "Claude"
+   ]
+  },
+  {
+   "id": "dfda4098",
+   "c": "courses",
+   "title": "ورشة: AI agent بيصمم كوبري مشاة",
+   "desc": "agent جرّب 16 layout ونزّل الحديد لـ 3947 كجم حسب Eurocode 3، ورشة 19 ديسمبر",
+   "title_en": "Workshop: an AI agent designs a footbridge",
+   "desc_en": "An agent swept 16 layouts down to 3,947 kg under Eurocode 3; live workshop 19 Dec",
+   "a": "Mohamed Adil",
+   "date": "2026-12-11",
+   "url": "https://lnkd.in/p/dYwEkAmY",
+   "added": "2026-12-12",
+   "tags": [
+    "AI Agents",
+    "Structural",
+    "Workshop",
+    "Steel"
+   ],
+   "link": "https://awatif.co/events/footbridge/",
+   "linkLabel": "awatif.co"
+  },
+  {
+   "id": "47ea337a",
+   "c": "addins",
+   "title": "RS-Appearance++ لـ Navisworks",
+   "desc": "Appearance Profiler بيقترح الإعدادات أوتوماتيك ويشتغل على 2025 لـ 2027",
+   "title_en": "RS-Appearance++ for Navisworks",
+   "desc_en": "An appearance profiler that suggests setups and works across 2025 to 2027",
+   "a": "Rafeek Saddak",
+   "date": "2026-12-11",
+   "url": "https://lnkd.in/p/dSh6-Nf2",
+   "added": "2026-12-12",
+   "tags": [
+    "Navisworks",
+    "Coordination",
+    "AI"
+   ]
+  },
+  {
+   "id": "4f11c098",
+   "c": "ai",
+   "title": "AI بيقسّم جدول الكميات لحزم توريد",
+   "desc": "بيطلّع البنود ويجمعها حسب التوريد: حديد وخرسانة وبلوك وتشطيبات وبينبه للغلط",
+   "title_en": "AI splits the BOQ into supply packages",
+   "desc_en": "Extracts items and groups them by supply package, flagging missing units",
+   "a": "Mostafa Kassab",
+   "date": "2026-12-11",
+   "url": "https://lnkd.in/p/dY7CAsbz",
+   "added": "2026-12-12",
+   "tags": [
+    "AI",
+    "BOQ",
+    "Procurement"
+   ]
+  },
+  {
+   "id": "e8fbd039",
+   "c": "addins",
+   "title": "Nodal.Design: الإصدار الرسمي",
+   "desc": "أدوات Revit بدأت بـ Conduit Offset وKick 90 وبقت حزمة كاملة",
+   "title_en": "Nodal.Design: official release",
+   "desc_en": "Revit tools that began with Conduit Offset and Kick 90 are now a full suite",
+   "a": "Edward Foster",
+   "date": "2026-12-11",
+   "url": "https://lnkd.in/p/dNDZmnZK",
+   "added": "2026-12-12",
+   "tags": [
+    "Revit",
+    "MEP",
+    "Conduit"
+   ],
+   "link": "https://github.com/ed-fos/Nodal.Design.Release/releases/tag/v2.0.0",
+   "linkLabel": "GitHub"
+  },
+  {
+   "id": "e5a3a546",
+   "c": "ideas",
+   "title": "900 قطعة فرش بسكريبت ونشر ويب",
+   "desc": "AI كتب كود Python وهو شغّله بـ Dynamo، والموديل اتنشر صفحة ويب من غير Revit",
+   "title_en": "900 furniture items by script, then web",
+   "desc_en": "AI wrote the Python, he ran it in Dynamo, and published the model as a web page",
+   "a": "David Keidan",
+   "date": "2026-12-10",
+   "url": "https://lnkd.in/p/dy-ikU4P",
+   "added": "2026-12-12",
+   "tags": [
+    "Dynamo",
+    "Python",
+    "Web Viewer"
+   ],
+   "link": "https://www.neoluxe.ru/nlx006/",
+   "linkLabel": "Web model"
+  },
+  {
+   "id": "674845ab",
+   "c": "ideas",
+   "title": "قايمة الـ BIM modelers الـ agentic",
+   "desc": "حصر لـ 7 أدوات موديلينج BIM بالـ agents كبديل محتمل لـ Revit",
+   "title_en": "A list of agentic BIM modellers",
+   "desc_en": "A roundup of seven agent-driven BIM modelling tools as Revit alternatives",
+   "a": "Pedro Enrique Pérez González",
+   "date": "2026-12-11",
+   "url": "https://lnkd.in/p/dZY_e8N2",
+   "added": "2026-12-12",
+   "tags": [
+    "AI Agents",
+    "BIM",
+    "Revit"
+   ]
+  },
+  {
+   "id": "5f620320",
+   "c": "courses",
+   "title": "كورس RAG من الصفر بالعربي",
+   "desc": "Embeddings وVector DBs وSemantic Search وChunking وبناء RAG System كامل",
+   "title_en": "A RAG course from scratch in Arabic",
+   "desc_en": "Embeddings, vector databases, semantic search, chunking and a full RAG build",
+   "a": "Amr Lotfy",
+   "date": "2026-12-11",
+   "url": "https://lnkd.in/p/drAHsF4b",
+   "added": "2026-12-12",
+   "tags": [
+    "Course",
+    "RAG",
+    "AI"
+   ]
+  },
+  {
+   "id": "bb3dc327",
+   "c": "tools",
+   "title": "Forma Data Management: Bulk Edit",
+   "desc": "عدّل خصائص ملفات كتير مرة واحدة في عرض زي الإكسيل",
+   "title_en": "Forma Data Management: bulk edit",
+   "desc_en": "Update attributes for many files at once in a spreadsheet-style view",
+   "a": "Ovais Hamid Mattoo",
+   "date": "2026-12-11",
+   "url": "https://lnkd.in/p/djF9zX-A",
+   "added": "2026-12-12",
+   "tags": [
+    "Autodesk Forma",
+    "Data Management",
+    "ACC"
+   ]
+  },
+  {
+   "id": "d7c3432b",
+   "c": "mcp",
+   "title": "Archana Agents: مساحة شغل مع الـ agent",
+   "desc": "تطبيق desktop للمعماريين يخططوا ويعدلوا مع AI agent على المشروع كله",
+   "title_en": "Archana Agents: a workspace with your agent",
+   "desc_en": "A desktop app for architects to plan and iterate with an AI agent across a project",
+   "a": "Evan Cerilli",
+   "date": "2026-12-11",
+   "url": "https://lnkd.in/p/dGZyHSbx",
+   "added": "2026-12-12",
+   "tags": [
+    "AI Agents",
+    "Revit",
+    "MCP"
+   ]
+  },
+  {
+   "id": "25b51a08",
+   "c": "ideas",
+   "title": "Revit AI clone: ينفع في الشغل؟",
+   "desc": "تجربة أداة شبه Revit بالـ AI: موديلينج وقطاعات وجداول واستيراد IFC",
+   "title_en": "A Revit AI clone: workflow-ready?",
+   "desc_en": "Testing an AI Revit lookalike on modelling, sections, schedules and IFC import",
+   "a": "Balkan Architect",
+   "date": "2026-12-11",
+   "url": "https://lnkd.in/p/dvBucRfB",
+   "added": "2026-12-12",
+   "tags": [
+    "AI",
+    "Revit",
+    "Review"
+   ]
+  },
+  {
+   "id": "e08a3eb8",
+   "c": "opensource",
+   "title": "revit-photo-match: موديل على صورة",
+   "desc": "أداة pyRevit مفتوحة بتحسب مكان الكاميرا من صورة تاريخية والموديل",
+   "title_en": "revit-photo-match: model onto a photo",
+   "desc_en": "An open-source pyRevit tool recovers the camera from a historic photo and BIM",
+   "a": "Anton Kaplun",
+   "date": "2026-12-11",
+   "url": "https://lnkd.in/p/dVw7T3bp",
+   "added": "2026-12-12",
+   "tags": [
+    "pyRevit",
+    "Open Source",
+    "Heritage"
+   ],
+   "link": "https://github.com/Antiksocool/revit-photo-match",
+   "linkLabel": "GitHub"
+  },
+  {
+   "id": "b91f553c",
+   "c": "tools",
+   "title": "NASQ: أدوات مجانية لإدارة المشروعات",
+   "desc": "11 لوج Excel للمستندات والتقديمات مع dashboards ومعادلات من غير VBA",
+   "title_en": "NASQ: free project management toolkit",
+   "desc_en": "Eleven Excel logs for documents and submittals with dashboards, no VBA",
+   "a": "Eslam Reda",
+   "date": "2026-12-11",
+   "url": "https://lnkd.in/p/dcGj2QHH",
+   "added": "2026-12-12",
+   "tags": [
+    "Excel",
+    "Document Control",
+    "Dashboard"
+   ],
+   "link": "https://eslam-reda-dc.github.io/nasq-project-solutions/resources/project-logs/ar.html",
+   "linkLabel": "NASQ"
+  },
+  {
+   "id": "1adbdfc8",
+   "c": "mcp",
+   "title": "Revit MCP + Drawing Interpreter skill",
+   "desc": "Claude قرا الرسومات وعمل المزاريب ومواسير الأمطار وحدّث الشبابيك حسب الجدول",
+   "title_en": "Revit MCP + a drawing interpreter skill",
+   "desc_en": "Claude read drawings, modelled gutters and downpipes and updated windows",
+   "a": "Syameer Shaharin",
+   "date": "2026-12-11",
+   "url": "https://lnkd.in/p/dXS4T99h",
+   "added": "2026-12-12",
+   "tags": [
+    "MCP",
+    "Revit",
+    "Claude",
+    "Drawings"
    ]
   }
  ],
