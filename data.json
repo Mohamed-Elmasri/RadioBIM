@@ -16742,6 +16742,329 @@
     "Claude",
     "Drawings"
    ]
+  },
+  {
+   "id": "84a4a5a9",
+   "c": "addins",
+   "title": "S Solver: مسار MEP أوتوماتيك",
+   "desc": "اختار عنصرين MEP وهو يلاقي أحسن مسار بينهم ويتفادى العوائق والمناسيب",
+   "title_en": "S Solver: automatic MEP routing",
+   "desc_en": "Pick two MEP elements and it finds the best route around obstacles and levels",
+   "a": "Mohamed Alaa",
+   "date": "2026-12-12",
+   "url": "https://lnkd.in/p/dSYfG4CU",
+   "added": "2026-12-12",
+   "tags": [
+    "Revit",
+    "MEP",
+    "Routing",
+    "RVTMate"
+   ]
+  },
+  {
+   "id": "10dbab9f",
+   "c": "ai",
+   "title": "Revit IntelliSearch: دوّر في الـ API بالكلام",
+   "desc": "اوصف اللي عاوز تبنيه وهو يطلعلك الـ methods والـ classes المناسبة لنسختك",
+   "title_en": "Revit IntelliSearch: search the API in words",
+   "desc_en": "Describe what you want to build and get the matching Revit API methods and classes",
+   "a": "Moustafa Safwat",
+   "date": "2026-12-12",
+   "url": "https://lnkd.in/p/dRX28ep5",
+   "added": "2026-12-12",
+   "tags": [
+    "Revit API",
+    "AI",
+    "Developers"
+   ],
+   "link": "https://msafwat.net/revit-ai-chat",
+   "linkLabel": "msafwat.net"
+  },
+  {
+   "id": "6d3beb70",
+   "c": "ideas",
+   "title": "BEP بالـ AI: إيه اللي بيتراجع فعلاً",
+   "desc": "الـ AI بيكتب BEP عام؛ المهم جدول الموديلات ومين بيعمل الـ Sleeves والـ MIDP بتواريخ",
+   "title_en": "AI-written BEPs: what reviewers check",
+   "desc_en": "AI writes generic BEPs; reviewers want model breakdown, real responsibilities, dated MIDP",
+   "a": "Abdullah Lotfy",
+   "date": "2026-12-12",
+   "url": "https://lnkd.in/p/d9weptq9",
+   "added": "2026-12-12",
+   "tags": [
+    "BEP",
+    "BIM Management",
+    "AI"
+   ]
+  },
+  {
+   "id": "d1cfc172",
+   "c": "mcp",
+   "title": "Orchestrator: بوابة لكل الـ AI agents",
+   "desc": "agents على كود دبي وأبوظبي بـ RAG، وagent مركزي يوجّه السؤال للصح",
+   "title_en": "Orchestrator: one gateway to many agents",
+   "desc_en": "RAG agents on Dubai and Abu Dhabi codes, routed by a central orchestrator agent",
+   "a": "Dr. Ibrahim Fahdah",
+   "date": "2026-12-12",
+   "url": "https://lnkd.in/p/dXzWRfnN",
+   "added": "2026-12-12",
+   "tags": [
+    "AI Agents",
+    "RAG",
+    "Building Codes"
+   ]
+  },
+  {
+   "id": "e2ba5b95",
+   "c": "ideas",
+   "title": "Gemini للمقاولات: skills وtasks",
+   "desc": "الـ skill هي الـ SOP بتاعتك، ووصّل Drive وMCP وشغّلها كـ task مش chat",
+   "title_en": "Gemini for construction: skills and tasks",
+   "desc_en": "A skill is your SOP; connect Drive or a custom MCP and run it as a task, not a chat",
+   "a": "Hamza Abdul Jabbar",
+   "date": "2026-12-11",
+   "url": "https://lnkd.in/p/d_w96wcU",
+   "added": "2026-12-12",
+   "tags": [
+    "Gemini",
+    "AI Skills",
+    "MCP",
+    "Construction"
+   ]
+  },
+  {
+   "id": "39d85574",
+   "c": "ideas",
+   "title": "CAD-BIM ولا ERP: مين الأول؟",
+   "desc": "الشغل كله داتا، والموديل الـ 3D مجرد dashboard؛ الأهم 4D و5D",
+   "title_en": "CAD-BIM or ERP: which comes first?",
+   "desc_en": "Construction runs on data; the 3D model is one dashboard and 4D/5D matter more",
+   "a": "Artem Boiko",
+   "date": "2026-12-11",
+   "url": "https://lnkd.in/p/ds_qhEDb",
+   "added": "2026-12-12",
+   "tags": [
+    "ERP",
+    "BIM",
+    "Data",
+    "5D"
+   ]
+  },
+  {
+   "id": "a00d1359",
+   "c": "ideas",
+   "title": "AI لسجل خطابات الضمان",
+   "desc": "بيطلّع الضمانات من كراسة الشروط ويبني سجل وينبهك قبل الانتهاء بـ 30 يوم",
+   "title_en": "AI for a bank guarantee register",
+   "desc_en": "Extracts guarantees from tender terms, builds a register and alerts 30 days ahead",
+   "a": "Mostafa Kassab",
+   "date": "2026-12-12",
+   "url": "https://lnkd.in/p/dQdyRxTk",
+   "added": "2026-12-12",
+   "tags": [
+    "AI",
+    "Contracts",
+    "Excel"
+   ]
+  },
+  {
+   "id": "9dc60ca1",
+   "c": "addins",
+   "title": "Cigarra: نوّم plugins الـ Grasshopper",
+   "desc": "أداة مجانية بتنيّم الـ plugins وتصحيها بـ profiles لكل مشروع، اتبنت بالـ AI",
+   "title_en": "Cigarra: put Grasshopper plugins to sleep",
+   "desc_en": "A free tool that sleeps and wakes Grasshopper plugins with per-project profiles",
+   "a": "Juan Ojeda",
+   "date": "2026-12-11",
+   "url": "https://lnkd.in/p/dhMSUh5Q",
+   "added": "2026-12-12",
+   "tags": [
+    "Grasshopper",
+    "Rhino",
+    "Plugin"
+   ],
+   "link": "https://www.food4rhino.com/en/app/cigarra",
+   "linkLabel": "food4Rhino"
+  },
+  {
+   "id": "30369860",
+   "c": "mcp",
+   "title": "CAD MCP: مين واقف فين؟",
+   "desc": "Autodesk في الأول بسيرفرات رسمية لـ Revit وAutoCAD، وSOLIDWORKS لسه community بس",
+   "title_en": "CAD MCP: where each vendor stands",
+   "desc_en": "Autodesk leads with official servers for Revit and AutoCAD; SOLIDWORKS is community only",
+   "a": "Ryan Bradshaw",
+   "date": "2026-12-11",
+   "url": "https://lnkd.in/p/djVi3NXU",
+   "added": "2026-12-12",
+   "tags": [
+    "MCP",
+    "CAD",
+    "Autodesk"
+   ]
+  },
+  {
+   "id": "499b155b",
+   "c": "ai",
+   "title": "من وصف مكتوب لموديل Tekla",
+   "desc": "AI كتب كود C# على Tekla Open API وبنى portal frame بالبولتات واللحامات",
+   "title_en": "From a written description to Tekla",
+   "desc_en": "AI wrote C# on the Tekla Open API to build a portal frame with bolts and welds",
+   "a": "Gledisa Toçi",
+   "date": "2026-12-11",
+   "url": "https://lnkd.in/p/d_XasXSY",
+   "added": "2026-12-12",
+   "tags": [
+    "Tekla",
+    "C#",
+    "AI",
+    "Steel"
+   ]
+  },
+  {
+   "id": "02a7d04b",
+   "c": "addins",
+   "title": "atomatiq Electrical Pack v1.1.0",
+   "desc": "إصدار جديد من حزمة أدوات الكهربا لـ Revit من atomatiq",
+   "title_en": "atomatiq Electrical Pack v1.1.0",
+   "desc_en": "A new release of the atomatiq electrical toolkit for Revit",
+   "a": "Sergey Zhebelev",
+   "date": "2026-12-12",
+   "url": "https://lnkd.in/p/dhdrY8hq",
+   "added": "2026-12-12",
+   "tags": [
+    "Revit",
+    "Electrical",
+    "AI"
+   ],
+   "link": "https://www.apps.atomatiq.io/electrical-pack",
+   "linkLabel": "atomatiq"
+  },
+  {
+   "id": "7d3af66a",
+   "c": "mcp",
+   "title": "حل خطأ 401 في Claude مع pyRevit",
+   "desc": "workaround لمشكلة ربط Claude بـ Revit عن طريق pyRevit MCP، وتحديث pyRevit بيبوظه",
+   "title_en": "Fix for error 401: Claude with pyRevit",
+   "desc_en": "A workaround for pairing Claude to Revit via pyRevit MCP; updating pyRevit breaks it",
+   "a": "Laura Shrestha",
+   "date": "2026-12-11",
+   "url": "https://lnkd.in/p/dJDMjzfF",
+   "added": "2026-12-12",
+   "tags": [
+    "MCP",
+    "pyRevit",
+    "Claude",
+    "Revit"
+   ],
+   "link": "https://github.com/mcp-servers-for-revit/mcp-server-for-revit-python/issues/73",
+   "linkLabel": "GitHub issue"
+  },
+  {
+   "id": "8984a392",
+   "c": "ideas",
+   "title": "njd.: أخف من IFC بكتير",
+   "desc": "صيغة ملف جديدة: قطاع نفق كامل بالقضبان والتسليح في أقل من 3 كيلوبايت",
+   "title_en": ".njd: far lighter than IFC",
+   "desc_en": "A new file format fits a tunnel section with rails and rebar in under 3 KB",
+   "a": "Thomas Zwielehner",
+   "date": "2026-12-11",
+   "url": "https://lnkd.in/p/dRjCWH-P",
+   "added": "2026-12-12",
+   "tags": [
+    "IFC",
+    "File Format",
+    "Infrastructure"
+   ]
+  },
+  {
+   "id": "56b9fa2b",
+   "c": "ideas",
+   "title": "أدوات الـ AI في الـ BIM: دخان من غير كفتة؟",
+   "desc": "رأي: أغلب أدوات الـ AI الجديدة إعادة لأدينز موجودة ومفيش فكرة جديدة فعلاً",
+   "title_en": "AI BIM tools: all smoke, no fire?",
+   "desc_en": "An opinion: most new AI BIM tools repeat existing add-ins with no truly new idea",
+   "a": "Mohamed Elmallah",
+   "date": "2026-12-11",
+   "url": "https://lnkd.in/p/di9PYR3g",
+   "added": "2026-12-12",
+   "tags": [
+    "AI",
+    "BIM",
+    "Opinion"
+   ]
+  },
+  {
+   "id": "765eb3a6",
+   "c": "tools",
+   "title": "C2BPlatform: مجاني للأبد",
+   "desc": "viewer للـ BIM والـ point clouds مع QC ونسبة الإنجاز وتقارير floor flatness",
+   "title_en": "C2BPlatform: free forever",
+   "desc_en": "A BIM and point cloud viewer with QC, progress and floor flatness reports",
+   "a": "Alex Ruiz",
+   "date": "2026-12-11",
+   "url": "https://lnkd.in/p/duzAFNhz",
+   "added": "2026-12-12",
+   "tags": [
+    "Point Cloud",
+    "QC",
+    "Scan to BIM"
+   ]
+  },
+  {
+   "id": "f1b8969c",
+   "c": "addins",
+   "title": "ethix: الـ Sleeves والفتحات أوتوماتيك",
+   "desc": "plugin بالـ AI بيلاقي التقاطعات ويحط الـ sleeves والفتحات لكل الأنظمة",
+   "title_en": "ethix: automatic sleeves and openings",
+   "desc_en": "An AI Revit plugin that finds crossings and places sleeves and openings for all systems",
+   "a": "Ethix",
+   "date": "2026-12-11",
+   "url": "https://lnkd.in/p/dJFn2_hp",
+   "added": "2026-12-12",
+   "tags": [
+    "Revit",
+    "MEP",
+    "Sleeves",
+    "AI"
+   ],
+   "link": "https://ethix.io",
+   "linkLabel": "ethix.io"
+  },
+  {
+   "id": "78f2e6a0",
+   "c": "ideas",
+   "title": "MASU: رجّع ربط الـ ifcSpace",
+   "desc": "أداة بتعيد ربط الأبواب والشبابيك والحوائط بالفراغات في الـ IFC للحصر",
+   "title_en": "MASU: relink ifcSpace in IFC",
+   "desc_en": "A tool that relinks doors, windows and walls to IFC spaces for quantity takeoff",
+   "a": "Raúl Ruano Ruiz",
+   "date": "2026-12-11",
+   "url": "https://lnkd.in/p/dY59safu",
+   "added": "2026-12-12",
+   "tags": [
+    "IFC",
+    "Quantity Takeoff",
+    "openBIM"
+   ]
+  },
+  {
+   "id": "34af3c97",
+   "c": "ideas",
+   "title": "من Revit لـ Ansys بصيغة STEP",
+   "desc": "ارسم المنشأ المحصّن في Revit وصدّره STEP لتحليل الانفجار في Autodyn وLS-Dyna",
+   "title_en": "From Revit to Ansys via STEP",
+   "desc_en": "Model the protective structure in Revit and export STEP for blast analysis in Ansys",
+   "a": "Ahmed Abdelaziz",
+   "date": "2026-12-12",
+   "url": "https://lnkd.in/p/dBGA3jSe",
+   "added": "2026-12-12",
+   "tags": [
+    "Revit",
+    "Ansys",
+    "STEP",
+    "Structural"
+   ]
   }
  ],
  "note": "المصدر: بوستات الـ 1st connections في بحث LinkedIn، وكل اللي بيظهر في الـ Feed (2nd degree والصفحات والـ reposts). التاريخ تقريبي حسب عمر البوست وقت المسح."
