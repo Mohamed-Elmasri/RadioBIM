@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "sections": [
   {
    "id": "ai",
@@ -17064,6 +17064,327 @@
     "Ansys",
     "STEP",
     "Structural"
+   ]
+  },
+  {
+   "id": "94b9647f",
+   "c": "addins",
+   "title": "Views Transfer: نقل الـ Views بين ملفات Revit",
+   "desc": "add-in بتنقل الـ Plans والـ Sections بكل تفاصيلها من فايل Revit لفايل تاني",
+   "title_en": "Views Transfer: move views between Revit files",
+   "desc_en": "An add-in that moves plans and sections with all their detail to another Revit file",
+   "a": "Rafeek Saddak",
+   "date": "2026-12-13",
+   "url": "https://lnkd.in/p/dGzhbZ7x",
+   "added": "2026-12-13",
+   "tags": [
+    "Revit",
+    "Add-in",
+    "Views",
+    "AI"
+   ]
+  },
+  {
+   "id": "4707475c",
+   "c": "addins",
+   "title": "Manhole Builder: مناهيل Civil 3D",
+   "desc": "اكتب أبعاد المنهول وهو يصدّره للكتالوج ويحطه في الشبكة ويحسب الخرسانة",
+   "title_en": "Manhole Builder: Civil 3D manholes",
+   "desc_en": "Type the sizes; it exports to the catalog, places it in the network, reports concrete",
+   "a": "Rafek Botros",
+   "date": "2026-12-12",
+   "url": "https://lnkd.in/p/dDgDQm9b",
+   "added": "2026-12-13",
+   "tags": [
+    "Civil 3D",
+    "Add-in",
+    "Drainage"
+   ]
+  },
+  {
+   "id": "f92a8fe1",
+   "c": "ideas",
+   "title": "Autodesk Assistant: Revit في خطر؟",
+   "desc": "مساعد AI مستقل هيطلع drawing sets من غير ما تفتح Revit، والمبنى هو الهدف مش الموديل",
+   "title_en": "Autodesk Assistant: is Revit at risk?",
+   "desc_en": "A standalone AI assistant could make drawing sets without opening Revit",
+   "a": "Amin Saleh",
+   "date": "2026-12-12",
+   "url": "https://lnkd.in/p/dWsvxjDk",
+   "added": "2026-12-13",
+   "tags": [
+    "Autodesk",
+    "AI",
+    "Revit",
+    "Opinion"
+   ]
+  },
+  {
+   "id": "71c39ea3",
+   "c": "ai",
+   "title": "Claude skill: راجع الـ bid tab على الرسومات",
+   "desc": "بيقارن كل بند بالرسومات ويطلع MATCH أو DIFFERENT في Excel وdashboard",
+   "title_en": "Claude skill: check the bid tab vs drawings",
+   "desc_en": "Compares every bid line with the drawings and flags differences in Excel and a dashboard",
+   "a": "Hamza Abdul Jabbar",
+   "date": "2026-12-12",
+   "url": "https://lnkd.in/p/dsuQG3-A",
+   "added": "2026-12-13",
+   "tags": [
+    "Claude",
+    "AI Skills",
+    "Quantity Takeoff",
+    "Estimating"
+   ]
+  },
+  {
+   "id": "1630e0cc",
+   "c": "tools",
+   "title": "Cable Tray Sizing: شيت Excel",
+   "desc": "بيحسب عرض الـ tray بـ 20% احتياطي ويرسم القطاع بالأبعاد والجداول",
+   "title_en": "Cable Tray Sizing: an Excel tool",
+   "desc_en": "Sizes the tray with 20% spare and draws the dimensioned section and schedules",
+   "a": "Muhammad Salah",
+   "date": "2026-12-13",
+   "url": "https://lnkd.in/p/divn_rAJ",
+   "added": "2026-12-13",
+   "tags": [
+    "Excel",
+    "Electrical",
+    "Cable Tray"
+   ],
+   "link": "https://drive.google.com/drive/folders/1_RSLoSWZEVrpQUQnX1mZzwaWwfz5_4WR",
+   "linkLabel": "Google Drive"
+  },
+  {
+   "id": "db9f4757",
+   "c": "ai",
+   "title": "RealitySim Agent: من سكان لموديل BIM",
+   "desc": "ارفع صور أو فيديو أو point cloud والـ agent يطلعلك RVT أو IFC قابل للتعديل",
+   "title_en": "RealitySim Agent: scan to editable BIM",
+   "desc_en": "Upload photos, video or a point cloud and the agent returns an editable RVT or IFC",
+   "a": "Azad Abbasi",
+   "date": "2026-12-12",
+   "url": "https://lnkd.in/p/daaqki6F",
+   "added": "2026-12-13",
+   "tags": [
+    "Scan to BIM",
+    "AI Agents",
+    "Point Cloud"
+   ],
+   "link": "http://www.uvrse.ai/scan-to-bim",
+   "linkLabel": "uvrse.ai"
+  },
+  {
+   "id": "bec9607a",
+   "c": "mcp",
+   "title": "Claude + Forma: اسأل المشروع بالكلام",
+   "desc": "MCP على AEC Data Model: كام باب أطول من 2.1 م؟ وdashboard للـ issues والـ submittals",
+   "title_en": "Claude + Forma: ask your project in words",
+   "desc_en": "An MCP on the AEC Data Model answers model questions and builds issue dashboards",
+   "a": "Ovais Hamid Mattoo",
+   "date": "2026-12-12",
+   "url": "https://lnkd.in/p/dK3AHZmX",
+   "added": "2026-12-13",
+   "tags": [
+    "MCP",
+    "Claude",
+    "Autodesk Forma",
+    "AEC Data Model"
+   ]
+  },
+  {
+   "id": "b6318148",
+   "c": "addins",
+   "title": "Column Dimensions: 1096 عمود في 13 ثانية",
+   "desc": "add-in حطت 2207 dimension على الأعمدة من غير ولا غلطة بدل 9 ساعات",
+   "title_en": "Column dimensions: 1,096 columns in 13s",
+   "desc_en": "An add-in placed 2,207 native column dimensions in 13 seconds instead of 9 hours",
+   "a": "Nadeem Darekhan",
+   "date": "2026-12-12",
+   "url": "https://lnkd.in/p/dJbtN54e",
+   "added": "2026-12-13",
+   "tags": [
+    "Revit",
+    "Add-in",
+    "Dimensions",
+    "Structural"
+   ]
+  },
+  {
+   "id": "6ca36ade",
+   "c": "addins",
+   "title": "ASDL IFC Import Manager لـ Advance Steel",
+   "desc": "بيحول IFC من Revit وTekla لعناصر Advance Steel native قابلة للتعديل",
+   "title_en": "ASDL IFC Import Manager for Advance Steel",
+   "desc_en": "Converts Revit and Tekla IFC into native, editable Advance Steel objects",
+   "a": "Chris Massey",
+   "date": "2026-12-12",
+   "url": "https://lnkd.in/p/dvA64W-D",
+   "added": "2026-12-13",
+   "tags": [
+    "Advance Steel",
+    "IFC",
+    "Steel"
+   ]
+  },
+  {
+   "id": "2489e267",
+   "c": "ideas",
+   "title": "شجرة كريسماس بـ APS وClaude",
+   "desc": "كل أمنية بتتحول issue في Autodesk Forma، وWish Bowl بالـ computer vision",
+   "title_en": "A Christmas tree built on APS and Claude",
+   "desc_en": "Every wish becomes an Autodesk Forma issue, plus a hand-tracked mixed reality bowl",
+   "a": "Dogan Can Karadas",
+   "date": "2026-12-12",
+   "url": "https://lnkd.in/p/dAinmUMP",
+   "added": "2026-12-13",
+   "tags": [
+    "APS",
+    "Autodesk Forma",
+    "Claude",
+    "Computer Vision"
+   ]
+  },
+  {
+   "id": "81282235",
+   "c": "mcp",
+   "title": "Claude جوه Archicad: concept في دقيقتين",
+   "desc": "من أمر صوتي وصورة Claude بيبني concept ويترندر بالـ AI Visualizer",
+   "title_en": "Claude in Archicad: a concept in 2 minutes",
+   "desc_en": "From a voice prompt and an image, Claude builds a concept then the AI Visualizer renders it",
+   "a": "Zoltan Z. Toth",
+   "date": "2026-12-12",
+   "url": "https://lnkd.in/p/dEpw6UeG",
+   "added": "2026-12-13",
+   "tags": [
+    "Claude",
+    "Archicad",
+    "Visualization"
+   ]
+  },
+  {
+   "id": "d9d72c4e",
+   "c": "ai",
+   "title": "GPT Astra 6.3: بيفهم الرسومات الإنشائية",
+   "desc": "فهم كل cross-section ورصّهم صح في 3D من رسومات 2D",
+   "title_en": "GPT Astra 6.3 reads construction drawings",
+   "desc_en": "It understood each cross-section and lined them up correctly in 3D from 2D sheets",
+   "a": "Rahul Vaishnav",
+   "date": "2026-12-12",
+   "url": "https://lnkd.in/p/dBZGiDGE",
+   "added": "2026-12-13",
+   "tags": [
+    "AI",
+    "Drawings",
+    "3D"
+   ]
+  },
+  {
+   "id": "30ed713a",
+   "c": "tools",
+   "title": "385 نموذج لتخطيط المشروعات وضبطها",
+   "desc": "prompts جاهزة للتخطيط القصير والتأخيرات والـ Earned Value والـ Critical Path",
+   "title_en": "385 templates for project planning",
+   "desc_en": "Ready prompts for short-term plans, delays, earned value and critical path",
+   "a": "Doha Abas",
+   "date": "2026-12-13",
+   "url": "https://lnkd.in/p/dVpmYwTf",
+   "added": "2026-12-13",
+   "tags": [
+    "Prompts",
+    "Planning",
+    "Project Controls"
+   ],
+   "link": "https://docs.google.com/spreadsheets/d/1UFDaoxiOukj71AIHCrByZVawVSC8UWfy/edit",
+   "linkLabel": "Google Sheets"
+  },
+  {
+   "id": "596b7f11",
+   "c": "ai",
+   "title": "SchedHero: جدول P6 من prompt",
+   "desc": "بيبني الـ WBS والأنشطة والعلاقات جوه P6 مباشرة من غير XER",
+   "title_en": "SchedHero: a P6 schedule from a prompt",
+   "desc_en": "Builds WBS, activities and logic directly inside P6 with no XER import",
+   "a": "Adrianne Diasanta",
+   "date": "2026-12-12",
+   "url": "https://lnkd.in/p/dRHXfRfX",
+   "added": "2026-12-13",
+   "tags": [
+    "Primavera P6",
+    "AI",
+    "Planning"
+   ]
+  },
+  {
+   "id": "feaee6c6",
+   "c": "ideas",
+   "title": "المخطط اللي بيبني أدواته بنفسه",
+   "desc": "بنى أداة للـ timebars في يوم بأقل من 10 prompts بدل التنسيق اليدوي",
+   "title_en": "The planner who builds his own tools",
+   "desc_en": "He built a schedule timebar tool in a day with fewer than 10 prompts",
+   "a": "Dhruv Bhavsar",
+   "date": "2026-12-12",
+   "url": "https://lnkd.in/p/dcsd8bCj",
+   "added": "2026-12-13",
+   "tags": [
+    "Planning",
+    "Vibe Coding",
+    "Project Controls"
+   ]
+  },
+  {
+   "id": "821aa507",
+   "c": "addins",
+   "title": "Tekla Launcher Enterprise: موحّد للفريق",
+   "desc": "cache محلي وطابور مشاركة من غير تعارضات وstandards متزامنة لكل الأجهزة",
+   "title_en": "Tekla Launcher Enterprise for teams",
+   "desc_en": "Local cache, a conflict-free sharing queue and synced standards on every PC",
+   "a": "Kun Alfi Muhandis",
+   "date": "2026-12-12",
+   "url": "https://lnkd.in/p/dqijZK6r",
+   "added": "2026-12-13",
+   "tags": [
+    "Tekla",
+    "Model Sharing",
+    "Standards"
+   ]
+  },
+  {
+   "id": "26dcad93",
+   "c": "opensource",
+   "title": "ifc2room 1.6: يدعم Revit 2027",
+   "desc": "أداة مجانية مفتوحة المصدر، باكدج واحدة من Revit 2021 لـ 2027",
+   "title_en": "ifc2room 1.6 supports Revit 2027",
+   "desc_en": "A free open-source tool, now one package from Revit 2021 to 2027",
+   "a": "Mario Billep",
+   "date": "2026-12-12",
+   "url": "https://lnkd.in/p/d3jd8hVx",
+   "added": "2026-12-13",
+   "tags": [
+    "IFC",
+    "Revit",
+    "Open Source",
+    "Rooms"
+   ],
+   "link": "https://github.com/agn-DS/ifc2room",
+   "linkLabel": "GitHub"
+  },
+  {
+   "id": "11aafcb7",
+   "c": "ideas",
+   "title": "ISO 19650 من غير ولا كلمة Revit",
+   "desc": "الموديلينج نشاط واحد من 8؛ لو عايز تطلع منه ابدأ بالـ EIR والـ BEP",
+   "title_en": "ISO 19650 never mentions Revit",
+   "desc_en": "Modelling is one activity of eight; to go beyond it, start with the EIR and BEP",
+   "a": "Mohammad Edwan, ACP",
+   "date": "2026-12-12",
+   "url": "https://lnkd.in/p/desYQkq4",
+   "added": "2026-12-13",
+   "tags": [
+    "ISO 19650",
+    "BIM Management",
+    "BEP"
    ]
   }
  ],
