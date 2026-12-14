@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "sections": [
   {
    "id": "ai",
@@ -17385,6 +17385,212 @@
     "ISO 19650",
     "BIM Management",
     "BEP"
+   ]
+  },
+  {
+   "id": "a7aad9b8",
+   "c": "ideas",
+   "title": "كذا AI agent جوه Revit: حقيقي؟",
+   "desc": "Revit شغال على single thread، فالـ agents المتوازية مش بتشتغل في نفس اللحظة فعلاً",
+   "title_en": "Many AI agents in Revit at once: real?",
+   "desc_en": "Revit runs on a single thread, so parallel agents are not truly working at once",
+   "a": "Ibrahim Bader",
+   "date": "2026-12-14",
+   "url": "https://lnkd.in/p/dMmYTMdD",
+   "added": "2026-12-14",
+   "tags": [
+    "AI Agents",
+    "Revit",
+    "Performance"
+   ]
+  },
+  {
+   "id": "4b89a1d9",
+   "c": "addins",
+   "title": "تسليح القواعد والأعمدة في Revit",
+   "desc": "أدوات بتولد تسليح القواعد والأشاير والأعمدة بمعاينة 3D وتحقق من المسافات",
+   "title_en": "Footing and column rebar in Revit",
+   "desc_en": "Tools that generate footing, starter bar and column rebar with 3D previews and checks",
+   "a": "Mohamed Khadrawy",
+   "date": "2026-12-14",
+   "url": "https://lnkd.in/p/dchc5RBs",
+   "added": "2026-12-14",
+   "tags": [
+    "Revit",
+    "Rebar",
+    "Structural",
+    "LOD 400"
+   ]
+  },
+  {
+   "id": "dfb69386",
+   "c": "ai",
+   "title": "تقارير التخطيط العمراني بـ Claude",
+   "desc": "app بتطلع هل الأرض تنفع للبناء: الارتفاعات والارتدادات ونسبة البناء",
+   "title_en": "Planning reports built with Claude",
+   "desc_en": "An app that checks if a plot is buildable: heights, setbacks and floor area",
+   "a": "Alejandro Barceló",
+   "date": "2026-12-14",
+   "url": "https://lnkd.in/p/dgsBjvQQ",
+   "added": "2026-12-14",
+   "tags": [
+    "Claude",
+    "Urban Planning",
+    "Zoning"
+   ]
+  },
+  {
+   "id": "32139caa",
+   "c": "ideas",
+   "title": "الـ AI agent في المشروع محتاج حدود",
+   "desc": "Claude Managed Agents على Bedrock: صلاحيات محددة وموافقة بشرية قبل أي اعتماد",
+   "title_en": "AI agents on projects need clear limits",
+   "desc_en": "Claude Managed Agents on Bedrock: scoped access and human approval before sign-offs",
+   "a": "BASEM MAGDY",
+   "date": "2026-12-14",
+   "url": "https://lnkd.in/p/dVK8RTY6",
+   "added": "2026-12-14",
+   "tags": [
+    "AI Agents",
+    "Governance",
+    "Claude"
+   ]
+  },
+  {
+   "id": "4f94579a",
+   "c": "mcp",
+   "title": "10 قواعد لاستخدام MCP في الـ BIM",
+   "desc": "الـ MCP جسر مش عقل: أدوات قليلة، اقرا الأول، dry run قبل أي كتابة، وسجّل كل call",
+   "title_en": "10 rules for MCP in BIM",
+   "desc_en": "MCP is a bridge, not a brain: few tools, read first, dry-run writes, log every call",
+   "a": "Chuong Ho",
+   "date": "2026-12-14",
+   "url": "https://lnkd.in/p/dtGHVYpG",
+   "added": "2026-12-14",
+   "tags": [
+    "MCP",
+    "Revit",
+    "Best Practices"
+   ]
+  },
+  {
+   "id": "1c0eac1e",
+   "c": "addins",
+   "title": "STP to E3D: primitives بدل GENPRI",
+   "desc": "add-in لـ AVEVA E3D بيحول ملفات STP لـ primitives native أخف بنفس الأبعاد",
+   "title_en": "STP to E3D: native primitives",
+   "desc_en": "An AVEVA E3D add-in turns STP imports into lighter native primitives",
+   "a": "Sara Barati",
+   "date": "2026-12-14",
+   "url": "https://lnkd.in/p/dAj-jcfZ",
+   "added": "2026-12-14",
+   "tags": [
+    "AVEVA E3D",
+    "C#",
+    "Piping"
+   ]
+  },
+  {
+   "id": "a7792f58",
+   "c": "addins",
+   "title": "من layout الطريق لقطاع نموذجي",
+   "desc": "أتمتة في AutoCAD بتطلع القطاعات النموذجية للطرق من الـ layout الموجود",
+   "title_en": "Road layout to typical section",
+   "desc_en": "AutoCAD automation that generates road typical sections from an existing layout",
+   "a": "Asif Ullah",
+   "date": "2026-12-13",
+   "url": "https://lnkd.in/p/dbF4Meat",
+   "added": "2026-12-14",
+   "tags": [
+    "AutoCAD",
+    "Roads",
+    "Automation"
+   ]
+  },
+  {
+   "id": "20e87e68",
+   "c": "ai",
+   "title": "Moving Atoms: Scan to BIM أوتوماتيك",
+   "desc": "من point cloud لموديل Revit بـ 2700 عنصر native في حوالي 12 ساعة",
+   "title_en": "Moving Atoms: automated scan to BIM",
+   "desc_en": "From an E57 point cloud to a 2,700-element native Revit model in about 12 hours",
+   "a": "Shehryar Saroya",
+   "date": "2026-12-14",
+   "url": "https://lnkd.in/p/dGnkUHEE",
+   "added": "2026-12-14",
+   "tags": [
+    "Scan to BIM",
+    "Point Cloud",
+    "AI"
+   ]
+  },
+  {
+   "id": "0448de61",
+   "c": "addins",
+   "title": "STAAD TO CAD: لوحات من الموديل",
+   "desc": "بيطلع رسومات المنشآت المعدنية من موديل STAAD.Pro من غير رسم يدوي",
+   "title_en": "STAAD TO CAD: drawings from the model",
+   "desc_en": "Drafts steel structure drawings straight from a STAAD.Pro model",
+   "a": "Mahmoud Moawad",
+   "date": "2026-12-13",
+   "url": "https://lnkd.in/p/dtTSi8bK",
+   "added": "2026-12-14",
+   "tags": [
+    "STAAD.Pro",
+    "AutoCAD",
+    "Steel"
+   ]
+  },
+  {
+   "id": "64e6bdfb",
+   "c": "addins",
+   "title": "Civil 3D: تنظيف الـ bowties في الـ corridors",
+   "desc": "أداة صغيرة بتنضّف الـ bowties من الـ feature lines عند المنحنيات الحادة",
+   "title_en": "Civil 3D: clean corridor bowties",
+   "desc_en": "A small tool that cleans bowties from extracted feature lines at sharp bends",
+   "a": "Stanislau Paulavitski",
+   "date": "2026-12-13",
+   "url": "https://lnkd.in/p/dcBZ5yGQ",
+   "added": "2026-12-14",
+   "tags": [
+    "Civil 3D",
+    "Corridors",
+    "Roads"
+   ]
+  },
+  {
+   "id": "5f0c633c",
+   "c": "ai",
+   "title": "كوبري معلق بـ Revit وDynamo وClaude",
+   "desc": "adaptive families وسكريبت Dynamo بيرصّ البلاطة على مسار الكوبري",
+   "title_en": "A cable-stayed bridge with Revit, Dynamo, Claude",
+   "desc_en": "Adaptive families and a Dynamo script place the deck along the bridge alignment",
+   "a": "Koketso Modise",
+   "date": "2026-12-14",
+   "url": "https://lnkd.in/p/dcy_g4sy",
+   "added": "2026-12-14",
+   "tags": [
+    "Revit",
+    "Dynamo",
+    "Claude",
+    "Bridges"
+   ]
+  },
+  {
+   "id": "20325459",
+   "c": "tools",
+   "title": "Pic on Site: مستخلصات بكاميرا الموبايل",
+   "desc": "بيربط صور الموقع بعناصر الـ IFC وبنود المقايسة عن طريق الـ EXIF",
+   "title_en": "Pic on Site: progress claims by phone camera",
+   "desc_en": "Links site photos to IFC elements and budget items using EXIF data",
+   "a": "Pedro Enrique Pérez González",
+   "date": "2026-12-14",
+   "url": "https://lnkd.in/p/dmn-RFki",
+   "added": "2026-12-14",
+   "tags": [
+    "IFC",
+    "Site Progress",
+    "Mobile"
    ]
   }
  ],
