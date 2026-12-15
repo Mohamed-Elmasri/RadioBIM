@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "sections": [
   {
    "id": "ai",
@@ -17591,6 +17591,384 @@
     "IFC",
     "Site Progress",
     "Mobile"
+   ]
+  },
+  {
+   "id": "f04ee4d1",
+   "c": "ai",
+   "title": "Speckle Next: agents للتنسيق",
+   "desc": "early access أول 2027: agents للتنسيق والـ validation والتصنيف وإدارة التغييرات",
+   "title_en": "Speckle Next: agents for coordination",
+   "desc_en": "Early access in early 2027: agents for coordination, validation, classification and change management",
+   "a": "Jonathon Broughton",
+   "date": "2026-12-15",
+   "url": "https://lnkd.in/p/dG2TdAPT",
+   "added": "2026-12-15",
+   "tags": [
+    "Speckle",
+    "AI Agents",
+    "Coordination",
+    "Early Access"
+   ],
+   "link": "https://speckle.systems",
+   "linkLabel": "Speckle"
+  },
+  {
+   "id": "44d47f2e",
+   "c": "ideas",
+   "title": "GPT 6.3 Astra بيتخطى المطلوب",
+   "desc": "رجع لـ Claude عشان Astra بيعمل حاجات محدش طلبها، وبيستخدمه subagent للمهام الصغيرة",
+   "title_en": "GPT 6.3 Astra oversteps the request",
+   "desc_en": "He went back to Claude because Astra does things nobody asked for; uses it as a subagent for small tasks",
+   "a": "Injae Park",
+   "date": "2026-12-15",
+   "url": "https://lnkd.in/p/d9xhzsVC",
+   "added": "2026-12-15",
+   "tags": [
+    "Claude",
+    "GPT",
+    "Subagents"
+   ]
+  },
+  {
+   "id": "5f7d9c16",
+   "c": "ai",
+   "title": "AI skill: حالة الشوب دروينج والمواد",
+   "desc": "بيحدّث حالة اعتماد الشوب دروينج والمواد في التقرير الشهري من الـ logs، آخر revision بس ومقسمة بالتخصص",
+   "title_en": "AI skill: shop drawing and material status",
+   "desc_en": "Updates shop drawing and material approval status in the monthly report from the logs, latest revision only, split by discipline",
+   "a": "Abdulrahman Ahmed",
+   "date": "2026-12-15",
+   "url": "https://lnkd.in/p/dwXEgv7S",
+   "added": "2026-12-15",
+   "tags": [
+    "AI Skill",
+    "Shop Drawings",
+    "Monthly Report",
+    "Document Control"
+   ]
+  },
+  {
+   "id": "ea860673",
+   "c": "ai",
+   "title": "مصمم أعمدة بـ Claude جوه ETABS",
+   "desc": "بيقرا الموديل ويصمم كل عمود RC بـ ACI 318-19 / SBC 304 ويكتب النتيجة في ETABS",
+   "title_en": "Column designer built with Claude in ETABS",
+   "desc_en": "Reads the model, designs every RC column to ACI 318-19 / SBC 304 and writes results back to ETABS",
+   "a": "MOHAMED SIDDIG",
+   "date": "2026-12-15",
+   "url": "https://lnkd.in/p/dfdA6hG2",
+   "added": "2026-12-15",
+   "tags": [
+    "Claude",
+    "ETABS",
+    "RC Columns",
+    "ACI 318"
+   ]
+  },
+  {
+   "id": "b4487ab6",
+   "c": "addins",
+   "title": "CadCraft Add-ons: مكتبة الإضافات",
+   "desc": "فيديو بيستكشف إضافات وأدوات CadCraft الجديدة ودورها في شغل التصميم",
+   "title_en": "CadCraft Add-ons library",
+   "desc_en": "A video exploring the new CadCraft add-ons and tools and how they help design work",
+   "a": "Omar Selim",
+   "date": "2026-12-14",
+   "url": "https://lnkd.in/p/dbsT7JZB",
+   "added": "2026-12-15",
+   "tags": [
+    "CadCraft",
+    "Add-ons",
+    "CAD",
+    "Video"
+   ],
+   "link": "https://getcadcraft.com/library/addons",
+   "linkLabel": "CadCraft Add-ons"
+  },
+  {
+   "id": "83a7be65",
+   "c": "ideas",
+   "title": "Palantir في المقاولات: نهاية الـ ERP؟",
+   "desc": "Palantir مش مهتم بالـ CAD، مهتم بشيتات المواد والمعدات والناس، وبأسعار بالملايين",
+   "title_en": "Palantir in construction: end of ERP?",
+   "desc_en": "Palantir ignores CAD and targets the sheets of materials, equipment and people, at multi-million prices",
+   "a": "Artem Boiko",
+   "date": "2026-12-15",
+   "url": "https://lnkd.in/p/drTrBsdK",
+   "added": "2026-12-15",
+   "tags": [
+    "Palantir",
+    "ERP",
+    "Construction Data"
+   ]
+  },
+  {
+   "id": "e562b461",
+   "c": "ai",
+   "title": "Claude skill: جدول الصرف من الـ PDF",
+   "desc": "بيطلع rim وinvert وميول المواسير لـ Excel ويقارن الجدولين ويكشف الـ back-falls",
+   "title_en": "Claude skill: drainage schedule from PDF",
+   "desc_en": "Extracts rims, inverts and pipe slopes to Excel, cross-checks both schedules and flags back-falls",
+   "a": "Hamza Abdul Jabbar",
+   "date": "2026-12-14",
+   "url": "https://lnkd.in/p/dmwatTBJ",
+   "added": "2026-12-15",
+   "tags": [
+    "Claude",
+    "Skills",
+    "Drainage",
+    "Excel"
+   ]
+  },
+  {
+   "id": "3e16802e",
+   "c": "tools",
+   "title": "CADSOMA: أخبار CAD مع كتالوج plugins",
+   "desc": "قسم أخبار بمقالات AEC Magazine وOSArch وغيرهم مترجمة، ومربوط بكتالوج الـ plugins",
+   "title_en": "CADSOMA: CAD news plus plugin catalog",
+   "desc_en": "A news section with translated AEC Magazine, OSArch and other articles, linked to the plugin catalog",
+   "a": "Dirk Redmer",
+   "date": "2026-12-15",
+   "url": "https://lnkd.in/p/dCwCXnDj",
+   "added": "2026-12-15",
+   "tags": [
+    "CADSOMA",
+    "Plugins",
+    "News"
+   ]
+  },
+  {
+   "id": "3063dcbb",
+   "c": "addins",
+   "title": "أدوات جديدة لتسليح الشوب دروينج",
+   "desc": "Cutting Optimization وSplit Bars وLink Bars/Dimension لتسريع الـ rebar detailing",
+   "title_en": "New rebar shop drawing tools",
+   "desc_en": "Cutting Optimization, Split Bars and Link Bars/Dimension to speed up rebar detailing",
+   "a": "Khaled Saieed",
+   "date": "2026-12-15",
+   "url": "https://lnkd.in/p/dDTCN7_q",
+   "added": "2026-12-15",
+   "tags": [
+    "Rebar Detailing",
+    "Shop Drawings",
+    "Tools"
+   ]
+  },
+  {
+   "id": "fac5ab39",
+   "c": "ai",
+   "title": "Manifold: توجيه المواسير في Plant 3D",
+   "desc": "GPT-6.3 Astra مع Manifold بيوجّه مواسير مصنع كامل في AutoCAD Plant 3D",
+   "title_en": "Manifold: pipe routing in Plant 3D",
+   "desc_en": "GPT-6.3 Astra with Manifold routes the piping of a full plant in AutoCAD Plant 3D",
+   "a": "Brecht Pierreux",
+   "date": "2026-12-14",
+   "url": "https://lnkd.in/p/d4bCrbGv",
+   "added": "2026-12-15",
+   "tags": [
+    "AutoCAD Plant 3D",
+    "Piping",
+    "GPT",
+    "Manifold"
+   ],
+   "link": "https://buildmanifold.com",
+   "linkLabel": "Manifold"
+  },
+  {
+   "id": "34ec954c",
+   "c": "ai",
+   "title": "من اسكتشات لموديل Tekla بـ Claude Code",
+   "desc": "قبة حديد 40×30 م من اسكتشات يدوية، الـ agent كتب الكود اللي بيبني الموديل",
+   "title_en": "From sketches to a Tekla model",
+   "desc_en": "A 40x30 m steel dome from hand sketches; the agent wrote the code that builds the model",
+   "a": "Zsolt Nyirő",
+   "date": "2026-12-15",
+   "url": "https://lnkd.in/p/dA3SiqpU",
+   "added": "2026-12-15",
+   "tags": [
+    "Claude Code",
+    "Tekla",
+    "Steel",
+    "Agentic Coding"
+   ]
+  },
+  {
+   "id": "23a1cc41",
+   "c": "ai",
+   "title": "MASAR: موديل 4D بيحدّث نفسه",
+   "desc": "لمشروع كباري: جدولة مربوطة بالموديل وتحديث التقدم من تقارير الصب اليومية",
+   "title_en": "MASAR: a self-updating 4D model",
+   "desc_en": "For a bridges project: schedule linked to the model and progress updated from daily pour reports",
+   "a": "Mostafa Farghly",
+   "date": "2026-12-14",
+   "url": "https://lnkd.in/p/dPAs-REw",
+   "added": "2026-12-15",
+   "tags": [
+    "4D BIM",
+    "Scheduling",
+    "Bridges",
+    "Progress"
+   ]
+  },
+  {
+   "id": "2fd7909f",
+   "c": "tools",
+   "title": "P6 Dashboard: تحديث بيحفظ مدخلاتك",
+   "desc": "ترفع الـ XML الجديد وتحدّث من غير ما تخسر شغلك، وأرشيف للتحديثات ومتابعة المستخلصات",
+   "title_en": "P6 Dashboard: updates keep your inputs",
+   "desc_en": "Upload the new XML and update without losing manual inputs, with an update archive and IPC tracking",
+   "a": "Abd Elhamid Hendy",
+   "date": "2026-12-14",
+   "url": "https://lnkd.in/p/d4tnbjfq",
+   "added": "2026-12-15",
+   "tags": [
+    "Primavera P6",
+    "Dashboard",
+    "IPC"
+   ]
+  },
+  {
+   "id": "9bd8ead1",
+   "c": "tools",
+   "title": "1,568 كود كهربا كنص للـ AI",
+   "desc": "مكتبة أكواد الكهربا اتحولت من PDF لـ txt عشان الـ AI يقراها صح من غير تخمين",
+   "title_en": "1,568 electrical codes as text for AI",
+   "desc_en": "An electrical codes library converted from PDF to txt so AI reads it accurately",
+   "a": "Ahmed Elmelegi",
+   "date": "2026-12-14",
+   "url": "https://lnkd.in/p/diHkXHJN",
+   "added": "2026-12-15",
+   "tags": [
+    "Electrical",
+    "Codes",
+    "AI",
+    "Library"
+   ],
+   "link": "https://drive.google.com/drive/folders/1IVTdYUS37L1mHsqX9cbfTOf1oYwQuSg2",
+   "linkLabel": "Google Drive"
+  },
+  {
+   "id": "2d0364c3",
+   "c": "tools",
+   "title": "Site Progress: تقدم الموقع من الموبايل",
+   "desc": "web app تعلّم فيه الـ cable trays المركبة أوفلاين، والمكتب يعتمد ويتزامن مع Revit",
+   "title_en": "Site Progress: site progress on mobile",
+   "desc_en": "A web app to tick installed cable trays offline; the office approves and it syncs to Revit",
+   "a": "André Vidal",
+   "date": "2026-12-14",
+   "url": "https://lnkd.in/p/dkEzccKw",
+   "added": "2026-12-15",
+   "tags": [
+    "Site Progress",
+    "Revit",
+    "Mobile",
+    "MEP"
+   ]
+  },
+  {
+   "id": "ecb2ce6c",
+   "c": "mcp",
+   "title": "Forma MCP: 609 فولدر في 15 دقيقة",
+   "desc": "الـ agent قرا الـ BEP وعمل هيكل الفولدرات والصلاحيات والتسمية في Forma من Excel",
+   "title_en": "Forma MCP: 609 folders in 15 minutes",
+   "desc_en": "The agent read the BEP and set up folders, permissions and naming in Forma from Excel",
+   "a": "Ignacy Lozinski",
+   "date": "2026-12-15",
+   "url": "https://lnkd.in/p/dcCUp5Ed",
+   "added": "2026-12-15",
+   "tags": [
+    "MCP",
+    "Autodesk Forma",
+    "ACC",
+    "Project Setup"
+   ]
+  },
+  {
+   "id": "7c7303a6",
+   "c": "ai",
+   "title": "موديل IFC4.3 بـ GPT Astra 6.3",
+   "desc": "موديل بنية تحتية IFC4.3 في 15 دقيقة ببرومبتين، و6 الأقدم فشل",
+   "title_en": "IFC4.3 model with GPT Astra 6.3",
+   "desc_en": "An IFC4.3 infrastructure model in 15 minutes from two prompts; version 6 failed",
+   "a": "Gregor Beuster",
+   "date": "2026-12-14",
+   "url": "https://lnkd.in/p/dwzmute5",
+   "added": "2026-12-15",
+   "tags": [
+    "IFC4.3",
+    "GPT",
+    "Infrastructure"
+   ]
+  },
+  {
+   "id": "f5d91a72",
+   "c": "tools",
+   "title": "ZGIS: برنامج GIS مبني على QGIS",
+   "desc": "تحليل vector وraster وصور أقمار صناعية وتحليل التضاريس والهيدرولوجي",
+   "title_en": "ZGIS: GIS software built on QGIS",
+   "desc_en": "Vector and raster analysis, satellite imagery, terrain and hydrology analysis",
+   "a": "Syed Zaheer Hussain",
+   "date": "2026-12-14",
+   "url": "https://lnkd.in/p/djgKMcka",
+   "added": "2026-12-15",
+   "tags": [
+    "GIS",
+    "QGIS",
+    "Desktop"
+   ]
+  },
+  {
+   "id": "aee24757",
+   "c": "mcp",
+   "title": "MCP لـ Navisworks بإيد Claude",
+   "desc": "Claude جوه Navisworks بيفحص الموديلات ويكشف التكرار ومشاكل التنسيق قبل الـ clash",
+   "title_en": "MCP server for Navisworks",
+   "desc_en": "Claude inside Navisworks inspects models and finds duplicates and coordination issues before clashes",
+   "a": "Karthi Keyan A",
+   "date": "2026-12-14",
+   "url": "https://lnkd.in/p/dbw7znkU",
+   "added": "2026-12-15",
+   "tags": [
+    "MCP",
+    "Navisworks",
+    "Claude",
+    "Coordination"
+   ]
+  },
+  {
+   "id": "e6d7f8a4",
+   "c": "addins",
+   "title": "MG ADVANCE: تسليح بلاطة في دقيقتين",
+   "desc": "بلاطة flat slab كاملة في 4 لوح تسليح مع القطعيات والـ staggered",
+   "title_en": "MG ADVANCE: slab rebar in 2 minutes",
+   "desc_en": "A full flat slab in 4 rebar sheets with bar cuts and staggered layout",
+   "a": "Mohammed Ghonem",
+   "date": "2026-12-14",
+   "url": "https://lnkd.in/p/dakz5_QM",
+   "added": "2026-12-15",
+   "tags": [
+    "Rebar",
+    "Flat Slab",
+    "Shop Drawings"
+   ]
+  },
+  {
+   "id": "ec00cb6e",
+   "c": "addins",
+   "title": "NEXUS: Revit Live Link من المتصفح",
+   "desc": "ترسم curtain wall في المتصفح فتظهر عنصر حقيقي في Revit، والموديل يفضل المرجع",
+   "title_en": "NEXUS: Revit Live Link from the browser",
+   "desc_en": "Draw a curtain wall in the browser and it appears as a real Revit element",
+   "a": "Kehinde Ayobade",
+   "date": "2026-12-14",
+   "url": "https://lnkd.in/p/diV2tjBz",
+   "added": "2026-12-15",
+   "tags": [
+    "NEXUS",
+    "Revit",
+    "Live Link",
+    "Browser"
    ]
   }
  ],
