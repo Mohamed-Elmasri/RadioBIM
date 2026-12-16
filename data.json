@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "sections": [
   {
    "id": "ai",
@@ -17970,6 +17970,488 @@
     "Live Link",
     "Browser"
    ]
+  },
+  {
+   "id": "330b4d13",
+   "c": "addins",
+   "title": "SLD Studio: تحديث بـ 3.4 مليون سطر",
+   "desc": "إضافة لـ AutoCAD وRevit 2018-2027: SLD من Excel وPDF وحسابات Voltage Drop وShort Circuit وArc Flash",
+   "title_en": "SLD Studio: a 3.4M-line update",
+   "desc_en": "AutoCAD and Revit 2018-2027 add-in: SLD from Excel or PDF, voltage drop, short circuit and arc flash",
+   "a": "Amr Mahmoued",
+   "date": "2026-12-16",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538913359400935424",
+   "added": "2026-12-16",
+   "tags": [
+    "Electrical",
+    "SLD",
+    "AutoCAD",
+    "Revit",
+    "ETAP"
+   ]
+  },
+  {
+   "id": "d8be14fb",
+   "c": "addins",
+   "title": "Hello Selim Tools: جداول الحصر",
+   "desc": "إضافات Revit بتنسق وتراجع جداول الحصر أوتوماتيك بدل الشغل اليدوي",
+   "title_en": "Hello Selim Tools: takeoff schedules",
+   "desc_en": "Revit add-ins that format and review quantity schedules automatically",
+   "a": "Selim Badwy",
+   "date": "2026-12-16",
+   "url": "https://lnkd.in/p/dR6sw7F9",
+   "added": "2026-12-16",
+   "tags": [
+    "Revit",
+    "Quantity Takeoff",
+    "Schedules"
+   ]
+  },
+  {
+   "id": "a58dcd57",
+   "c": "addins",
+   "title": "EXPO v2: من الموديل للوحات",
+   "desc": "إضافة Revit بتعمل لوحة لكل view وترص الـ views وتصدّر، كل دورة الشيتات في شباك واحد",
+   "title_en": "EXPO v2: from model to sheets",
+   "desc_en": "A Revit add-in that makes a sheet per view, places views and exports, all in one window",
+   "a": "Mohamed Fathalla",
+   "date": "2026-12-16",
+   "url": "https://lnkd.in/p/djX8btKZ",
+   "added": "2026-12-16",
+   "tags": [
+    "Revit",
+    "Sheets",
+    "Export"
+   ]
+  },
+  {
+   "id": "d2b45d57",
+   "c": "ai",
+   "title": "Families: agent بيعمل families في Revit",
+   "desc": "عيلة كمرات ICHA بـ 130 type من Excel ووصف في سطر واحد، جوه Revit",
+   "title_en": "Families: an AI agent for Revit families",
+   "desc_en": "A beam family with 130 ICHA types from Excel and a one-line description, inside Revit",
+   "a": "Felipe Saavedra",
+   "date": "2026-12-15",
+   "url": "https://lnkd.in/p/dxAPrfzd",
+   "added": "2026-12-16",
+   "tags": [
+    "AI Agents",
+    "Revit",
+    "Families",
+    "Steel"
+   ]
+  },
+  {
+   "id": "f4a0c8f1",
+   "c": "ideas",
+   "title": "الـ AI في Revit: الموضوع transactions",
+   "desc": "الـ AI شاطر في Revit لأن كل أمر هو transaction على داتابيز، مش زراير",
+   "title_en": "AI in Revit is about transactions",
+   "desc_en": "AI handles Revit well because every command is a database transaction, not a button",
+   "a": "Jed Sanford",
+   "date": "2026-12-15",
+   "url": "https://lnkd.in/p/db6zVwgU",
+   "added": "2026-12-16",
+   "tags": [
+    "Revit API",
+    "AI",
+    "Transactions"
+   ]
+  },
+  {
+   "id": "e081c53e",
+   "c": "ai",
+   "title": "Kuadra: إدارة الإنشاءات بالـ AI",
+   "desc": "فيديو عربي عن Kuadra، منصة مصرية بتستخدم الـ AI لإدارة عمليات الإنشاءات",
+   "title_en": "Kuadra: construction ops with AI",
+   "desc_en": "An Arabic video on Kuadra, an Egyptian platform using AI to run construction operations",
+   "a": "Omar Selim",
+   "date": "2026-12-16",
+   "url": "https://lnkd.in/p/dKj2HXhX",
+   "added": "2026-12-16",
+   "tags": [
+    "Kuadra",
+    "Construction Management",
+    "Video"
+   ]
+  },
+  {
+   "id": "382adf32",
+   "c": "mcp",
+   "title": "Benetics AI مربوط بـ ChatGPT وClaude",
+   "desc": "فريق الموقع يسأل الـ AI عن العيوب والصور، وأي اقتراح يفضل draft لحد ما حد يوافق",
+   "title_en": "Benetics AI connects to ChatGPT and Claude",
+   "desc_en": "Site teams ask AI for defects and photos; any AI proposal stays a draft until approved",
+   "a": "Ahmad s. Elhajjar",
+   "date": "2026-12-16",
+   "url": "https://lnkd.in/p/dxQFrQ25",
+   "added": "2026-12-16",
+   "tags": [
+    "Claude",
+    "ChatGPT",
+    "Site Management",
+    "Connectors"
+   ]
+  },
+  {
+   "id": "67744d57",
+   "c": "addins",
+   "title": "Pipe Array Studio: تجميعات مواسير",
+   "desc": "في Civil 3D: مواسير مزدوجة وثلاثية ورباعية بالحماية الخرسانية وتصدير للكتالوج",
+   "title_en": "Pipe Array Studio: pipe assemblies",
+   "desc_en": "In Civil 3D: double, triple and quad pipes with concrete protection, exported to the catalog",
+   "a": "Ahmed Ali",
+   "date": "2026-12-15",
+   "url": "https://lnkd.in/p/dCzRaDqm",
+   "added": "2026-12-16",
+   "tags": [
+    "Civil 3D",
+    "Pipes",
+    "Utilities"
+   ]
+  },
+  {
+   "id": "43faeade",
+   "c": "tools",
+   "title": "That Open: modeller إنشائي كامل",
+   "desc": "خرسانة وحديد وخشب في موديل واحد، checks بالـ Eurocode وتسليح وتقارير وIFC أصلي",
+   "title_en": "That Open: a full structural modeller",
+   "desc_en": "Concrete, steel and timber in one model with Eurocode checks, rebar, reports and native IFC",
+   "a": "Antonio González Viegas",
+   "date": "2026-12-15",
+   "url": "https://lnkd.in/p/dSU9cUMd",
+   "added": "2026-12-16",
+   "tags": [
+    "That Open",
+    "Structural",
+    "IFC",
+    "Eurocode"
+   ]
+  },
+  {
+   "id": "7bc918b3",
+   "c": "ai",
+   "title": "Claude Cowork: مرفقات المستخلص",
+   "desc": "بيقسم ملفات المستخلص على المباني والبنود ويعمل log بـ hyperlink لكل ملف",
+   "title_en": "Claude Cowork: payment attachments",
+   "desc_en": "Sorts payment application files by building and item and builds a hyperlinked log",
+   "a": "Ismael Ahmed",
+   "date": "2026-12-16",
+   "url": "https://lnkd.in/p/dKP25BUf",
+   "added": "2026-12-16",
+   "tags": [
+    "Claude",
+    "Cowork",
+    "Quantity Surveying"
+   ]
+  },
+  {
+   "id": "fec52159",
+   "c": "ideas",
+   "title": "خطر الـ De-skilling من الـ AI",
+   "desc": "الاعتماد الدايم على الـ AI ممكن يضعف مهاراتك في التفكير والتحليل من غير ما تحس",
+   "title_en": "The de-skilling risk of AI",
+   "desc_en": "Relying on AI all the time can quietly weaken your own thinking and analysis skills",
+   "a": "Mech Ahmed Radwan, PMP",
+   "date": "2026-12-16",
+   "url": "https://lnkd.in/p/db8D_sxg",
+   "added": "2026-12-16",
+   "tags": [
+    "AI",
+    "Skills",
+    "Engineering"
+   ]
+  },
+  {
+   "id": "b0786133",
+   "c": "ideas",
+   "title": "أدوات Test fit: العرض غير الواقع",
+   "desc": "الفيديوهات بتبين التصميم سهل، بس التجربة الفعلية نتايجها مش دايمًا منطقية",
+   "title_en": "Test fit tools: demo vs reality",
+   "desc_en": "The demos make design look easy, but real use often gives illogical results",
+   "a": "Ibrahim A.I. Abdelhady, Ph.D., AIA, PE",
+   "date": "2026-12-15",
+   "url": "https://lnkd.in/p/dyWPZyhJ",
+   "added": "2026-12-16",
+   "tags": [
+    "Test Fit",
+    "AI",
+    "Architecture"
+   ]
+  },
+  {
+   "id": "b7216269",
+   "c": "ai",
+   "title": "Awatif v4: الـ agent يبني الموديل",
+   "desc": "الـ agent بيبني الموديل الإنشائي والـ apps عليه، والـ data structure بيمنع الهلوسة",
+   "title_en": "Awatif v4: the agent builds the model",
+   "desc_en": "The agent builds the structural model and apps on top; the data structure stops hallucination",
+   "a": "Mohamed Adil",
+   "date": "2026-12-15",
+   "url": "https://lnkd.in/p/dZGNGjmG",
+   "added": "2026-12-16",
+   "tags": [
+    "Awatif",
+    "AI Agents",
+    "Structural"
+   ],
+   "link": "https://awatif.co/",
+   "linkLabel": "Awatif"
+  },
+  {
+   "id": "8c0c3929",
+   "c": "ai",
+   "title": "الـ AI يعمل Revit family بجد؟",
+   "desc": "تجربة Archilizer: family بارامترية مرنة بالـ AI تفضل شغالة من غير ما تبوظ",
+   "title_en": "Can AI build a usable Revit family?",
+   "desc_en": "An Archilizer test: a flexible parametric family made with AI that does not break",
+   "a": "Deyan Nenov",
+   "date": "2026-12-15",
+   "url": "https://lnkd.in/p/d3qG266i",
+   "added": "2026-12-16",
+   "tags": [
+    "Revit",
+    "Families",
+    "AI"
+   ],
+   "link": "https://www.archilizer.com/blog-news/can-ai-build-a-revit-family-you-d-actually-use",
+   "linkLabel": "Archilizer blog"
+  },
+  {
+   "id": "1947a9e4",
+   "c": "opensource",
+   "title": "IfcOpenShell: تصليح IFC proxies",
+   "desc": "script كتبه Claude بيدي عناصر AutoCAD الـ proxy الـ IFC class الصح ويتراجع بـ IDS",
+   "title_en": "IfcOpenShell: fixing IFC proxies",
+   "desc_en": "A Claude-written script gives AutoCAD proxy objects the right IFC class, checked with IDS",
+   "a": "Petru Conduraru",
+   "date": "2026-12-16",
+   "url": "https://lnkd.in/p/dptMR8-6",
+   "added": "2026-12-16",
+   "tags": [
+    "IfcOpenShell",
+    "IFC",
+    "IDS",
+    "Claude"
+   ]
+  },
+  {
+   "id": "442d5d5e",
+   "c": "tools",
+   "title": "Online Dashboard: بديل Power BI مجاني",
+   "desc": "web app تبني فيه داشبورد من Excel وSQL وتشاركه من غير اشتراك لكل مستخدم",
+   "title_en": "Online Dashboard: a free Power BI alternative",
+   "desc_en": "A web app to build dashboards from Excel or SQL and share them without per-user fees",
+   "a": "Masoud Ali El Nekiti",
+   "date": "2026-12-16",
+   "url": "https://lnkd.in/p/dE-87z3r",
+   "added": "2026-12-16",
+   "tags": [
+    "Dashboard",
+    "Power BI",
+    "Excel"
+   ],
+   "link": "https://dashboard.elnekiti.com",
+   "linkLabel": "Online Dashboard"
+  },
+  {
+   "id": "e56e88e0",
+   "c": "opensource",
+   "title": "bim-skills: خبرة فريق BIM كـ skills",
+   "desc": "أكتر من 140 skill و16 plugin لـ Claude Code وCodex وCursor، مجاني ومفتوح المصدر",
+   "title_en": "bim-skills: a BIM team as AI skills",
+   "desc_en": "140+ skills and 16 plugins for Claude Code, Codex and Cursor, free and open source",
+   "a": "Chuong Ho",
+   "date": "2026-12-16",
+   "url": "https://lnkd.in/p/dXsxF_Vj",
+   "added": "2026-12-16",
+   "tags": [
+    "Skills",
+    "Open Source",
+    "Claude Code",
+    "BIM"
+   ],
+   "link": "https://github.com/chuongmep/bim-skills",
+   "linkLabel": "GitHub"
+  },
+  {
+   "id": "7f294b34",
+   "c": "ai",
+   "title": "Claude Code: مبنى من الصور بس",
+   "desc": "من صور منشورة لمسبح حدد مكان كل كاميرا وبنى المبنى في Blender وعمل فيلم جواه",
+   "title_en": "Claude Code: a building from photos only",
+   "desc_en": "From published photos it solved each camera, rebuilt the building in Blender and flew a film inside",
+   "a": "Chiang Ning (ARBV, PMP)",
+   "date": "2026-12-15",
+   "url": "https://lnkd.in/p/daZ4niZ9",
+   "added": "2026-12-16",
+   "tags": [
+    "Claude Code",
+    "Blender",
+    "Visualization"
+   ]
+  },
+  {
+   "id": "b6a374be",
+   "c": "ai",
+   "title": "Neon: أداة واجهات مخرمة",
+   "desc": "أداة في المتصفح لواجهة perforated: لوح مقاسة و3D حي وsliders لـ 24 مقاس ثقب",
+   "title_en": "Neon: a perforated facade tool",
+   "desc_en": "A browser tool for perforated facades: dimensioned sheets, live 3D and sliders for 24 hole sizes",
+   "a": "Chiang Ning (ARBV, PMP)",
+   "date": "2026-12-16",
+   "url": "https://lnkd.in/p/dh3JfHjZ",
+   "added": "2026-12-16",
+   "tags": [
+    "Neon",
+    "Facade",
+    "Parametric"
+   ]
+  },
+  {
+   "id": "d48b5c82",
+   "c": "tools",
+   "title": "Nessie: إدارة Rooms من المتصفح",
+   "desc": "تعدّل بيانات الـ rooms من schedule أو 3D في المتصفح وتتكتب في Revit مع الـ sync",
+   "title_en": "Nessie: manage Revit rooms in a browser",
+   "desc_en": "Edit room data from a schedule or in 3D in the browser; changes go back to Revit on sync",
+   "a": "Mauro Sabiu",
+   "date": "2026-12-16",
+   "url": "https://lnkd.in/p/deP4gyUY",
+   "added": "2026-12-16",
+   "tags": [
+    "Nessie",
+    "Revit",
+    "Rooms"
+   ]
+  },
+  {
+   "id": "3d5abe67",
+   "c": "ai",
+   "title": "Autodesk Assistant: شيتات من Excel",
+   "desc": "حلقة Prompt to Practice: تعمل sheet set في Revit 2027 من قايمة Excel بالأوامر",
+   "title_en": "Autodesk Assistant: sheets from Excel",
+   "desc_en": "A Prompt to Practice episode: build a Revit 2027 sheet set from an Excel list by prompts",
+   "a": "Autodesk Building Solutions",
+   "date": "2026-12-15",
+   "url": "https://lnkd.in/p/db3SPxbk",
+   "added": "2026-12-16",
+   "tags": [
+    "Autodesk Assistant",
+    "Revit 2027",
+    "Sheets"
+   ]
+  },
+  {
+   "id": "91ab9907",
+   "c": "ai",
+   "title": "Prevu3D: الـ P&ID جوه الـ Spatial Twin",
+   "desc": "الـ Spatial Agent بيربط الـ reality data بالـ CAD والـ P&ID وتسأله عن المنشأة",
+   "title_en": "Prevu3D: P&IDs in the Spatial Twin",
+   "desc_en": "The Spatial Agent links reality data, CAD and P&IDs so you can ask about the facility",
+   "a": "Michel Besner",
+   "date": "2026-12-16",
+   "url": "https://lnkd.in/p/dvdJjASK",
+   "added": "2026-12-16",
+   "tags": [
+    "Reality Capture",
+    "Digital Twin",
+    "P&ID"
+   ],
+   "link": "http://www.prevu3d.com",
+   "linkLabel": "Prevu3D"
+  },
+  {
+   "id": "d6e6dfe4",
+   "c": "mcp",
+   "title": "pyRevit MCP: loop بيتعلم من الأخطاء",
+   "desc": "في slantis حطوا agent حوالين الـ MCP يحفظ الحلول بدل ما Claude يدور عليها كل مرة",
+   "title_en": "pyRevit MCP: a loop that learns fixes",
+   "desc_en": "At slantis an agent around the MCP keeps fixes so Claude does not rediscover them each time",
+   "a": "Iván Silveira",
+   "date": "2026-12-15",
+   "url": "https://lnkd.in/p/dKVpPX6E",
+   "added": "2026-12-16",
+   "tags": [
+    "MCP",
+    "pyRevit",
+    "Claude",
+    "Revit"
+   ]
+  },
+  {
+   "id": "a542b108",
+   "c": "ai",
+   "title": "موديل حديد 3D من PDF في دقيقتين",
+   "desc": "Codex بنى موديل منشأ حديد من PDF بـ animation للتركيب، أسرع من Tekla API",
+   "title_en": "A 3D steel model from a PDF in 2 min",
+   "desc_en": "Codex built a steel model from a PDF with an assembly animation, faster than the Tekla API",
+   "a": "Alexey Perezhogin",
+   "date": "2026-12-15",
+   "url": "https://lnkd.in/p/dvsQGwtk",
+   "added": "2026-12-16",
+   "tags": [
+    "Codex",
+    "Tekla",
+    "Steel"
+   ]
+  },
+  {
+   "id": "074424fb",
+   "c": "opensource",
+   "title": "Sculta: برنامج 3D للـ AI agents",
+   "desc": "برنامج 3D مجاني مفتوح المصدر معمول للـ agents، بنى موديل حديد بالبولتات واللحام",
+   "title_en": "Sculta: 3D software for AI agents",
+   "desc_en": "Free, open-source 3D software built for agents; made a steel model with bolts and welds",
+   "a": "Alexey Perezhogin",
+   "date": "2026-12-15",
+   "url": "https://lnkd.in/p/daqpgsVW",
+   "added": "2026-12-16",
+   "tags": [
+    "Sculta",
+    "AI Agents",
+    "Open Source",
+    "Steel"
+   ],
+   "link": "https://github.com/wrong-nebula/sculta",
+   "linkLabel": "GitHub"
+  },
+  {
+   "id": "dd75b319",
+   "c": "tools",
+   "title": "3DGS + MEP BIM: تحقق في الموقع",
+   "desc": "دمج 3D Gaussian Splatting من سكان الموقع مع موديل MEP لتقييم التركيب على الواقع",
+   "title_en": "3DGS + MEP BIM: site validation",
+   "desc_en": "Merges a 3D Gaussian Splatting site scan with the MEP model to check installation on site",
+   "a": "Lei Zeng",
+   "date": "2026-12-16",
+   "url": "https://lnkd.in/p/dpAcWqMF",
+   "added": "2026-12-16",
+   "tags": [
+    "3DGS",
+    "MEP",
+    "Scan to BIM"
+   ]
+  },
+  {
+   "id": "37f0f333",
+   "c": "ai",
+   "title": "CONJOIN RoofAI: أسقف من point cloud",
+   "desc": "أداة بتعيد بناء أسقف المباني التاريخية من الـ point cloud لـ BIM بفهم هندسي",
+   "title_en": "CONJOIN RoofAI: roofs from point clouds",
+   "desc_en": "A tool that rebuilds historic roofs from point clouds into engineering-aware BIM",
+   "a": "Anton Kaplun",
+   "date": "2026-12-15",
+   "url": "https://lnkd.in/p/dJvynPjF",
+   "added": "2026-12-16",
+   "tags": [
+    "Scan to BIM",
+    "Point Cloud",
+    "Roofs"
+   ],
+   "link": "https://con-join.io/",
+   "linkLabel": "CONJOIN"
   }
  ],
  "note": "المصدر: بوستات الـ 1st connections في بحث LinkedIn، وكل اللي بيظهر في الـ Feed (2nd degree والصفحات والـ reposts). التاريخ تقريبي حسب عمر البوست وقت المسح."
