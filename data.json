@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "sections": [
   {
    "id": "ai",
@@ -18452,6 +18452,296 @@
    ],
    "link": "https://con-join.io/",
    "linkLabel": "CONJOIN"
+  },
+  {
+   "id": "1ffa3177",
+   "c": "addins",
+   "title": "pyRevit: تقارير كلاش Navisworks",
+   "desc": "add-in بيستورد تقارير الكلاش بالصور والـ section boxes ويشيك اتحلت ولا لأ",
+   "title_en": "pyRevit: Navisworks clash import",
+   "desc_en": "Add-in imports Navisworks clash reports with images and section boxes, checks if resolved",
+   "a": "Mahmoud Farouk",
+   "date": "2026-12-17",
+   "url": "https://lnkd.in/p/dfnZyybH",
+   "added": "2026-12-17",
+   "tags": [
+    "pyRevit",
+    "Navisworks",
+    "Clash",
+    "Add-in"
+   ]
+  },
+  {
+   "id": "181689bf",
+   "c": "mcp",
+   "title": "AutoMEP: Claude يبني موديل Revit",
+   "desc": "Claude بيبني معماري وإنشائي وMEP جوه Revit لايف مع clash detection وrollback",
+   "title_en": "AutoMEP: Claude builds Revit models",
+   "desc_en": "Claude builds architectural, structural and MEP models in live Revit with clash checks and rollbacks",
+   "a": "Kristijan Vilibić",
+   "date": "2026-12-17",
+   "url": "https://lnkd.in/p/d9U-qccE",
+   "added": "2026-12-17",
+   "tags": [
+    "Claude",
+    "Revit",
+    "MEP",
+    "MCP"
+   ]
+  },
+  {
+   "id": "b6110738",
+   "c": "ideas",
+   "title": "ليه مش بثق في أرقام Claude من الرسومات",
+   "desc": "مقال عن غلطات Claude في قراية الأرقام من رسومات المقاولات وإزاي تتأكد منها",
+   "title_en": "Don't trust Claude's drawing numbers",
+   "desc_en": "Newsletter on why numbers Claude reads from construction drawings need checking",
+   "a": "Hamza Abdul Jabbar",
+   "date": "2026-12-16",
+   "url": "https://lnkd.in/p/dKUFzXC7",
+   "added": "2026-12-17",
+   "tags": [
+    "Claude",
+    "Drawings",
+    "Takeoff",
+    "QA"
+   ]
+  },
+  {
+   "id": "c65f2669",
+   "c": "mcp",
+   "title": "Claude: شوب دروينج إنشائي على Revit 2019",
+   "desc": "شوب دروينج ومودلنج كامل بـ Claude وMCP، وحدود الـ API في الفرجنات القديمة",
+   "title_en": "Claude: structural shop drawings in Revit",
+   "desc_en": "Full structural shop drawings and modeling via Claude MCP on Revit 2019, and its API limits",
+   "a": "Ahmed Kamal",
+   "date": "2026-12-17",
+   "url": "https://lnkd.in/p/dGXB-2Ge",
+   "added": "2026-12-17",
+   "tags": [
+    "Claude",
+    "MCP",
+    "Revit",
+    "Shop Drawing"
+   ],
+   "link": "https://youtu.be/BiWEtO98s8U",
+   "linkLabel": "YouTube"
+  },
+  {
+   "id": "d16666d5",
+   "c": "addins",
+   "title": "BHNS Excel Link: Panel schedule من Excel",
+   "desc": "add-in بيطلّع اللوح لـ Excel بنفس التنسيق وأي تعديل وSave بيرجع Revit أوتوماتيك",
+   "title_en": "BHNS Excel Link: panel schedules",
+   "desc_en": "Add-in exports panel schedules to Excel with formatting, and edits sync back to Revit on save",
+   "a": "Tawfek Bhns",
+   "date": "2026-12-16",
+   "url": "https://lnkd.in/p/dH9Wbu8R",
+   "added": "2026-12-17",
+   "tags": [
+    "Revit",
+    "Excel",
+    "Electrical",
+    "Add-in"
+   ],
+   "link": "https://www.mediafire.com/file/fcessf12v5z6e1e/BHNS-Excel-Link-v1.0.zip/file",
+   "linkLabel": "MediaFire"
+  },
+  {
+   "id": "587203cc",
+   "c": "ideas",
+   "title": "Dynamo 4: PythonNet3 هو الافتراضي",
+   "desc": "في Revit 2027 الـ CPython nodes بتتنقل لـ PythonNet3، وكود IronPython محتاج مراجعة",
+   "title_en": "Dynamo 4: PythonNet3 by default",
+   "desc_en": "Revit 2027 moves CPython nodes to PythonNet3; old IronPython code may need fixes",
+   "a": "Rashid Mon",
+   "date": "2026-12-17",
+   "url": "https://lnkd.in/p/dmbQDA3a",
+   "added": "2026-12-17",
+   "tags": [
+    "Dynamo",
+    "Python",
+    "Revit 2027"
+   ]
+  },
+  {
+   "id": "0c340ebe",
+   "c": "ai",
+   "title": "Claude + Chickadee: هيكل خشب في 35 دقيقة",
+   "desc": "Claude قرا الرسومات وعمل framing model في Rhino ونقل 1778 عنصر لـ cadwork",
+   "title_en": "Claude + Chickadee: timber framing",
+   "desc_en": "Claude read drawings, built a timber framing model in Rhino and sent 1,778 parts to cadwork",
+   "a": "Yuming Bai",
+   "date": "2026-12-16",
+   "url": "https://lnkd.in/p/dZ3rmh-f",
+   "added": "2026-12-17",
+   "tags": [
+    "Claude",
+    "Grasshopper",
+    "Timber",
+    "Rhino"
+   ]
+  },
+  {
+   "id": "1ca25b88",
+   "c": "tools",
+   "title": "Power BI: P6 مع التقدم والـ EVM",
+   "desc": "داشبورد بيربط جدول P6 بالتنفيذ والمشتريات والـ earned value مع عرض 3D",
+   "title_en": "Power BI: P6 progress and EVM",
+   "desc_en": "Dashboard linking the P6 schedule with progress, procurement and earned value, with a 3D view",
+   "a": "Maaz abdelmageed PMP",
+   "date": "2026-12-16",
+   "url": "https://lnkd.in/p/dXqaTrRB",
+   "added": "2026-12-17",
+   "tags": [
+    "Power BI",
+    "Primavera",
+    "EVM",
+    "Dashboard"
+   ]
+  },
+  {
+   "id": "46a43a09",
+   "c": "ai",
+   "title": "Massing tool بـ Claude وGrasshopper",
+   "desc": "غيّر شكل البرج والمساحات والـ plot ratio والباركينج بيتحسبوا معاه",
+   "title_en": "Massing tool with Claude + Grasshopper",
+   "desc_en": "Change a tower and floor areas, plot ratio and parking update with it",
+   "a": "Muhammad S.",
+   "date": "2026-12-16",
+   "url": "https://lnkd.in/p/dYdWm8nQ",
+   "added": "2026-12-17",
+   "tags": [
+    "Claude",
+    "Grasshopper",
+    "Massing",
+    "Rhino"
+   ]
+  },
+  {
+   "id": "bf9e99d6",
+   "c": "addins",
+   "title": "ClashAI: تنسيق BIM على الويب",
+   "desc": "IFC viewer جماعي وكشف تعارضات مصنفة وداشبورد و2 add-in لـ Revit",
+   "title_en": "ClashAI: web BIM coordination",
+   "desc_en": "Shared IFC viewer, ranked clash detection, dashboard and two Revit add-ins",
+   "a": "Daktner Mantilla Cueva",
+   "date": "2026-12-17",
+   "url": "https://lnkd.in/p/dhSVe4RF",
+   "added": "2026-12-17",
+   "tags": [
+    "Clash",
+    "IFC",
+    "Revit",
+    "Add-in"
+   ]
+  },
+  {
+   "id": "ab26bf9e",
+   "c": "ai",
+   "title": "Loopi: مساعد AI جوه Revit",
+   "desc": "اكتب طلبك وهو يقرا الموديل ويعمل عناصر وشيتات ويعدل باراميترز من Excel",
+   "title_en": "Loopi: AI assistant inside Revit",
+   "desc_en": "Type a request; it reads the model, creates elements and sheets, and updates parameters from Excel",
+   "a": "Abhinav Dhiman",
+   "date": "2026-12-17",
+   "url": "https://lnkd.in/p/dn9cRXHe",
+   "added": "2026-12-17",
+   "tags": [
+    "AI",
+    "Revit",
+    "Assistant",
+    "Automation"
+   ]
+  },
+  {
+   "id": "cccc7bf3",
+   "c": "mcp",
+   "title": "Tower for Tekla: agent مع Claude Code",
+   "desc": "من صورة رسمة برج، Claude بيبني برج lattice بارامتري جوه موديل Tekla",
+   "title_en": "Tower for Tekla: Claude Code agent",
+   "desc_en": "From a tower drawing screenshot, Claude builds a parametric lattice tower in Tekla",
+   "a": "Seva Saroka",
+   "date": "2026-12-17",
+   "url": "https://lnkd.in/p/djwSNrzb",
+   "added": "2026-12-17",
+   "tags": [
+    "Claude Code",
+    "Tekla",
+    "Agent",
+    "Steel"
+   ]
+  },
+  {
+   "id": "11a93c69",
+   "c": "ai",
+   "title": "Projected: من الموقع للمسقط",
+   "desc": "بعد الـ massing، هيعمل floor plan بالسلالم والشقق والأوض والفرش أوتوماتيك",
+   "title_en": "Projected: from site to floor plan",
+   "desc_en": "After massing, it will lay out floor plans with cores, flats, rooms and furniture",
+   "a": "Ayoub Lharchi",
+   "date": "2026-12-16",
+   "url": "https://lnkd.in/p/djFrFMx8",
+   "added": "2026-12-17",
+   "tags": [
+    "AI",
+    "Massing",
+    "Floor Plan",
+    "Generative"
+   ]
+  },
+  {
+   "id": "7691f9cf",
+   "c": "tools",
+   "title": "Curtain Wall من أي As-Built curve",
+   "desc": "Grasshopper definition بتولّد نظام كرتن وول كامل بيتأقلم مع أي خط مرجعي",
+   "title_en": "Curtain wall from any as-built curve",
+   "desc_en": "Grasshopper definition generates a full curtain wall system from any reference curve",
+   "a": "Hassan Alnouwairy",
+   "date": "2026-12-16",
+   "url": "https://lnkd.in/p/d8rbpgJ9",
+   "added": "2026-12-17",
+   "tags": [
+    "Grasshopper",
+    "Facade",
+    "Curtain Wall"
+   ]
+  },
+  {
+   "id": "1e870384",
+   "c": "ai",
+   "title": "Spacio: تخطيط generative للمواقع",
+   "desc": "من أرض فاضية لشوارع وقطع وإسكان ورسومات site plan في دقايق",
+   "title_en": "Spacio: generative site planning",
+   "desc_en": "From an empty site to streets, plots, housing and site plan drawings in minutes",
+   "a": "André Agi",
+   "date": "2026-12-17",
+   "url": "https://lnkd.in/p/d8YUgFyK",
+   "added": "2026-12-17",
+   "tags": [
+    "AI",
+    "Site Planning",
+    "Generative",
+    "Housing"
+   ]
+  },
+  {
+   "id": "86b53cd8",
+   "c": "ai",
+   "title": "موديل 4D بالـ AI لمشروع MIRAF",
+   "desc": "تتابع تنفيذ مرتبط بـ P6 مع إظهار الـ MEP دور بدور في الخبر",
+   "title_en": "AI-assisted 4D model: MIRAF",
+   "desc_en": "Construction sequence linked to Primavera P6, showing MEP floor by floor",
+   "a": "Ali Mohamed",
+   "date": "2026-12-17",
+   "url": "https://lnkd.in/p/db9gaEFq",
+   "added": "2026-12-17",
+   "tags": [
+    "4D",
+    "Primavera",
+    "MEP",
+    "AI"
+   ]
   }
  ],
  "note": "المصدر: بوستات الـ 1st connections في بحث LinkedIn، وكل اللي بيظهر في الـ Feed (2nd degree والصفحات والـ reposts). التاريخ تقريبي حسب عمر البوست وقت المسح."
