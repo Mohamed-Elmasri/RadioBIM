@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "sections": [
   {
    "id": "ai",
@@ -18741,6 +18741,226 @@
     "Primavera",
     "MEP",
     "AI"
+   ]
+  },
+  {
+   "id": "e753d4d0",
+   "c": "ai",
+   "title": "Claude Duet: مكتب عطاءات أوتوماتيك",
+   "desc": "Duet بيلقط دعوة العطاء من الإيميل وClaude Code يعمل الحصر ويقارنه بالـ bid tab",
+   "title_en": "Claude Duet: automatic bid desk",
+   "desc_en": "Duet catches bid invites by email; Claude Code runs the takeoff and checks it against the bid tab",
+   "a": "Hamza Abdul Jabbar",
+   "date": "2026-12-17",
+   "url": "https://lnkd.in/p/dAuGKR6u",
+   "added": "2026-12-18",
+   "tags": [
+    "Claude",
+    "Takeoff",
+    "Bidding",
+    "Automation"
+   ]
+  },
+  {
+   "id": "b6bff7a1",
+   "c": "tools",
+   "title": "BIMQ: لوحة تحكم لـ 200+ موديل",
+   "desc": "6 أدوات و76 function بتجمع الكلاش وصحة الموديل والـ TIDP/MIDP في عرض واحد",
+   "title_en": "BIMQ: one command centre for BIM",
+   "desc_en": "6 tools and 76 functions bring clashes, model health and TIDP/MIDP into one live view",
+   "a": "J K Roshan Kerketta",
+   "date": "2026-12-17",
+   "url": "https://lnkd.in/p/dpv_7Vr8",
+   "added": "2026-12-18",
+   "tags": [
+    "BIM",
+    "Dashboard",
+    "QA/QC",
+    "Automation"
+   ],
+   "link": "https://roshanjohnobmi.github.io/obmi-ai-automation-portfolio/",
+   "linkLabel": "Portfolio"
+  },
+  {
+   "id": "ee92021c",
+   "c": "opensource",
+   "title": "AuditBench: فحص بيانات Revit وIFC",
+   "desc": "أداة مفتوحة بتفصل القيم الفاضية أو TBD وتفحص الـ fire rating وباراميترز الـ MEP",
+   "title_en": "AuditBench: Revit and IFC data checks",
+   "desc_en": "Open tool that flags blank/TBD values and checks fire ratings and MEP parameters",
+   "a": "Hadjer BESSAI",
+   "date": "2026-12-17",
+   "url": "https://lnkd.in/p/dDFrvb6N",
+   "added": "2026-12-18",
+   "tags": [
+    "Open Source",
+    "IFC",
+    "Revit",
+    "QA/QC"
+   ],
+   "link": "https://github.com/built-environment-ai",
+   "linkLabel": "GitHub"
+  },
+  {
+   "id": "e5edf261",
+   "c": "addins",
+   "title": "Tekla: أبعاد أوتوماتيك للـ assembly",
+   "desc": "تطبيق بيحط أبعاد رسومات الـ assembly أوتوماتيك بإعدادات كتير ومن غير tokens",
+   "title_en": "Tekla: automatic assembly dimensions",
+   "desc_en": "App auto-dimensions Tekla assembly drawings with many settings, no AI tokens at run time",
+   "a": "Sriram Alandhur Santhanam",
+   "date": "2026-12-18",
+   "url": "https://lnkd.in/p/dh-jqGxw",
+   "added": "2026-12-18",
+   "tags": [
+    "Tekla",
+    "Drawings",
+    "Dimensions",
+    "Add-in"
+   ]
+  },
+  {
+   "id": "82be128f",
+   "c": "mcp",
+   "title": "ReviX AI Connect: Revit مع AI بضغطة",
+   "desc": "بيوصّل Revit بأي AI app عن طريق MCP من غير config ولا servers",
+   "title_en": "ReviX AI Connect: one-click Revit MCP",
+   "desc_en": "Connects Revit to AI apps through MCP with one click, no config files or servers",
+   "a": "Ashraf Nabil",
+   "date": "2026-12-17",
+   "url": "https://lnkd.in/p/d-cNKVGj",
+   "added": "2026-12-18",
+   "tags": [
+    "MCP",
+    "Revit",
+    "AI",
+    "Add-in"
+   ],
+   "link": "https://scorpion30.github.io/revix-for-revit/",
+   "linkLabel": "Website"
+  },
+  {
+   "id": "47b6404b",
+   "c": "ai",
+   "title": "TAI: من scan لموديل BIM مقسّم",
+   "desc": "حوّل scan لمحطة مياه لموديل فيه 393 عنصر بداتا، وتسأله عن المحابس وتوصيلها",
+   "title_en": "TAI: scan to segmented BIM",
+   "desc_en": "Turned a water facility scan into a BIM model of 393 components you can query",
+   "a": "Omer Shamay",
+   "date": "2026-12-17",
+   "url": "https://lnkd.in/p/dDbtjT8R",
+   "added": "2026-12-18",
+   "tags": [
+    "Scan to BIM",
+    "AI",
+    "Digital Twin",
+    "MEP"
+   ]
+  },
+  {
+   "id": "afcc052b",
+   "c": "ideas",
+   "title": "فيديوهات الـ agents اللي بتصمم مبنى",
+   "desc": "الـ agents الحقيقية tool calls وlogs، والأنيميشن اللي بيرسم حوائط لايف غالبًا متعدل",
+   "title_en": "Agent swarm design videos are staged",
+   "desc_en": "Real agents are tool calls and logs; live wall-drawing animations are mostly edited",
+   "a": "Yusuf Marasulov",
+   "date": "2026-12-17",
+   "url": "https://lnkd.in/p/dzChJx4s",
+   "added": "2026-12-18",
+   "tags": [
+    "AI Agents",
+    "Claude",
+    "Opinion"
+   ]
+  },
+  {
+   "id": "8642f851",
+   "c": "ideas",
+   "title": "PINN قصاد FEA: تجربة على لوح صلب",
+   "desc": "شبكة عصبية بقوانين الفيزياء من غير mesh، ومقارنة دقتها وسرعتها بالـ FEA",
+   "title_en": "PINN vs FEA: steel plate test",
+   "desc_en": "A physics-informed neural network with no mesh, compared with FEA for accuracy and speed",
+   "a": "Milad Zahedi",
+   "date": "2026-12-17",
+   "url": "https://lnkd.in/p/dTFkB22b",
+   "added": "2026-12-18",
+   "tags": [
+    "AI",
+    "FEA",
+    "Structural",
+    "Research"
+   ]
+  },
+  {
+   "id": "3c524394",
+   "c": "tools",
+   "title": "BEAM DESIGNER: من ETABS لـ Revit",
+   "desc": "بيصمم كمرات ETABS بالكود المصري ويكتب النتايج في Revit ويطلّع الفروقات",
+   "title_en": "BEAM DESIGNER: ETABS to Revit",
+   "desc_en": "Designs ETABS beams to the Egyptian code and writes results into Revit, flagging mismatches",
+   "a": "Ahmed Mekawey",
+   "date": "2026-12-17",
+   "url": "https://lnkd.in/p/d3EmQAwg",
+   "added": "2026-12-18",
+   "tags": [
+    "ETABS",
+    "Revit",
+    "Structural",
+    "ECP"
+   ]
+  },
+  {
+   "id": "7711fc05",
+   "c": "ai",
+   "title": "AI يجمّع شدّات في Inventor",
+   "desc": "AI قرا دليل تصميم الشدّات وجمّع الـ kit المناسب في Autodesk Inventor بكام prompt",
+   "title_en": "AI assembles formwork in Inventor",
+   "desc_en": "AI read a formwork design guide and assembled the right panel kit in Inventor",
+   "a": "Nikita Gurov",
+   "date": "2026-12-17",
+   "url": "https://lnkd.in/p/dHZDNSwk",
+   "added": "2026-12-18",
+   "tags": [
+    "AI",
+    "Inventor",
+    "Formwork",
+    "Automation"
+   ]
+  },
+  {
+   "id": "60b2c3f8",
+   "c": "mcp",
+   "title": "ربط Revit بـ Claude في 4 خطوات",
+   "desc": "خطوات بسيطة تركّب إضافة MCP وتخلي Claude يشوف Revit من غير برمجة",
+   "title_en": "Connect Revit to Claude in 4 steps",
+   "desc_en": "Simple steps to install a Revit MCP add-in so Claude can see Revit, no coding",
+   "a": "Musab Elzibier",
+   "date": "2026-12-17",
+   "url": "https://lnkd.in/p/d2jXNpaU",
+   "added": "2026-12-18",
+   "tags": [
+    "Claude",
+    "MCP",
+    "Revit"
+   ]
+  },
+  {
+   "id": "42d91867",
+   "c": "mcp",
+   "title": "Claude + Tekla: لوحة GA للوصلات",
+   "desc": "بطلب واحد Claude طلّع 9 وصلات في 18 view بأبعاد أوتوماتيك من موديل جاهز",
+   "title_en": "Claude + Tekla: connection GA drawing",
+   "desc_en": "One request: Claude drew 9 connection types in 18 dimensioned views from a finished model",
+   "a": "Gledisa Toçi",
+   "date": "2026-12-17",
+   "url": "https://lnkd.in/p/d3hkhUyE",
+   "added": "2026-12-18",
+   "tags": [
+    "Claude",
+    "Tekla",
+    "Drawings",
+    "Steel"
    ]
   }
  ],
