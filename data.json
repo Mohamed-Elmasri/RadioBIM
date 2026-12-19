@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "sections": [
   {
    "id": "ai",
@@ -18961,6 +18961,410 @@
     "Tekla",
     "Drawings",
     "Steel"
+   ]
+  },
+  {
+   "id": "9741f717",
+   "c": "tools",
+   "title": "ED-PowerSuite 2.0: حسابات الكهربا",
+   "desc": "برنامج بيعمل Cable Sizing أوتوماتيك وحسابات المشروع الكهربية بدقة وسرعة",
+   "title_en": "ED-PowerSuite 2.0: electrical calcs",
+   "desc_en": "Program for automatic cable sizing and full electrical project calculations",
+   "a": "Alaa Hmam",
+   "date": "2025-07-25",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7354536928869867520",
+   "added": "2026-12-19",
+   "tags": [
+    "Electrical",
+    "Cable Sizing",
+    "Calculations"
+   ]
+  },
+  {
+   "id": "d9c2f96f",
+   "c": "tools",
+   "title": "حاسبة Penetration Distance للصواعق",
+   "desc": "بتحسب الحماية بطريقة Rolling Sphere حسب IEC 62305-3 وNFPA 780",
+   "title_en": "Lightning penetration distance calculator",
+   "desc_en": "Checks lightning protection with the rolling sphere method per IEC 62305-3 and NFPA 780",
+   "a": "AHMED ESSA",
+   "date": "2025-08-18",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7363133872722653184",
+   "added": "2026-12-19",
+   "tags": [
+    "Electrical",
+    "Lightning Protection",
+    "Calculator"
+   ],
+   "link": "https://www.mediafire.com/file/v5akqux4tr7r3m3/online_viewer_net+(39).htm/file",
+   "linkLabel": "MediaFire"
+  },
+  {
+   "id": "d9b69561",
+   "c": "addins",
+   "title": "ESD Auto Dimension: أبعاد الكهربا",
+   "desc": "add-in بيعمل dimensions لكل عناصر الكهربا ويعمل Sync لما المعماري يتغير",
+   "title_en": "ESD Auto Dimension: electrical dims",
+   "desc_en": "Add-in dimensions all electrical elements and syncs them when the architecture changes",
+   "a": "Ahmed Elnopy",
+   "date": "2026-11-24",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7531026355304558592",
+   "added": "2026-12-19",
+   "tags": [
+    "Revit",
+    "Electrical",
+    "Dimensions",
+    "Add-in"
+   ],
+   "link": "https://drive.google.com/file/d/1ZRp2i6T9Yrs_ZD5wsO5iP3qQngZEvGU3/view",
+   "linkLabel": "Google Drive"
+  },
+  {
+   "id": "7171c27b",
+   "c": "ai",
+   "title": "BIMCode.ai: Firefighting من A لـ Z",
+   "desc": "بـ prompts بسيطة بيصمم ويمد شبكة الحريق في Revit من غير كلاشات مع كل الـ links",
+   "title_en": "BIMCode.ai: full firefighting design",
+   "desc_en": "Simple prompts design and route a clash-free fire protection system in Revit",
+   "a": "BimCode.AI",
+   "date": "2026-12-14",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538253248642711553",
+   "added": "2026-12-19",
+   "tags": [
+    "AI",
+    "Revit",
+    "Fire Fighting",
+    "MEP"
+   ],
+   "link": "https://www.bimcode.ai",
+   "linkLabel": "Website"
+  },
+  {
+   "id": "c85c7350",
+   "c": "mcp",
+   "title": "BIMTunnel: بوابة AI لـ 6 برامج",
+   "desc": "بوابة محلية تربط Revit وAutoCAD وNavisworks وCivil 3D وSYNCHRO بالـ AI من غير MCP لكل برنامج",
+   "title_en": "BIMTunnel: one AI gateway for 6 apps",
+   "desc_en": "Local gateway links Revit, AutoCAD, Navisworks, Civil 3D and SYNCHRO to AI without per-app MCP",
+   "a": "Ali Amer",
+   "date": "2026-12-18",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539739970224246785",
+   "added": "2026-12-19",
+   "tags": [
+    "MCP",
+    "Revit",
+    "Navisworks",
+    "AutoCAD",
+    "Civil 3D"
+   ]
+  },
+  {
+   "id": "b96d94b3",
+   "c": "tools",
+   "title": "AI skill: طلبات الشراء من ERP",
+   "desc": "skill بتضيف طلبات الشراء من export الـ ERP لشيت المتابعة الشهري بالتنسيق والإجماليات",
+   "title_en": "AI skill: purchase requests from ERP",
+   "desc_en": "Skill adds the month's purchase requests from an ERP export to the tracking sheet, totals kept",
+   "a": "Abdulrahman Ahmed",
+   "date": "2026-12-19",
+   "url": "https://lnkd.in/p/eBcs4vpN",
+   "added": "2026-12-19",
+   "tags": [
+    "AI",
+    "Excel",
+    "Procurement",
+    "Automation"
+   ]
+  },
+  {
+   "id": "722a5256",
+   "c": "ai",
+   "title": "Clash Review Studio: مراجعة كلاش بالـ AI",
+   "desc": "أداة AI بتسرّع مراجعة الكلاشات وتنظيم الـ workflow بتاعها",
+   "title_en": "Clash Review Studio: AI clash review",
+   "desc_en": "AI tool that speeds up reviewing clashes in the coordination workflow",
+   "a": "Mohammed Saeed ismail",
+   "date": "2026-12-18",
+   "url": "https://lnkd.in/p/e7xbbg2X",
+   "added": "2026-12-19",
+   "tags": [
+    "AI",
+    "Clash",
+    "Coordination"
+   ]
+  },
+  {
+   "id": "993d11d9",
+   "c": "tools",
+   "title": "Live BIM: الموديل مع الجدول والمشتريات",
+   "desc": "browser extension فوق viewer الـ ACC بتربط العنصر بالجدول والمشتريات والـ QA/QC",
+   "title_en": "Live BIM: model meets schedule",
+   "desc_en": "Browser extension on the ACC viewer links each element to schedule, procurement and QA/QC",
+   "a": "Mohammed Salih BABIKER",
+   "date": "2026-12-18",
+   "url": "https://lnkd.in/p/e-kx-7Ha",
+   "added": "2026-12-19",
+   "tags": [
+    "ACC",
+    "4D",
+    "Procurement",
+    "Extension"
+   ]
+  },
+  {
+   "id": "45a5da36",
+   "c": "ai",
+   "title": "Claude skill: حصر الميكانيكا من PDF",
+   "desc": "skill مجانية بتعمل حصر الدكت والفيتنجز والجريلات والمعدات من رسومات PDF",
+   "title_en": "Claude skill: mechanical takeoff",
+   "desc_en": "Free skill takes off ducts, fittings, grilles and equipment from PDF drawings",
+   "a": "Hamza Abdul Jabbar",
+   "date": "2026-12-18",
+   "url": "https://lnkd.in/p/e6fDwN-x",
+   "added": "2026-12-19",
+   "tags": [
+    "Claude",
+    "Takeoff",
+    "HVAC",
+    "Skills"
+   ]
+  },
+  {
+   "id": "4aad3000",
+   "c": "ai",
+   "title": "Monta AI على الويب: بدائل تصميم",
+   "desc": "من PDF أو CAD أو prompt لبدائل تصميم مع فحص كود وكلاش وتصدير IFC في المتصفح",
+   "title_en": "Monta AI on the web: design options",
+   "desc_en": "From PDF, CAD or a prompt to design options with code and clash checks and IFC export",
+   "a": "Omar Maher",
+   "date": "2026-12-18",
+   "url": "https://lnkd.in/p/eFn9zxbv",
+   "added": "2026-12-19",
+   "tags": [
+    "AI",
+    "Design",
+    "IFC",
+    "Web"
+   ]
+  },
+  {
+   "id": "df83484a",
+   "c": "addins",
+   "title": "Branch Sizing: ريسايز شبكة الفاير",
+   "desc": "أداة مجانية بتعمل sizing لشبكة الحريق كلها حسب الكود بضغطة في Revit",
+   "title_en": "Branch Sizing: fire network resize",
+   "desc_en": "Free tool sizes a whole fire sprinkler network to code with one click in Revit",
+   "a": "Hany R.",
+   "date": "2026-12-19",
+   "url": "https://lnkd.in/p/erfQHshU",
+   "added": "2026-12-19",
+   "tags": [
+    "Revit",
+    "Fire Fighting",
+    "MEP",
+    "Add-in"
+   ],
+   "link": "https://www.youtube.com/watch?v=sKE_U-iyjtg",
+   "linkLabel": "YouTube"
+  },
+  {
+   "id": "2bea33eb",
+   "c": "tools",
+   "title": "Thiran: تظبيط سكيل الرسومة للحصر",
+   "desc": "بيعاير السكيل من خطين جريد ويصلّح القياسات اللي اتاخدت أوتوماتيك",
+   "title_en": "Thiran: fix drawing scale for takeoff",
+   "desc_en": "Calibrates scale from two grid lines and corrects existing measurements",
+   "a": "Jay Anjamani",
+   "date": "2026-12-18",
+   "url": "https://lnkd.in/p/evPDsgZ8",
+   "added": "2026-12-19",
+   "tags": [
+    "Takeoff",
+    "Drawings",
+    "Web"
+   ],
+   "link": "https://thiran.app",
+   "linkLabel": "Website"
+  },
+  {
+   "id": "0201b198",
+   "c": "ai",
+   "title": "AI لفحص جودة داتا الـ BIM",
+   "desc": "الـ AI بيكتب الـ checks من معاييرك والأوتوميشن العادي بينفذها بتكلفة قليلة",
+   "title_en": "AI for BIM data quality checks",
+   "desc_en": "AI writes the checks from your standards; regular automation runs them cheaply",
+   "a": "Jordy Vos",
+   "date": "2026-12-18",
+   "url": "https://lnkd.in/p/e7YkEHHz",
+   "added": "2026-12-19",
+   "tags": [
+    "AI",
+    "BIM",
+    "QA/QC",
+    "Agents"
+   ]
+  },
+  {
+   "id": "8417be82",
+   "c": "ai",
+   "title": "Prevu3D: scan لموديل صناعي",
+   "desc": "2317 عنصر اتعملوا موديل من scan لمنشأة صناعية في كام ساعة",
+   "title_en": "Prevu3D: scan to industrial model",
+   "desc_en": "2,317 objects modeled from an industrial site scan in a few hours",
+   "a": "Simon Shaw",
+   "date": "2026-12-18",
+   "url": "https://lnkd.in/p/eTYvVA2S",
+   "added": "2026-12-19",
+   "tags": [
+    "Scan to BIM",
+    "Point Cloud",
+    "Industrial"
+   ]
+  },
+  {
+   "id": "4dd7015d",
+   "c": "tools",
+   "title": "أداة تسمية ملفات ISO 19650",
+   "desc": "بتبني أسماء ملفات مطابقة وتفك أي اسم وتفحص فولدر كامل، مجانًا في المتصفح",
+   "title_en": "ISO 19650 file naming tool",
+   "desc_en": "Builds compliant names, decodes any name and checks a whole folder, free in the browser",
+   "a": "Prakhyat Sharma",
+   "date": "2026-12-18",
+   "url": "https://lnkd.in/p/easyqwEq",
+   "added": "2026-12-19",
+   "tags": [
+    "ISO 19650",
+    "CDE",
+    "Naming",
+    "Web"
+   ],
+   "link": "https://demadeeasy.netlify.app/",
+   "linkLabel": "Website"
+  },
+  {
+   "id": "adb8b487",
+   "c": "ai",
+   "title": "Revit Room Layout: فرش أوض بالـ AI",
+   "desc": "في الـ Preview: انقل فرش أوضة مرجعية لأوض تانية ورتّب الفرش لما الحدود تتغير",
+   "title_en": "Revit Room Layout: AI furnishing",
+   "desc_en": "Preview: reuse a reference room's furniture and re-fit layouts when boundaries change",
+   "a": "Jill Chen",
+   "date": "2026-12-18",
+   "url": "https://lnkd.in/p/eP2VTutu",
+   "added": "2026-12-19",
+   "tags": [
+    "Revit",
+    "AI",
+    "Interiors",
+    "Autodesk"
+   ]
+  },
+  {
+   "id": "bcd8f7ad",
+   "c": "ai",
+   "title": "موديل 4D لمحطة 132/13.8 kV",
+   "desc": "كل نشاط في جدول المحطة بقى عنصر 3D يوري المخطط والفعلي في أي يوم",
+   "title_en": "4D model for a 132/13.8 kV substation",
+   "desc_en": "Every schedule activity became a 3D element showing planned vs actual on any date",
+   "a": "Omar Samy,PMP®",
+   "date": "2026-12-18",
+   "url": "https://lnkd.in/p/eMnFpZ-Q",
+   "added": "2026-12-19",
+   "tags": [
+    "4D",
+    "Primavera",
+    "Electrical",
+    "AI"
+   ]
+  },
+  {
+   "id": "4710af46",
+   "c": "tools",
+   "title": "هنجر حديد بارامتري بـ C# في Tekla",
+   "desc": "موديل هنجر 40×20×8 م في أقل من دقيقة للدراسة المبدئية والـ BOQ",
+   "title_en": "Parametric steel hall via C#",
+   "desc_en": "A 40x20x8 m steel hall model in under a minute for feasibility and early BOQ",
+   "a": "Gledisa Toçi",
+   "date": "2026-12-18",
+   "url": "https://lnkd.in/p/e7c4fZaF",
+   "added": "2026-12-19",
+   "tags": [
+    "Tekla",
+    "C#",
+    "Steel",
+    "Parametric"
+   ]
+  },
+  {
+   "id": "66425e13",
+   "c": "addins",
+   "title": "Road Intersections Solver لـ Civil 3D",
+   "desc": "add-in بيعمل corridors للتقاطعات ويفحص المناسيب ويربط البروفايلات",
+   "title_en": "Road Intersections Solver for Civil 3D",
+   "desc_en": "Add-in builds intersection corridors, checks levels and links side-road profiles",
+   "a": "Ahmed Magdy",
+   "date": "2026-12-18",
+   "url": "https://lnkd.in/p/e6k4spJb",
+   "added": "2026-12-19",
+   "tags": [
+    "Civil 3D",
+    "Roads",
+    "Corridors",
+    "Add-in"
+   ]
+  },
+  {
+   "id": "9d28dfed",
+   "c": "addins",
+   "title": "CONJOIN OpenPano: بانوراما 360 في Revit",
+   "desc": "بيدخل صور 360 ومواقع الـ scan في Revit حتى من غير point cloud منظمة",
+   "title_en": "CONJOIN OpenPano: 360 panoramas",
+   "desc_en": "Brings 360 panoramas and scan locations into Revit, even from unstructured clouds",
+   "a": "Anton Kaplun",
+   "date": "2026-12-18",
+   "url": "https://lnkd.in/p/eqKJXea4",
+   "added": "2026-12-19",
+   "tags": [
+    "Revit",
+    "Scan to BIM",
+    "Point Cloud",
+    "Add-in"
+   ]
+  },
+  {
+   "id": "e3e9ea87",
+   "c": "mcp",
+   "title": "Claude + P6 MCP: يحسب الجدول زي F9",
+   "desc": "الـ what-if طلع مطابق في جدول صغير، لكن في 3900 نشاط طلّع loop غلط",
+   "title_en": "Claude + P6 MCP: scheduling like F9",
+   "desc_en": "What-ifs matched P6 on a small schedule, but a 3,900-activity one showed a false loop",
+   "a": "Frank Vera Barces",
+   "date": "2026-12-18",
+   "url": "https://lnkd.in/p/esHfuaks",
+   "added": "2026-12-19",
+   "tags": [
+    "Claude",
+    "MCP",
+    "Primavera",
+    "Scheduling"
+   ]
+  },
+  {
+   "id": "5fdca2e9",
+   "c": "mcp",
+   "title": "AI draftsman: قطاع طريق في AutoCAD",
+   "desc": "Astra 6.3 عن طريق MCP رسم قطاع طريق بأبعاد ومناسيب في أقل من دقيقة",
+   "title_en": "AI draftsman: road section in AutoCAD",
+   "desc_en": "Astra 6.3 via MCP drew a dimensioned road cross-section in AutoCAD in under a minute",
+   "a": "HAMMAL Sofiane",
+   "date": "2026-12-18",
+   "url": "https://lnkd.in/p/ejR6jVP6",
+   "added": "2026-12-19",
+   "tags": [
+    "MCP",
+    "AutoCAD",
+    "Roads",
+    "AI"
    ]
   }
  ],
