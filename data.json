@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "sections": [
   {
    "id": "ai",
@@ -19365,6 +19365,303 @@
     "AutoCAD",
     "Roads",
     "AI"
+   ]
+  },
+  {
+   "id": "23c67367",
+   "c": "courses",
+   "title": "مكتبة كهربا 50 جيجا + كورس Revit",
+   "desc": "مكتبة لكل تخصصات الكهربا من تصميم وتيار خفيف وتسعير ومعاها كورس Revit كامل",
+   "title_en": "50 GB electrical library + Revit course",
+   "desc_en": "Library covering electrical design, low current and pricing, with a full Revit course",
+   "a": "Mohamed Samak",
+   "date": "2026-12-19",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539976824403968000",
+   "added": "2026-12-20",
+   "tags": [
+    "Electrical",
+    "Revit",
+    "Course",
+    "Library"
+   ]
+  },
+  {
+   "id": "1a9adf72",
+   "c": "ideas",
+   "title": "امسح ملف claude.md؟ رأي Jed في الـ agents",
+   "desc": "Jed شايف إن موديلات الـ AI الجديدة محتاجة تعليمات أقل وإن الـ MCP مش هو المستقبل",
+   "title_en": "Delete your claude.md? Jed on agents",
+   "desc_en": "Jed argues frontier AI models need less instruction and that MCP is not the future",
+   "a": "Jed Sanford",
+   "date": "2026-12-20",
+   "url": "https://lnkd.in/p/dFWHbV_2",
+   "added": "2026-12-20",
+   "tags": [
+    "AI Agents",
+    "Claude",
+    "MCP",
+    "Opinion"
+   ],
+   "link": "https://subfloor.designs-os.com/",
+   "linkLabel": "Website"
+  },
+  {
+   "id": "e0896387",
+   "c": "addins",
+   "title": "أدوات Revit API لتنضيف الموديل",
+   "desc": "أدوات بتدمج Line Styles و Fill Patterns المكررة وبتعمل Worksets أوتوماتيك",
+   "title_en": "Revit API cleanup tools",
+   "desc_en": "Tools that merge duplicate line styles and fill patterns and create worksets automatically",
+   "a": "Sabah Mahmoud",
+   "date": "2026-12-19",
+   "url": "https://lnkd.in/p/de94kvwM",
+   "added": "2026-12-20",
+   "tags": [
+    "Revit",
+    "Revit API",
+    "Worksets",
+    "Cleanup"
+   ]
+  },
+  {
+   "id": "963130c2",
+   "c": "addins",
+   "title": "MWP: طباعة كذا Window في AutoCAD",
+   "desc": "أداة بتطبع كل الـ windows بنفس الورقة والـ CTB والـ scale مرة واحدة بدل Plot كل مرة",
+   "title_en": "MWP: Multi Window Plot for AutoCAD",
+   "desc_en": "Plots many windows with the same paper, CTB and scale in one go instead of one by one",
+   "a": "Mazen Magdy",
+   "date": "2026-12-20",
+   "url": "https://lnkd.in/p/dXrY9Ptm",
+   "added": "2026-12-20",
+   "tags": [
+    "AutoCAD",
+    "Plot",
+    "LISP",
+    "Productivity"
+   ],
+   "link": "https://drive.google.com/file/d/1ZoEfMhn8FVm-3SwjKjqlWSHARSic2Nls/view?usp=sharing",
+   "linkLabel": "Google Drive"
+  },
+  {
+   "id": "b185b57d",
+   "c": "addins",
+   "title": "من ETABS لموديل Revit إنشائي",
+   "desc": "أداة بتحول الموديل التحليلي من ETABS لموديل Revit إنشائي native أوتوماتيك",
+   "title_en": "ETABS to native Revit structural model",
+   "desc_en": "Tool converts the ETABS analytical model into a native Revit structural model automatically",
+   "a": "Mohamed Khadrawy",
+   "date": "2026-12-20",
+   "url": "https://lnkd.in/p/dpEC3NUD",
+   "added": "2026-12-20",
+   "tags": [
+    "ETABS",
+    "Revit",
+    "Structural",
+    "Automation"
+   ]
+  },
+  {
+   "id": "77c3b578",
+   "c": "addins",
+   "title": "WIRE FRAME BUILDER لـ Tekla",
+   "desc": "add-in لـ Tekla بيحول wireframe من PDF لموديل حديد 3D بدل الرسم عضو عضو",
+   "title_en": "WIRE FRAME BUILDER for Tekla",
+   "desc_en": "Tekla add-in that turns a PDF wireframe into a 3D steel model instead of member by member",
+   "a": "Mahmoud Rashwan",
+   "date": "2026-12-19",
+   "url": "https://lnkd.in/p/d_Pt4436",
+   "added": "2026-12-20",
+   "tags": [
+    "Tekla",
+    "Steel",
+    "Add-in",
+    "PDF"
+   ]
+  },
+  {
+   "id": "3eaad5e1",
+   "c": "mcp",
+   "title": "QGIS + Claude: BOQ صرف من رسمة إيد",
+   "desc": "خط سير مرسوم بالإيد طلع منه BOQ وقطاع طولي: 26 ماسورة و27 منهول و1017 م في جلسة",
+   "title_en": "QGIS + Claude MCP: sewer BOQ from a sketch",
+   "desc_en": "A hand-drawn route became a BOQ and long profile: 26 pipes, 27 manholes, 1017 m in one session",
+   "a": "AHMED MOHSEN YOUSEF",
+   "date": "2026-12-19",
+   "url": "https://lnkd.in/p/dyVGPSNm",
+   "added": "2026-12-20",
+   "tags": [
+    "QGIS",
+    "MCP",
+    "Claude",
+    "Infrastructure",
+    "BOQ"
+   ]
+  },
+  {
+   "id": "199f94d6",
+   "c": "addins",
+   "title": "FC Batch Exporter لـ Revit",
+   "desc": "بيصدّر NWC و IFC و DWFx من 27 موديل Revit مرة واحدة",
+   "title_en": "FC Batch Exporter for Revit",
+   "desc_en": "Batch exports NWC, IFC and DWFx from 27 Revit models in one run",
+   "a": "Kareem Sofy",
+   "date": "2026-12-19",
+   "url": "https://lnkd.in/p/dCWSviqN",
+   "added": "2026-12-20",
+   "tags": [
+    "Revit",
+    "Export",
+    "IFC",
+    "Navisworks"
+   ]
+  },
+  {
+   "id": "f54ef60e",
+   "c": "ideas",
+   "title": "من P6 لمحاكاة 4D لمحطة حاويات",
+   "desc": "Workflow: برنامج P6 و Power BI وموديل Blender بـ Python وأداة 4D معمولة بإيده",
+   "title_en": "From P6 to 4D simulation of a port terminal",
+   "desc_en": "Workflow: P6 programme, Power BI, a Blender model built with Python and his own 4D tool",
+   "a": "Shady Soudy",
+   "date": "2026-12-19",
+   "url": "https://lnkd.in/p/dQf-diMi",
+   "added": "2026-12-20",
+   "tags": [
+    "Primavera P6",
+    "4D",
+    "Power BI",
+    "Blender"
+   ]
+  },
+  {
+   "id": "894c0220",
+   "c": "courses",
+   "title": "فيديو مجاني: مكتب فني بالـ AI",
+   "desc": "مصطفى بيشرح طريقة بناء AI Technical Office كاملة في فيديو مجاني على يوتيوب",
+   "title_en": "Free video: build an AI technical office",
+   "desc_en": "Mostafa explains one full way to build an AI technical office in a free YouTube video",
+   "a": "Mostafa Abdelmonem",
+   "date": "2026-12-20",
+   "url": "https://lnkd.in/p/darGV_XD",
+   "added": "2026-12-20",
+   "tags": [
+    "AI",
+    "Technical Office",
+    "Course",
+    "Free"
+   ],
+   "link": "https://youtu.be/J8AgA8AjBuA",
+   "linkLabel": "YouTube"
+  },
+  {
+   "id": "58a9e75c",
+   "c": "courses",
+   "title": "محاضرة مجانية: ربط Claude بـ Revit",
+   "desc": "المحاضرة التانية المجانية عن ربط Claude بالـ Revit مع م. أحمد القوصي و م. رأفت الجزار",
+   "title_en": "Free lecture: connect Claude to Revit",
+   "desc_en": "Second free lecture on connecting Claude to Revit, by Ahmed El-Qousy and Raafat El-Gazzar",
+   "a": "Mohamed Zidan",
+   "date": "2026-12-20",
+   "url": "https://lnkd.in/p/dAKEnUhc",
+   "added": "2026-12-20",
+   "tags": [
+    "Claude",
+    "Revit",
+    "Course",
+    "Free"
+   ]
+  },
+  {
+   "id": "a3e01bb8",
+   "c": "ai",
+   "title": "Scan-to-BIM بالـ AI agents",
+   "desc": "41 مليون نقطة ليزر طلع منها 2725 عنصر Revit في حوالي 11 ساعة بـ 709 جلسة agent",
+   "title_en": "Scan-to-BIM with AI agents",
+   "desc_en": "41M laser points became 2,725 editable Revit elements in about 11 hours over 709 agent sessions",
+   "a": "Mingxun Zou",
+   "date": "2026-12-19",
+   "url": "https://lnkd.in/p/d7a9N_YQ",
+   "added": "2026-12-20",
+   "tags": [
+    "Scan to BIM",
+    "AI Agents",
+    "Revit",
+    "MEP"
+   ]
+  },
+  {
+   "id": "7f9d4481",
+   "c": "ideas",
+   "title": "إزاي توصف شغلك للـ AI وانت بتبني plugin",
+   "desc": "درس من بناء Auto-Dimensioning Plugin: فصّص خطواتك اليدوية بالترتيب قبل ما تطلب من Claude",
+   "title_en": "How to brief AI when building a plugin",
+   "desc_en": "Lesson from an auto-dimensioning plugin: break down your manual steps in order before asking Claude",
+   "a": "Veronia Ezzat",
+   "date": "2026-12-20",
+   "url": "https://lnkd.in/p/dA6Evhr8",
+   "added": "2026-12-20",
+   "tags": [
+    "Revit",
+    "Claude",
+    "Plugin",
+    "Prompting"
+   ]
+  },
+  {
+   "id": "5148368e",
+   "c": "opensource",
+   "title": "Udemy Egyptian Dub: دبلجة كورسات",
+   "desc": "أداة مفتوحة المصدر بتدبلج محاضرات Udemy بالعامية المصرية لحظياً جوه المتصفح",
+   "title_en": "Udemy Egyptian Dub: live course dubbing",
+   "desc_en": "Open-source tool that dubs Udemy lectures into Egyptian Arabic live in the browser",
+   "a": "Mohamed Mesallam",
+   "date": "2026-12-19",
+   "url": "https://lnkd.in/p/dGM3SbPX",
+   "added": "2026-12-20",
+   "tags": [
+    "Open Source",
+    "Udemy",
+    "Dubbing",
+    "Browser"
+   ],
+   "link": "https://github.com/MuhmmadMesallam/Udemy-Arabic-dubbing",
+   "linkLabel": "GitHub"
+  },
+  {
+   "id": "005c9653",
+   "c": "ai",
+   "title": "AI agent: من لوحة اعتماد لموديل IFC",
+   "desc": "agent بيبني موديل IFC للمباني الحديد من Approval Drawing في دقيقة قبل موديل Tekla",
+   "title_en": "AI agent: approval drawing to IFC model",
+   "desc_en": "Agent builds an IFC model of a steel building from the approval drawing in a minute, before Tekla",
+   "a": "Parishith Jayan",
+   "date": "2026-12-19",
+   "url": "https://lnkd.in/p/dCZy583e",
+   "added": "2026-12-20",
+   "tags": [
+    "AI Agents",
+    "IFC",
+    "Steel",
+    "Structural"
+   ]
+  },
+  {
+   "id": "724e14c0",
+   "c": "ai",
+   "title": "الـ AI بيبني موديل من LiDAR بدقة 3 مم",
+   "desc": "اختبار GPT-6.3 Astra: سكان LiDAR اتحول لموديل Blender قابل للتعديل بانحراف حوالي 3 مم",
+   "title_en": "AI rebuilds a space from LiDAR to ~3 mm",
+   "desc_en": "GPT-6.3 Astra test: a LiDAR scan became an editable Blender model with ~3 mm median deviation",
+   "a": "Lutina Suen",
+   "date": "2026-12-19",
+   "url": "https://lnkd.in/p/dhcNnv-p",
+   "added": "2026-12-20",
+   "tags": [
+    "LiDAR",
+    "Scan to BIM",
+    "AI",
+    "Blender"
    ]
   }
  ],
