@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "sections": [
   {
    "id": "ai",
@@ -19662,6 +19662,372 @@
     "Scan to BIM",
     "AI",
     "Blender"
+   ]
+  },
+  {
+   "id": "a8b2b784",
+   "c": "ai",
+   "title": "Floorstride: تخطيط شقق اتبنى بـ Claude Code",
+   "desc": "أداة بتحول صورة المسقط لـ layout قابل للتعديل وفرش وموديل 3D، اتعملت في weekend",
+   "title_en": "Floorstride: apartment planner via Claude Code",
+   "desc_en": "Turns a plan image into an editable layout, furnished rooms and a 3D model, built in a weekend",
+   "a": "Kristijan Vilibić",
+   "date": "2026-12-21",
+   "url": "https://lnkd.in/p/eMfZbZsi",
+   "added": "2026-12-21",
+   "tags": [
+    "Claude Code",
+    "Floor Plans",
+    "3D",
+    "AI"
+   ]
+  },
+  {
+   "id": "311288e5",
+   "c": "opensource",
+   "title": "GSD: plugin يخلّي الـ agent يخلّص الشغل",
+   "desc": "plugin مفتوح بيمنع الـ agent يسيب الشغل نص نص أو يغيّر حاجات مطلبتهاش",
+   "title_en": "GSD: plugin that makes agents finish",
+   "desc_en": "Open plugin that stops the agent leaving work half done or changing things you did not ask for",
+   "a": "Jed Sanford",
+   "date": "2026-12-20",
+   "url": "https://lnkd.in/p/ehzn9Pvy",
+   "added": "2026-12-21",
+   "tags": [
+    "AI Agents",
+    "Claude",
+    "Plugin",
+    "Open Source"
+   ],
+   "link": "https://github.com/jedbjorn/ai-plugins",
+   "linkLabel": "GitHub"
+  },
+  {
+   "id": "32245ac3",
+   "c": "addins",
+   "title": "Project Dashboard: الموديل دور دور",
+   "desc": "أداة جوه Revit بتجمع الأنظمة والجداول والكلاش لكل دور في مكان واحد",
+   "title_en": "Project Dashboard: the model floor by floor",
+   "desc_en": "Revit tool that shows systems, schedules and clashes for each floor in one place",
+   "a": "Mostafa Ahmed Razak",
+   "date": "2026-12-20",
+   "url": "https://lnkd.in/p/eHwrrr8F",
+   "added": "2026-12-21",
+   "tags": [
+    "Revit",
+    "MEP",
+    "Coordination",
+    "Add-in"
+   ]
+  },
+  {
+   "id": "8a7976f7",
+   "c": "ai",
+   "title": "Khametric: مقاسات من المسقط في دقايق",
+   "desc": "أداة بتقرا المسقط وتطلع الأبعاد والمساحات أوتوماتيك، والـ early access مفتوح",
+   "title_en": "Khametric: measurements from plans",
+   "desc_en": "Reads a floor plan and extracts dimensions and areas automatically; early access is open",
+   "a": "Khametric",
+   "date": "2026-12-20",
+   "url": "https://lnkd.in/p/ejh7V5U4",
+   "added": "2026-12-21",
+   "tags": [
+    "Takeoff",
+    "Floor Plans",
+    "AI",
+    "Web"
+   ],
+   "link": "https://khametric.com/",
+   "linkLabel": "Website"
+  },
+  {
+   "id": "f760e55f",
+   "c": "ai",
+   "title": "6 AI agents: فرش مول كامل في 30 دقيقة",
+   "desc": "من مسقط 2D لموديل fit-out كامل لمول بـ Fable 5.2 وستة agents",
+   "title_en": "Six AI agents: mall fit-out in 30 min",
+   "desc_en": "From a 2D plan to a full mall fit-out model with Fable 5.2 and six agents",
+   "a": "Naman Mehta",
+   "date": "2026-12-20",
+   "url": "https://lnkd.in/p/eiuNXVUE",
+   "added": "2026-12-21",
+   "tags": [
+    "AI Agents",
+    "Revit",
+    "Interiors",
+    "Claude"
+   ]
+  },
+  {
+   "id": "2878c5ce",
+   "c": "addins",
+   "title": "Workset تلقائي لموديلات الـ MEP",
+   "desc": "add-in بيوزّع العناصر على الـ Worksets حسب System Abbreviation بقواعد ثابتة",
+   "title_en": "Automatic worksets for MEP models",
+   "desc_en": "Add-in assigns elements to worksets from the system abbreviation using set rules",
+   "a": "Abdalaziz Hamdoni",
+   "date": "2026-12-20",
+   "url": "https://lnkd.in/p/eknZv9kp",
+   "added": "2026-12-21",
+   "tags": [
+    "Revit",
+    "MEP",
+    "Worksets",
+    "Add-in"
+   ],
+   "link": "https://drive.google.com/file/d/1Uoy8LVFSyCP1iGzpc4bCVwUoptTpwN77/view?usp=drivesdk",
+   "linkLabel": "Google Drive"
+  },
+  {
+   "id": "70b6855c",
+   "c": "addins",
+   "title": "SAEED ROADS: تصميم طرق في Civil 3D",
+   "desc": "toolkit بيمشي بمشروع الطريق من الـ centerline لجدول الـ setting-out مع Xref",
+   "title_en": "SAEED ROADS: road design in Civil 3D",
+   "desc_en": "Toolkit takes a road project from centerline to setting-out table, working from Xrefs",
+   "a": "Mohamed Saeed",
+   "date": "2026-12-20",
+   "url": "https://lnkd.in/p/ePVyCA-B",
+   "added": "2026-12-21",
+   "tags": [
+    "Civil 3D",
+    "Roads",
+    "Dynamo",
+    "Toolkit"
+   ]
+  },
+  {
+   "id": "6fb2aece",
+   "c": "addins",
+   "title": "R-BAR: تسليح وجداول في Revit",
+   "desc": "add-in للتسليح والجداول والـ annotations وتحويل CAD لموديل Revit",
+   "title_en": "R-BAR: rebar and schedules in Revit",
+   "desc_en": "Add-in for rebar, schedules, annotations and turning CAD drawings into Revit models",
+   "a": "Rohit Singh",
+   "date": "2026-12-20",
+   "url": "https://lnkd.in/p/e_WzpqeJ",
+   "added": "2026-12-21",
+   "tags": [
+    "Revit",
+    "Rebar",
+    "Structural",
+    "Add-in"
+   ]
+  },
+  {
+   "id": "b70f2f32",
+   "c": "tools",
+   "title": "PEB 3D: موديل منشأ حديد من المدخلات",
+   "desc": "تكتب البحور والـ bays وارتفاع الـ eave والموديل 3D بيتحدث وانت بتكتب",
+   "title_en": "PEB 3D: steel building from inputs",
+   "desc_en": "Enter spans, bays and eave height and the 3D model updates as you type",
+   "a": "Aashish H.",
+   "date": "2026-12-21",
+   "url": "https://lnkd.in/p/e8qY9dDu",
+   "added": "2026-12-21",
+   "tags": [
+    "PEB",
+    "Steel",
+    "3D",
+    "Web"
+   ]
+  },
+  {
+   "id": "37ca9f9b",
+   "c": "ai",
+   "title": "Tekla Open API + AI: rod bracing",
+   "desc": "use case رقم 4: الـ AI بيظبط Tube gusset والـ turnbuckle للـ bracing في Tekla",
+   "title_en": "Tekla Open API + AI: rod bracing",
+   "desc_en": "Use case 4: AI sets up tube gussets and turnbuckles for rod bracing in Tekla",
+   "a": "Szymon Lubas",
+   "date": "2026-12-21",
+   "url": "https://lnkd.in/p/epSG8vZr",
+   "added": "2026-12-21",
+   "tags": [
+    "Tekla",
+    "Open API",
+    "Steel",
+    "AI"
+   ]
+  },
+  {
+   "id": "f0898812",
+   "c": "ai",
+   "title": "من صورة P&ID لـ skid 3D في 20 دقيقة",
+   "desc": "Google Antigravity مع Autodesk Inventor حوّلوا صورة P&ID لـ skid 3D مطابق للمعايير",
+   "title_en": "P&ID image to 3D skid in 20 minutes",
+   "desc_en": "Google Antigravity with Autodesk Inventor turned a P&ID image into a compliant 3D skid",
+   "a": "Gowtham Surisetti",
+   "date": "2026-12-20",
+   "url": "https://lnkd.in/p/eYPBmjTc",
+   "added": "2026-12-21",
+   "tags": [
+    "AI",
+    "Piping",
+    "Inventor",
+    "3D"
+   ]
+  },
+  {
+   "id": "78af3c4c",
+   "c": "opensource",
+   "title": "FundaCAD: CAD بارامتري مفتوح المصدر",
+   "desc": "CAD مجاني على Open Cascade وbackend بـ Rust وفيه واجهة للـ AI agents",
+   "title_en": "FundaCAD: open-source parametric CAD",
+   "desc_en": "Free CAD on Open Cascade with a Rust back end and a built-in AI agent interface",
+   "a": "Alex Bruskin",
+   "date": "2026-12-20",
+   "url": "https://lnkd.in/p/ercpNaFd",
+   "added": "2026-12-21",
+   "tags": [
+    "Open Source",
+    "CAD",
+    "Parametric",
+    "AI Agents"
+   ]
+  },
+  {
+   "id": "7000b284",
+   "c": "tools",
+   "title": "Leta: CAD بارامتري مجاني للأفراد",
+   "desc": "إصدار 0.12 بقى مجاني للطلبة والهواة: parts وassemblies ورسومات و sheet metal",
+   "title_en": "Leta: parametric CAD free for personal use",
+   "desc_en": "Release 0.12 is free for students and hobbyists: parts, assemblies, drawings and sheet metal",
+   "a": "Tyler Sorensen",
+   "date": "2026-12-20",
+   "url": "https://lnkd.in/p/e_xNuaeN",
+   "added": "2026-12-21",
+   "tags": [
+    "CAD",
+    "Parametric",
+    "Free"
+   ],
+   "link": "http://letacad.com/download",
+   "linkLabel": "Download"
+  },
+  {
+   "id": "9530a06c",
+   "c": "ai",
+   "title": "20 AI agent بيحسبوا مدة التنفيذ",
+   "desc": "محاكاة بناء فيلا 3 أدوار بـ 20 agent بيتنسقوا وبيطلّعوا الجدول الزمني الحقيقي",
+   "title_en": "20 AI agents estimate construction time",
+   "desc_en": "Simulated a 3-storey house with 20 coordinating agents that produce the real schedule",
+   "a": "Edylthon Nels Bonilla Loyola",
+   "date": "2026-12-21",
+   "url": "https://lnkd.in/p/eM4cxxSp",
+   "added": "2026-12-21",
+   "tags": [
+    "AI Agents",
+    "Scheduling",
+    "Simulation"
+   ]
+  },
+  {
+   "id": "9d6f2df6",
+   "c": "ai",
+   "title": "12 AI agent بيصمموا موديل BIM واحد",
+   "desc": "7 agents معماري و5 إنشائي كل واحد متخصص في مهمة على grid مشترك",
+   "title_en": "12 AI agents design one BIM model",
+   "desc_en": "Seven architectural and five structural agents, each expert in one task, on a shared grid",
+   "a": "Hesameddin Sehatpour",
+   "date": "2026-12-20",
+   "url": "https://lnkd.in/p/ePjjXg5a",
+   "added": "2026-12-21",
+   "tags": [
+    "AI Agents",
+    "BIM",
+    "Revit",
+    "Structural"
+   ]
+  },
+  {
+   "id": "77b02029",
+   "c": "addins",
+   "title": "Canon: الـ BEP جوه Revit لحظياً",
+   "desc": "بتكتب قواعد الـ BEP بالكلام وأي مخالفة بتطلع toast وتتصلّح أو تتعلّم",
+   "title_en": "Canon: your BEP checked live in Revit",
+   "desc_en": "Write BEP rules as sentences; any breach pops a toast to flag or auto-fix it",
+   "a": "Francisco M.",
+   "date": "2026-12-20",
+   "url": "https://lnkd.in/p/exzMgpXh",
+   "added": "2026-12-21",
+   "tags": [
+    "Revit",
+    "BEP",
+    "QA/QC",
+    "Add-in"
+   ]
+  },
+  {
+   "id": "a4f5bbad",
+   "c": "addins",
+   "title": "Plan Styler: إظهار المسقط جوه Revit",
+   "desc": "إضافة من ARCHIKIT بتلوّن وتظهر المساقط من غير Photoshop، Revit 2025-2027",
+   "title_en": "Plan Styler: presentation plans in Revit",
+   "desc_en": "ARCHIKIT add-in colours and styles plans inside Revit, no Photoshop, Revit 2025-2027",
+   "a": "Adham BIN Khalid",
+   "date": "2026-12-20",
+   "url": "https://lnkd.in/p/efhMMepx",
+   "added": "2026-12-21",
+   "tags": [
+    "Revit",
+    "Visualization",
+    "Architecture",
+    "Add-in"
+   ]
+  },
+  {
+   "id": "a7a63930",
+   "c": "addins",
+   "title": "Google Earth 3D جوه OpenRoads",
+   "desc": "نافذة Python بتعرض مباني وطرق Google 3D حوالين الموديل من غير تصدير KMZ",
+   "title_en": "Google Earth 3D inside OpenRoads",
+   "desc_en": "A small Python window shows Google 3D buildings and roads around the model, no KMZ export",
+   "a": "Tri Nguyen",
+   "date": "2026-12-20",
+   "url": "https://lnkd.in/p/eJ8v_z3K",
+   "added": "2026-12-21",
+   "tags": [
+    "OpenRoads",
+    "Google Earth",
+    "Python",
+    "Roads"
+   ]
+  },
+  {
+   "id": "5ca1d0c7",
+   "c": "ideas",
+   "title": "QA/QC جوه الموديل قبل اللوحات",
+   "desc": "قواعد مراجعة Revit اللي الـ AI بقى يقدر يفحصها كلها جوه الموديل في دقايق",
+   "title_en": "QA/QC inside the model, before sheets",
+   "desc_en": "Revit review rules that AI can now check inside the model in minutes",
+   "a": "Mostafa Mahdy",
+   "date": "2026-12-21",
+   "url": "https://lnkd.in/p/esTh9VHM",
+   "added": "2026-12-21",
+   "tags": [
+    "Revit",
+    "QA/QC",
+    "AI",
+    "Sheets"
+   ]
+  },
+  {
+   "id": "b9bb25c4",
+   "c": "addins",
+   "title": "MEP Auto Family Placement",
+   "desc": "plugin بيحول blocks الـ CAD لـ families في Revit أوتوماتيك بالاسم أو الـ layer",
+   "title_en": "MEP Auto Family Placement",
+   "desc_en": "Plugin turns CAD blocks into Revit families automatically by block or layer name",
+   "a": "Ahammed Farsin MP",
+   "date": "2026-12-20",
+   "url": "https://lnkd.in/p/eAvhK-ZK",
+   "added": "2026-12-21",
+   "tags": [
+    "Revit",
+    "MEP",
+    "CAD to BIM",
+    "Plugin"
    ]
   }
  ],
