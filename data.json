@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "sections": [
   {
    "id": "ai",
@@ -20028,6 +20028,409 @@
     "MEP",
     "CAD to BIM",
     "Plugin"
+   ]
+  },
+  {
+   "id": "7b55c7ec",
+   "c": "addins",
+   "title": "Web Model: مشروع Revit في ملف HTML",
+   "desc": "بيصدّر الموديل من Revit أو Navisworks لملف HTML يتفتح في المتصفح من غير رخص",
+   "title_en": "Web Model: a Revit project in one HTML file",
+   "desc_en": "Exports from Revit or Navisworks to one HTML file anyone opens in a browser, no licence",
+   "a": "Eslam Fayez",
+   "date": "2026-12-21",
+   "url": "https://lnkd.in/p/ea8tTBqv",
+   "added": "2026-12-22",
+   "tags": [
+    "Revit",
+    "Navisworks",
+    "Viewer",
+    "Add-in"
+   ]
+  },
+  {
+   "id": "65896c63",
+   "c": "ai",
+   "title": "موديلات Claude بتصمم سقف حديد أخف",
+   "desc": "تجربة: Fable 5.2 طلّع سقف 9.09 طن مقابل 10.31 لـ Opus 5.5 وكل موديل عمل solver بتاعه",
+   "title_en": "Claude models design the lightest steel roof",
+   "desc_en": "Experiment: Fable 5.2 reached 9.09 t vs 10.31 t for Opus 5.5, each writing its own solver",
+   "a": "Kristijan Vilibić",
+   "date": "2026-12-22",
+   "url": "https://lnkd.in/p/ebqF8TTx",
+   "added": "2026-12-22",
+   "tags": [
+    "Claude",
+    "Structural",
+    "Steel",
+    "Optimization"
+   ]
+  },
+  {
+   "id": "9ca78ce4",
+   "c": "addins",
+   "title": "Smart Wall Cut: قص الحوائط حوالين الأعمدة",
+   "desc": "أداة pyRevit بتقص الحوائط المعمارية حوالين الأعمدة والحوائط الإنشائية حتى في الـ links",
+   "title_en": "Smart Wall Cut: walls around columns",
+   "desc_en": "pyRevit tool cuts architectural walls around structural columns and walls, links included",
+   "a": "Mahmoud Farouk",
+   "date": "2026-12-21",
+   "url": "https://lnkd.in/p/eqrsviNp",
+   "added": "2026-12-22",
+   "tags": [
+    "pyRevit",
+    "Revit",
+    "Walls",
+    "Coordination"
+   ]
+  },
+  {
+   "id": "7ed1ae50",
+   "c": "mcp",
+   "title": "pyRevit MCP: الـ Agent أحسن من الـ Server",
+   "desc": "مقارنة عملية: الـ Root/Server MCP بيعمل timeout والـ Agent MCP أحسن للمهام متعددة الخطوات",
+   "title_en": "pyRevit MCP: Agent beats Root/Server",
+   "desc_en": "Hands-on comparison: Root/Server MCP times out; Agent MCP handles multi-step BIM tasks better",
+   "a": "Youssef Abdelazem",
+   "date": "2026-12-22",
+   "url": "https://lnkd.in/p/eeifAyP3",
+   "added": "2026-12-22",
+   "tags": [
+    "pyRevit",
+    "MCP",
+    "Claude",
+    "Revit"
+   ]
+  },
+  {
+   "id": "2854f27d",
+   "c": "addins",
+   "title": "من IFC لشبكة صرف في Civil 3D",
+   "desc": "plugin بيختار شبكة الصرف من موديل IFC ويحولها لـ pipe network في Civil 3D",
+   "title_en": "IFC to a Civil 3D sewer network",
+   "desc_en": "Plugin picks the sewer network from an IFC model and builds a Civil 3D pipe network",
+   "a": "Anas Basha",
+   "date": "2026-12-21",
+   "url": "https://lnkd.in/p/ek_-jZaW",
+   "added": "2026-12-22",
+   "tags": [
+    "Civil 3D",
+    "IFC",
+    "Sewer",
+    "Plugin"
+   ]
+  },
+  {
+   "id": "9bea5cef",
+   "c": "addins",
+   "title": "Nexaura: من Dynamo لـ add-ins",
+   "desc": "حوّل سكربتات Dynamo لـ add-ins بـ C# والـ Revit API أسرع وتنفع أي حد",
+   "title_en": "Nexaura: from Dynamo scripts to add-ins",
+   "desc_en": "Turned Dynamo scripts into faster C# Revit API add-ins anyone can run",
+   "a": "Anas Fekry",
+   "date": "2026-12-21",
+   "url": "https://lnkd.in/p/ekRA6fr4",
+   "added": "2026-12-22",
+   "tags": [
+    "Revit",
+    "Revit API",
+    "Dynamo",
+    "Add-in"
+   ],
+   "link": "https://nexaura.app",
+   "linkLabel": "Website"
+  },
+  {
+   "id": "4b5e99a0",
+   "c": "tools",
+   "title": "BIM Clash Auto Grouper",
+   "desc": "أداة Python بتجمّع الكلاشات وتراجعها من غير ما تفتح Revit أو Navisworks",
+   "title_en": "BIM Clash Auto Grouper",
+   "desc_en": "Python tool that groups and reviews clashes without opening Revit or Navisworks",
+   "a": "GANESH KUMAR",
+   "date": "2026-12-21",
+   "url": "https://lnkd.in/p/eMp-7RXx",
+   "added": "2026-12-22",
+   "tags": [
+    "Clash",
+    "Python",
+    "Coordination",
+    "Navisworks"
+   ]
+  },
+  {
+   "id": "eb8b8678",
+   "c": "tools",
+   "title": "Electrical Load Calculator",
+   "desc": "أداة لحساب الأحمال الكهربية في التصميم من الحسابات لنتيجة عملية",
+   "title_en": "Electrical Load Calculator",
+   "desc_en": "Tool for electrical load estimation in design, from calculations to a usable result",
+   "a": "Abdalfattah Elsayed",
+   "date": "2026-12-21",
+   "url": "https://lnkd.in/p/eVQHxEKR",
+   "added": "2026-12-22",
+   "tags": [
+    "Electrical",
+    "Load Calculation",
+    "Calculator"
+   ],
+   "link": "https://drive.google.com/drive/folders/1IKiCuNP1KtzAOmPmOZ24McDiPrxt83E1",
+   "linkLabel": "Google Drive"
+  },
+  {
+   "id": "aa77df94",
+   "c": "ai",
+   "title": "AI agents في AutoCAD: رندر 4D في ساعتين",
+   "desc": "من رسم دايرة لرندر 4D كامل لـ Construction City في Oslo في أقل من ساعتين",
+   "title_en": "AI agents in AutoCAD: 4D render in 2 hours",
+   "desc_en": "From drawing a circle to a full 4D render of Construction City Oslo in under two hours",
+   "a": "Dario Fernandez Castellon",
+   "date": "2026-12-21",
+   "url": "https://lnkd.in/p/ev939uui",
+   "added": "2026-12-22",
+   "tags": [
+    "AI Agents",
+    "AutoCAD",
+    "4D",
+    "Visualization"
+   ]
+  },
+  {
+   "id": "6b41f9de",
+   "c": "courses",
+   "title": "فيديو: ربط Muse بـ Revit",
+   "desc": "شرح إزاي تربط Muse بالـ Revit وتستخدمه من جواه، وهل يبقى بديل مجاني لـ Claude",
+   "title_en": "Video: connect Muse to Revit",
+   "desc_en": "How to connect Muse to Revit and use it inside, and whether it is a free Claude alternative",
+   "a": "Salma M. Abd El-Kader",
+   "date": "2026-12-22",
+   "url": "https://lnkd.in/p/e3B-JKGG",
+   "added": "2026-12-22",
+   "tags": [
+    "Revit",
+    "AI",
+    "MCP",
+    "Video"
+   ]
+  },
+  {
+   "id": "3b039037",
+   "c": "addins",
+   "title": "BIM Pure: AI Family Creator لـ Revit",
+   "desc": "أداة بتعمل families بالـ AI بمعاييرك مع preview 3D على الويب وتحكم كامل منك",
+   "title_en": "BIM Pure: AI Family Creator for Revit",
+   "desc_en": "Creates Revit families with AI to your standards, with a web 3D preview and you in control",
+   "a": "BIM Pure",
+   "date": "2026-12-21",
+   "url": "https://lnkd.in/p/erKKSpfy",
+   "added": "2026-12-22",
+   "tags": [
+    "Revit",
+    "Families",
+    "AI",
+    "Add-in"
+   ]
+  },
+  {
+   "id": "c05df40a",
+   "c": "ai",
+   "title": "موديل مناسيب أرض في Revit من صورة",
+   "desc": "الـ AI حوّل صورة فيها contour lines لموديل topography في Revit من غير برمجة",
+   "title_en": "Revit topography from a contour image",
+   "desc_en": "AI turned an image with contour lines into a Revit topography model, no coding",
+   "a": "Ibrahim Dawoud",
+   "date": "2026-12-21",
+   "url": "https://lnkd.in/p/e-7NjU72",
+   "added": "2026-12-22",
+   "tags": [
+    "Revit",
+    "AI",
+    "Topography",
+    "Site"
+   ]
+  },
+  {
+   "id": "994f1e70",
+   "c": "addins",
+   "title": "Rython: Python جوه Revit مجاناً",
+   "desc": "CPython 3.12 جوه Revit 2025-2027 مع console وJupyter ومدير للأدوات، تسطيب واحد",
+   "title_en": "Rython: free Python inside Revit",
+   "desc_en": "CPython 3.12 inside Revit 2025-2027 with a console, Jupyter and an app manager, one install",
+   "a": "Hamid Badi",
+   "date": "2026-12-21",
+   "url": "https://lnkd.in/p/e4Z_J6bB",
+   "added": "2026-12-22",
+   "tags": [
+    "Revit",
+    "Python",
+    "Jupyter",
+    "Free"
+   ]
+  },
+  {
+   "id": "d56cb341",
+   "c": "tools",
+   "title": "Column Designer: تصميم الأعمدة من ETABS",
+   "desc": "برنامج ويندوز بيقرا الأعمدة من ETABS ويصممها بالكود ACI 318-19 ويحدد Sway",
+   "title_en": "Column Designer: columns from ETABS",
+   "desc_en": "Windows app reads columns from ETABS and designs them to ACI 318-19, sway check included",
+   "a": "Eng mahmoud kamel",
+   "date": "2026-12-21",
+   "url": "https://lnkd.in/p/eaw7g33F",
+   "added": "2026-12-22",
+   "tags": [
+    "ETABS",
+    "Concrete",
+    "Columns",
+    "Design"
+   ],
+   "link": "https://www.mediafire.com/file/dp2ot9nx6iwne6b/ENG-MAHMOUD-KAMEL-Column-Designer.zip/file",
+   "linkLabel": "MediaFire"
+  },
+  {
+   "id": "8da098d0",
+   "c": "ai",
+   "title": "DigiBygg: من point cloud لموديل BIM",
+   "desc": "الـ AI بيحوّل الـ point cloud لموديل BIM أوتوماتيك، عرض لآخر ما وصلوله",
+   "title_en": "DigiBygg: point cloud to BIM with AI",
+   "desc_en": "AI turns point clouds into BIM models automatically; a look at their progress",
+   "a": "Mile Petrovic",
+   "date": "2026-12-21",
+   "url": "https://lnkd.in/p/eK-ghi84",
+   "added": "2026-12-22",
+   "tags": [
+    "Scan to BIM",
+    "Point Cloud",
+    "AI",
+    "OpenBIM"
+   ]
+  },
+  {
+   "id": "9120dc5c",
+   "c": "addins",
+   "title": "Built-up sections في Tekla بضغطة",
+   "desc": "أداة بتحول القطاعات المدرفلة لـ built-up بالألواح واللحام في Tekla",
+   "title_en": "Built-up sections in Tekla in one click",
+   "desc_en": "Tool turns rolled sections into built-up sections with plates and welds in Tekla",
+   "a": "Makarios adel",
+   "date": "2026-12-21",
+   "url": "https://lnkd.in/p/e8_A-eXn",
+   "added": "2026-12-22",
+   "tags": [
+    "Tekla",
+    "Steel",
+    "Connections",
+    "Tool"
+   ]
+  },
+  {
+   "id": "48e9d038",
+   "c": "opensource",
+   "title": "OpenQTO: حصر بالـ AI من DWG وIFC",
+   "desc": "أداة مفتوحة بتوصل ChatGPT أو Claude بملفات DWG وDXF وIFC وتحصر من الهندسة الحقيقية",
+   "title_en": "OpenQTO: AI takeoff from DWG and IFC",
+   "desc_en": "Open-source tool connects ChatGPT or Claude to DWG, DXF and IFC files to measure real geometry",
+   "a": "Kareem Safwat",
+   "date": "2026-12-21",
+   "url": "https://lnkd.in/p/e4rp43Z6",
+   "added": "2026-12-22",
+   "tags": [
+    "Open Source",
+    "Takeoff",
+    "IFC",
+    "AI"
+   ]
+  },
+  {
+   "id": "fe63bb36",
+   "c": "courses",
+   "title": "مراجع كهربا: BIM وBMS وKNX والكابلات",
+   "desc": "فولدر مراجع للكهربا: ISO 19650 وBMS وKNX وتيار خفيف وجهد متوسط وRevit",
+   "title_en": "Electrical references: BIM, BMS, KNX",
+   "desc_en": "Reference folder for electrical engineers: ISO 19650, BMS, KNX, low current, MV and Revit",
+   "a": "Salim Ibrahim",
+   "date": "2026-12-22",
+   "url": "https://lnkd.in/p/eeJFKBHz",
+   "added": "2026-12-22",
+   "tags": [
+    "Electrical",
+    "ISO 19650",
+    "References"
+   ],
+   "link": "https://drive.google.com/drive/folders/1RJ4znGeqE-jjJp3Q1gsILBriJRMUQp-M?usp=sharing",
+   "linkLabel": "Google Drive"
+  },
+  {
+   "id": "625105bd",
+   "c": "tools",
+   "title": "MimarBeamDesigner: كمرات المبنى كله",
+   "desc": "بيقرا export واحد من ETABS ويصمم كمرات كل الأدوار مرة واحدة، والتحديث اتراجع إنشائياً",
+   "title_en": "MimarBeamDesigner: beams for the whole building",
+   "desc_en": "Reads one ETABS export and designs beams for every floor in one run",
+   "a": "Reem Abdelhaleem",
+   "date": "2026-12-21",
+   "url": "https://lnkd.in/p/ezvHdfsu",
+   "added": "2026-12-22",
+   "tags": [
+    "ETABS",
+    "Beams",
+    "Concrete",
+    "Design"
+   ]
+  },
+  {
+   "id": "b719be33",
+   "c": "tools",
+   "title": "SIXTY-D: تسليح البلاطات أوتوماتيك",
+   "desc": "أداة بتقرا البلان الإنشائي وتطلع تفريد وتسليح البلاطة جاهز للطباعة",
+   "title_en": "SIXTY-D: automatic slab reinforcement",
+   "desc_en": "Reads the structural plan and produces slab rebar detailing ready to print",
+   "a": "Ahmed Mostafa",
+   "date": "2026-12-21",
+   "url": "https://lnkd.in/p/exw45pBz",
+   "added": "2026-12-22",
+   "tags": [
+    "Rebar",
+    "Slabs",
+    "Shop Drawings",
+    "Detailing"
+   ],
+   "link": "https://drive.google.com/file/d/15QCCCT7LAZ-VmLceBju6DhfilolfIW0A/view?usp=drive_link",
+   "linkLabel": "Google Drive"
+  },
+  {
+   "id": "aa4891d3",
+   "c": "courses",
+   "title": "Project Controls Guide: 300 صفحة",
+   "desc": "دليل عملي شامل للـ Project Controls والـ PMO في 300 صفحة",
+   "title_en": "Project Controls Guide: 300 pages",
+   "desc_en": "A full practical guide to project controls and PMO in 300 pages",
+   "a": "Ahmed Naguib",
+   "date": "2026-12-22",
+   "url": "https://lnkd.in/p/e9ARCdvF",
+   "added": "2026-12-22",
+   "tags": [
+    "Project Controls",
+    "PMO",
+    "Guide"
+   ]
+  },
+  {
+   "id": "4337a9cb",
+   "c": "courses",
+   "title": "كتاب مجاني: 50 Prompt لمدير المشروع",
+   "desc": "50 prompt لـ ChatGPT في الخطط والمخاطر والتقارير مع إمتى تستخدم كل واحد",
+   "title_en": "Free book: 50 prompts for project managers",
+   "desc_en": "50 ChatGPT prompts for plans, risks and reports, with when to use each",
+   "a": "Dr.Abdallh Mostafa",
+   "date": "2026-12-21",
+   "url": "https://lnkd.in/p/eUdFG82A",
+   "added": "2026-12-22",
+   "tags": [
+    "AI",
+    "Project Management",
+    "Prompting",
+    "Free"
    ]
   }
  ],
