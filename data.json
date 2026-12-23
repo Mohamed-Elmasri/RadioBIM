@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "sections": [
   {
    "id": "ai",
@@ -20431,6 +20431,554 @@
     "Project Management",
     "Prompting",
     "Free"
+   ]
+  },
+  {
+   "id": "1abdf40c",
+   "c": "tools",
+   "title": "Duct Bank في Civil 3D بـ Dynamo",
+   "desc": "سكريبت Dynamo Python بيبني الـ duct bank من polyline مع الخرسانة والقطاع والمواسير",
+   "title_en": "Civil 3D duct bank with Dynamo",
+   "desc_en": "Dynamo Python script builds a duct bank from a polyline with encasement, section grid and conduits",
+   "a": "Muhammad Salman",
+   "date": "2026-12-23",
+   "url": "https://lnkd.in/p/eDpBdFCK",
+   "added": "2026-12-23",
+   "tags": [
+    "Civil 3D",
+    "Dynamo",
+    "Python",
+    "Utilities"
+   ]
+  },
+  {
+   "id": "3ca6c918",
+   "c": "tools",
+   "title": "بروفايل المواسير في Civil 3D أوتوماتيك",
+   "desc": "سكريبت Dynamo بيعمل polyline وalignment وprofile للمواسير بالـ crown والـ invert",
+   "title_en": "Automatic pipe profiles in Civil 3D",
+   "desc_en": "Dynamo script creates the polyline, alignment and profile for pipe runs with crown and invert",
+   "a": "Muhammad Salman",
+   "date": "2026-12-22",
+   "url": "https://lnkd.in/p/e2BJDJxS",
+   "added": "2026-12-23",
+   "tags": [
+    "Civil 3D",
+    "Dynamo",
+    "Python",
+    "Pipes"
+   ]
+  },
+  {
+   "id": "eb49fc0b",
+   "c": "tools",
+   "title": "فحص تقاطع المواسير مع الـ Xref",
+   "desc": "workflow من سكريبتين Dynamo بيفحص المسافات بين المواسير والمرافق ويقترح رفع أو خفض",
+   "title_en": "Pipe clearance check against Xref utilities",
+   "desc_en": "Two-script Dynamo workflow checks pipe clearances to utilities and suggests raise or lower",
+   "a": "Muhammad Salman",
+   "date": "2026-12-22",
+   "url": "https://lnkd.in/p/e_cQxEXS",
+   "added": "2026-12-23",
+   "tags": [
+    "Civil 3D",
+    "Dynamo",
+    "Clash",
+    "Navisworks"
+   ]
+  },
+  {
+   "id": "ee18e903",
+   "c": "ai",
+   "title": "AI skill: مطابقة طلب الشراء مع الـ BOQ",
+   "desc": "بيقارن كميات طلب الشراء بالمصروف قبل كده والـ BOQ والحصر ويطلّع الزيادات",
+   "title_en": "AI skill: check purchase requests vs BOQ",
+   "desc_en": "Compares each purchase request quantity with past issues, the BOQ and the QS takeoff to flag overruns",
+   "a": "Abdulrahman Ahmed",
+   "date": "2026-12-23",
+   "url": "https://lnkd.in/p/eSyPrN5T",
+   "added": "2026-12-23",
+   "tags": [
+    "AI",
+    "Skill",
+    "BOQ",
+    "Procurement"
+   ]
+  },
+  {
+   "id": "c6de1352",
+   "c": "ideas",
+   "title": "محاكاة 4D لمطار دولي من P6",
+   "desc": "موديل 3D من عمله مربوط بجدول Primavera P6 عشان يعرض البرنامج والتقدم بصريًا",
+   "title_en": "4D simulation of an airport from P6",
+   "desc_en": "His own 3D model linked to a Primavera P6 schedule to show the programme and progress visually",
+   "a": "Shady Soudy",
+   "date": "2026-12-23",
+   "url": "https://lnkd.in/p/eWcMZ9w5",
+   "added": "2026-12-23",
+   "tags": [
+    "4D",
+    "Primavera",
+    "Planning",
+    "Simulation"
+   ]
+  },
+  {
+   "id": "a29976d9",
+   "c": "tools",
+   "title": "BOQ Consolidator: كل البنود في شيت",
+   "desc": "أداة Excel بتجمع BOQ من ملفات وشيتات كتير في شيت واحد جاهز للفلترة والجدول",
+   "title_en": "BOQ Consolidator: all items in one sheet",
+   "desc_en": "Excel tool merges BOQs from many files and division sheets into one sheet ready for scheduling",
+   "a": "Al-Bryan Araham",
+   "date": "2026-12-23",
+   "url": "https://lnkd.in/p/eXCS79gP",
+   "added": "2026-12-23",
+   "tags": [
+    "Excel",
+    "BOQ",
+    "Planning",
+    "Tool"
+   ],
+   "link": "http://xerplan.com",
+   "linkLabel": "xerplan.com"
+  },
+  {
+   "id": "404ddc6e",
+   "c": "ai",
+   "title": "FAST Library: اسأل Claude في مراجعك",
+   "desc": "مكتبة بتخليك تسأل Claude في الأكواد والمواصفات وملفات المشروع وترد بالملف والصفحة",
+   "title_en": "FAST Library: ask Claude about your references",
+   "desc_en": "Ask Claude about codes, specs and project files, with answers citing the file and page",
+   "a": "Alaa Mohamed",
+   "date": "2026-12-23",
+   "url": "https://lnkd.in/p/eUpVbEeF",
+   "added": "2026-12-23",
+   "tags": [
+    "Claude",
+    "Codes",
+    "Document Control",
+    "AI"
+   ],
+   "link": "https://fastbuilder.pages.dev/",
+   "linkLabel": "fastbuilder.pages.dev"
+  },
+  {
+   "id": "7764d573",
+   "c": "addins",
+   "title": "MD Tools: 4 أوامر مواسير في أمر واحد",
+   "desc": "أداة Revit للحريق والصحي: كوع وقص وتقسيم وتوصيل المواسير من مكان واحد بضغطتين",
+   "title_en": "MD Tools: four pipe commands in one",
+   "desc_en": "Revit tool for fire and plumbing: elbow, trim, split and reconnect pipes from one place in two clicks",
+   "a": "Mahmoud Darwesh",
+   "date": "2026-12-23",
+   "url": "https://lnkd.in/p/e5XPtMiv",
+   "added": "2026-12-23",
+   "tags": [
+    "Revit",
+    "MEP",
+    "Plumbing",
+    "Add-in"
+   ]
+  },
+  {
+   "id": "ce6cec25",
+   "c": "ai",
+   "title": "DA Studio: مراجعة الرسومات بالمواصفات",
+   "desc": "محرك AI بيقارن الرسومات بالمواصفات ويعمل cloud على المشكلة ويقترح الحل",
+   "title_en": "DA Studio: check drawings against the spec",
+   "desc_en": "AI engine compares drawings with the specification, clouds each issue on the sheet and suggests the fix",
+   "a": "Dr. Kendall W.",
+   "date": "2026-12-23",
+   "url": "https://lnkd.in/p/efFiAxXg",
+   "added": "2026-12-23",
+   "tags": [
+    "AI",
+    "QA/QC",
+    "Drawings",
+    "Specifications"
+   ]
+  },
+  {
+   "id": "3fbac9ad",
+   "c": "mcp",
+   "title": "Claude يحل الـ clashes جوه Revit",
+   "desc": "عمل clash test وClaude صلّح التعارضات في الخلفية عن طريق Model MCP في 10 دقايق",
+   "title_en": "Claude fixes clashes inside Revit",
+   "desc_en": "After a clash test, Claude fixed the clashes in the background through Model MCP in 10 minutes",
+   "a": "Loutry Younes",
+   "date": "2026-12-23",
+   "url": "https://lnkd.in/p/ejFDt9qt",
+   "added": "2026-12-23",
+   "tags": [
+    "Claude",
+    "MCP",
+    "Revit",
+    "Clash"
+   ]
+  },
+  {
+   "id": "93f084ff",
+   "c": "tools",
+   "title": "ملف إدارة مشروعات بيشتغل من غير نت",
+   "desc": "514 قانون و3900 مصطلح وFIDIC وDCMA وPMBOK 8 في ملف واحد offline",
+   "title_en": "Offline project management reference file",
+   "desc_en": "514 formulas, 3900 terms and FIDIC, DCMA and PMBOK 8 tables in one offline file",
+   "a": "Shehab Ismail",
+   "date": "2026-12-23",
+   "url": "https://lnkd.in/p/e46iPtuf",
+   "added": "2026-12-23",
+   "tags": [
+    "Project Management",
+    "PMP",
+    "FIDIC",
+    "Planning"
+   ]
+  },
+  {
+   "id": "0420ccff",
+   "c": "ai",
+   "title": "Astra ضد Opus 5.6: Scan-to-BIM",
+   "desc": "نفس الـ point cloud ونفس البرومبت لموديلين يطلّعوا IFC وبعدين Abbild يحوّلهم لـ Revit",
+   "title_en": "Astra vs Opus 5.6: Scan-to-BIM",
+   "desc_en": "Same point cloud and prompt for two models to make IFC, then Abbild turns both into native Revit",
+   "a": "Elena Efremova",
+   "date": "2026-12-23",
+   "url": "https://lnkd.in/p/ec3NCJ8F",
+   "added": "2026-12-23",
+   "tags": [
+    "AI",
+    "Scan to BIM",
+    "IFC",
+    "Revit"
+   ]
+  },
+  {
+   "id": "d2fff69f",
+   "c": "courses",
+   "title": "دليل ISO 19650 وIFC بالعربي والإنجليزي",
+   "desc": "دليل 9 صفحات عن أجزاء ISO 19650 وخطوات تسليم المعلومات وتصدير IFC من Revit",
+   "title_en": "ISO 19650 and IFC guide, Arabic and English",
+   "desc_en": "9-page guide to the ISO 19650 parts, information delivery steps and IFC export from Revit",
+   "a": "Ahmed ElShebiny",
+   "date": "2026-12-23",
+   "url": "https://lnkd.in/p/eHubmHtH",
+   "added": "2026-12-23",
+   "tags": [
+    "ISO 19650",
+    "IFC",
+    "BIM",
+    "Guide"
+   ]
+  },
+  {
+   "id": "ef92cfb6",
+   "c": "ai",
+   "title": "Resolve: كلّم الموديل 3D offline",
+   "desc": "نسخة على iPad بموديل AI محلي: اخفي حيطة، روح لمحور، قيس مسافة بالكلام",
+   "title_en": "Resolve: talk to the 3D model offline",
+   "desc_en": "Runs on an iPad with a local AI model: hide walls, jump to grid lines and measure by voice",
+   "a": "Angel Say",
+   "date": "2026-12-22",
+   "url": "https://lnkd.in/p/enM6PiTt",
+   "added": "2026-12-23",
+   "tags": [
+    "AI",
+    "Viewer",
+    "Offline",
+    "iPad"
+   ]
+  },
+  {
+   "id": "bf765500",
+   "c": "ai",
+   "title": "Autodesk Assistant يجهّز الشيتات من Excel",
+   "desc": "الجزء التاني من Prompt to Practice: Revit 2027 يعمل الشيتات والترقيم والـ views والـ PDF",
+   "title_en": "Autodesk Assistant sets up sheets from Excel",
+   "desc_en": "Prompt to Practice part 2: Revit 2027 creates, numbers and fills sheets and prints PDFs from one Excel file",
+   "a": "Hossam A.Fathii",
+   "date": "2026-12-22",
+   "url": "https://lnkd.in/p/eYcWieh4",
+   "added": "2026-12-23",
+   "tags": [
+    "Revit",
+    "Autodesk Assistant",
+    "Sheets",
+    "AI"
+   ]
+  },
+  {
+   "id": "002da64c",
+   "c": "tools",
+   "title": "تصدير NWC وIFC من ACC من غير Revit",
+   "desc": "بيصدّر 75 موديل كل أسبوع من الـ 3D views المنشورة على ACC بدل الـ batch export",
+   "title_en": "NWC and IFC export from ACC without Revit",
+   "desc_en": "Exports 75 models a week from published 3D views on ACC instead of a Revit batch export",
+   "a": "Mohamed Gamal",
+   "date": "2026-12-22",
+   "url": "https://lnkd.in/p/eRSAYyGC",
+   "added": "2026-12-23",
+   "tags": [
+    "ACC",
+    "NWC",
+    "IFC",
+    "Automation"
+   ]
+  },
+  {
+   "id": "a4526879",
+   "c": "courses",
+   "title": "إنارة الطوارئ: 3 أكواد في 3 فيديوهات",
+   "desc": "بلاي ليست لتصميم إنارة الطوارئ بالكود المصري وBS 5266 وNFPA 101",
+   "title_en": "Emergency lighting: 3 codes in 3 videos",
+   "desc_en": "Playlist on emergency lighting design to the Egyptian Fire Code, BS 5266 and NFPA 101",
+   "a": "Ahmed El Shahed",
+   "date": "2026-12-22",
+   "url": "https://lnkd.in/p/eJxB25XF",
+   "added": "2026-12-23",
+   "tags": [
+    "Electrical",
+    "Emergency Lighting",
+    "NFPA",
+    "Course"
+   ]
+  },
+  {
+   "id": "5a513143",
+   "c": "mcp",
+   "title": "AI يعمل markup التكييف ويرسمه في Revit",
+   "desc": "الـ AI عمل markup للـ HVAC بقواعد التصميم وبعدين رسم الموديل في Revit عن طريق MCP",
+   "title_en": "AI does the HVAC markup and models it in Revit",
+   "desc_en": "AI made the HVAC markup to design rules, then drafted the Revit model through an MCP connection",
+   "a": "Sayan Bal",
+   "date": "2026-12-22",
+   "url": "https://lnkd.in/p/eEg6eP_h",
+   "added": "2026-12-23",
+   "tags": [
+    "HVAC",
+    "MCP",
+    "Revit",
+    "AI"
+   ]
+  },
+  {
+   "id": "bd1fc8f2",
+   "c": "ideas",
+   "title": "تحذير: سكريبتات خبيثة في GitHub Issues",
+   "desc": "حسابات مزيفة بتنزل أوامر خبيثة كحلول على issues الـ Dynamo، متشغّلش حاجة منها",
+   "title_en": "Warning: malicious scripts on GitHub issues",
+   "desc_en": "Fake accounts post malicious commands as fixes on Dynamo issues, do not run them",
+   "a": "John Pierson",
+   "date": "2026-12-22",
+   "url": "https://lnkd.in/p/evcisVpN",
+   "added": "2026-12-23",
+   "tags": [
+    "Dynamo",
+    "Security",
+    "GitHub"
+   ]
+  },
+  {
+   "id": "2d0e46f8",
+   "c": "ai",
+   "title": "Opus 5.6: من DWG لموديل IFC في 42 دقيقة",
+   "desc": "2D DWG لدير اتحوّل لموديل IFC فيه 37 أوضة بمساحات مظبوطة من غير Revit",
+   "title_en": "Opus 5.6: DWG to IFC model in 42 minutes",
+   "desc_en": "A 2D DWG of a monastery became an IFC model with 37 rooms and accurate areas, no Revit",
+   "a": "Kanishk Kapoor",
+   "date": "2026-12-22",
+   "url": "https://lnkd.in/p/ea9x2P8F",
+   "added": "2026-12-23",
+   "tags": [
+    "Claude",
+    "IFC",
+    "DWG",
+    "AI"
+   ]
+  },
+  {
+   "id": "e4e1af4a",
+   "c": "ideas",
+   "title": "Planning Studio: مدينة 3D على الويب",
+   "desc": "أداة تخطيط عمراني 3D بـ ArcGIS Maps SDK: 550 مبنى و3.3 مليون م² في master plan تفاعلي",
+   "title_en": "Planning Studio: a 3D city on the web",
+   "desc_en": "Web 3D urban planning tool on ArcGIS Maps SDK: 550 buildings and 3.3M m2 in one interactive plan",
+   "a": "Ayman Rezk",
+   "date": "2026-12-22",
+   "url": "https://lnkd.in/p/eGvq8mY4",
+   "added": "2026-12-23",
+   "tags": [
+    "GIS",
+    "Urban Planning",
+    "ArcGIS",
+    "Web"
+   ]
+  },
+  {
+   "id": "eaca65d6",
+   "c": "ai",
+   "title": "AI agent يعمل Revit family من صورة",
+   "desc": "agent عمل family لـ duct accessory من صورة بمعايير الشركة في skills",
+   "title_en": "AI agent makes a Revit family from an image",
+   "desc_en": "Agent built a duct accessory family from an image following company BIM standards in skills",
+   "a": "Vitalij M.",
+   "date": "2026-12-22",
+   "url": "https://lnkd.in/p/eJk6iUwH",
+   "added": "2026-12-23",
+   "tags": [
+    "AI",
+    "Revit",
+    "Families",
+    "Skills"
+   ]
+  },
+  {
+   "id": "c484a437",
+   "c": "courses",
+   "title": "كورس Revit Dynamo بسيط على يوتيوب",
+   "desc": "بلاي ليست Dynamo لـ Revit وصفتها إنها واضحة وبسيطة للمبتدئين",
+   "title_en": "Simple Revit Dynamo course on YouTube",
+   "desc_en": "A Dynamo for Revit playlist she found clear and simple for beginners",
+   "a": "Shereen Rashad",
+   "date": "2026-12-22",
+   "url": "https://lnkd.in/p/ePcuD4Yc",
+   "added": "2026-12-23",
+   "tags": [
+    "Dynamo",
+    "Revit",
+    "Course",
+    "YouTube"
+   ],
+   "link": "https://youtube.com/playlist?list=PLHKKr72_6NVrAbfbreWoAldpgIvyFv1Hj",
+   "linkLabel": "YouTube"
+  },
+  {
+   "id": "97bb2dfa",
+   "c": "ideas",
+   "title": "موديل ماسورة مايلة من الـ point cloud",
+   "desc": "خد مقطعين، اعمل circle fit، وصّل المراكز للمحور واتأكد بمقطع تالت قبل Revit",
+   "title_en": "Model a sloped pipe from a point cloud",
+   "desc_en": "Take two sections, fit circles, join the centres for the axis and check a third section before Revit",
+   "a": "Hossam Eldin Hosny",
+   "date": "2026-12-22",
+   "url": "https://lnkd.in/p/ex_-w5aq",
+   "added": "2026-12-23",
+   "tags": [
+    "Point Cloud",
+    "Revit",
+    "Scan to BIM",
+    "MEP"
+   ]
+  },
+  {
+   "id": "316c1b88",
+   "c": "opensource",
+   "title": "RustGIS: GIS مجاني مع Earth Engine",
+   "desc": "برنامج GIS مفتوح المصدر بيفتح بيانات Google Earth Engine وClaude يشغّله بـ rustgis-mcp",
+   "title_en": "RustGIS: free GIS with Earth Engine",
+   "desc_en": "Open-source GIS opens Google Earth Engine data as layers, and Claude can drive it via rustgis-mcp",
+   "a": "André Lindenberg",
+   "date": "2026-12-22",
+   "url": "https://lnkd.in/p/evPbfE4g",
+   "added": "2026-12-23",
+   "tags": [
+    "GIS",
+    "Open Source",
+    "MCP",
+    "Rust"
+   ]
+  },
+  {
+   "id": "d075e9bd",
+   "c": "ai",
+   "title": "LLM رسم لوحة كهربا في 41 دقيقة",
+   "desc": "لوحة كهربا بـ Opus 5.5 بتكلفة 8 دولار بعد 20 ساعة تجهيز سياق وplaybook",
+   "title_en": "An LLM drew an electrical plan in 41 minutes",
+   "desc_en": "Electrical plan with Opus 5.5 for about $8 after 20+ hours building context and a playbook",
+   "a": "Erik Silver",
+   "date": "2026-12-22",
+   "url": "https://lnkd.in/p/eNxqFB9S",
+   "added": "2026-12-23",
+   "tags": [
+    "AI",
+    "Electrical",
+    "Claude",
+    "Design"
+   ]
+  },
+  {
+   "id": "e544aed3",
+   "c": "mcp",
+   "title": "شغل Revit كله بالـ AI: أسرع 5 مرات",
+   "desc": "MCP مع الموديل الحي وسكريبتات بتبقى زراير للفريق، والرسومات بتطلع أسرع 5 مرات",
+   "title_en": "All Revit work through AI: 5x faster",
+   "desc_en": "MCP chat with the live model plus scripts turned into team toolbar buttons, 5x faster documents",
+   "a": "Anton Makarenkov",
+   "date": "2026-12-22",
+   "url": "https://lnkd.in/p/e5F8kXYp",
+   "added": "2026-12-23",
+   "tags": [
+    "MCP",
+    "Revit",
+    "AI",
+    "Documentation"
+   ]
+  },
+  {
+   "id": "05194a43",
+   "c": "ai",
+   "title": "الجديد في Autodesk Assistant لـ Revit",
+   "desc": "رسوم بيانية لبيانات الموديل وفحص صحته ومراجعة التعديلات، من Revit 2027.2",
+   "title_en": "What is new in Autodesk Assistant for Revit",
+   "desc_en": "Charts of model data, model health checks and review of its changes, from Revit 2027.2",
+   "a": "Minjie Wang",
+   "date": "2026-12-22",
+   "url": "https://lnkd.in/p/enPgZaiF",
+   "added": "2026-12-23",
+   "tags": [
+    "Revit",
+    "Autodesk Assistant",
+    "AI",
+    "Model Health"
+   ],
+   "link": "https://help.autodesk.com/view/RVT/2027/ENU/?guid=GUID-61896EB5-7949-4BC5-A340-33769C54F006",
+   "linkLabel": "Autodesk Help"
+  },
+  {
+   "id": "e109028e",
+   "c": "tools",
+   "title": "آلة حاسبة للمهندسين باختصارات",
+   "desc": "آلة حاسبة فيها اختصارات للضريبة والكسور والتحويلات بدل ضغطات كتير",
+   "title_en": "Calculator for engineers with shortcuts",
+   "desc_en": "Calculator with shortcuts for VAT, fractions and conversions instead of many clicks",
+   "a": "Ahmed Dakrory",
+   "date": "2026-12-22",
+   "url": "https://lnkd.in/p/e4CFQPqZ",
+   "added": "2026-12-23",
+   "tags": [
+    "Calculator",
+    "Tool",
+    "Free",
+    "Windows"
+   ],
+   "link": "https://drive.google.com/file/d/1m_BnwBTXPfUMnO_6AZFRgOl6iiOse6ec/view?usp=drivesdk",
+   "linkLabel": "Google Drive"
+  },
+  {
+   "id": "a86549fa",
+   "c": "ideas",
+   "title": "Grasshopper: تركيب brackets أوتوماتيك",
+   "desc": "سكريبت بيحط brackets من 8 أجزاء على أشكال معقدة وكل جزء بيلف بزاويته",
+   "title_en": "Grasshopper: automatic bracket placement",
+   "desc_en": "Script places 8-part brackets across complex geometry, each part rotated to its own angle",
+   "a": "Zahra Ebrahimi",
+   "date": "2026-12-22",
+   "url": "https://lnkd.in/p/eJr3GU2e",
+   "added": "2026-12-23",
+   "tags": [
+    "Grasshopper",
+    "Facade",
+    "Computational Design"
    ]
   }
  ],
