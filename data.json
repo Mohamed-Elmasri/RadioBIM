@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "sections": [
   {
    "id": "ai",
@@ -20980,6 +20980,344 @@
     "Facade",
     "Computational Design"
    ]
+  },
+  {
+   "id": "fda11eb2",
+   "c": "ai",
+   "title": "Autodesk Assistant بقى GA في Revit 2027",
+   "desc": "خلص الـ Tech Preview، وبيشرح إزاي تدخّله الـ workflow من غير ما تخاطر بالموديل",
+   "title_en": "Autodesk Assistant is now GA in Revit 2027",
+   "desc_en": "The preview is over; he explains how to bring it into your workflow without risking the model",
+   "a": "Mohamed Ashraf",
+   "date": "2026-12-24",
+   "url": "https://lnkd.in/p/ebiRMVMb",
+   "added": "2026-12-24",
+   "tags": [
+    "Revit",
+    "Autodesk Assistant",
+    "AI",
+    "Workflow"
+   ]
+  },
+  {
+   "id": "e53aae54",
+   "c": "mcp",
+   "title": "Claude يبني موديل SAP2000 بالكلام",
+   "desc": "Claude Desktop متوصل بـ SAP2000 عن طريق Python وMCP: هندسة وقطاعات وتدعيم وفحص",
+   "title_en": "Claude builds a SAP2000 model from text",
+   "desc_en": "Claude Desktop linked to SAP2000 via Python and MCP: geometry, sections, bracing and checks",
+   "a": "Kristijan Vilibić",
+   "date": "2026-12-24",
+   "url": "https://lnkd.in/p/e9cTanXv",
+   "added": "2026-12-24",
+   "tags": [
+    "Claude",
+    "MCP",
+    "SAP2000",
+    "Structural"
+   ]
+  },
+  {
+   "id": "327b0a7d",
+   "c": "ai",
+   "title": "مساعد AutoCAD لجداول الأحمال",
+   "desc": "لوحة جوه AutoCAD بتراجع جدول الأحمال وتقارنه بالرسمة وتطلّع الاختلافات",
+   "title_en": "AutoCAD assistant for load schedules",
+   "desc_en": "Panel inside AutoCAD checks load schedules and compares them with the drawing to flag differences",
+   "a": "Ahmed Darwish",
+   "date": "2026-12-24",
+   "url": "https://lnkd.in/p/eG4xaScZ",
+   "added": "2026-12-24",
+   "tags": [
+    "AutoCAD",
+    "Electrical",
+    "Load Schedule",
+    "AI"
+   ],
+   "link": "https://elec-trial.eahmeddarwish.workers.dev/join",
+   "linkLabel": "Trial"
+  },
+  {
+   "id": "5bcc7f35",
+   "c": "tools",
+   "title": "Zizo Games: ألعاب لفهم الإنشائي",
+   "desc": "ألعاب تفاعلية زي كمرة بتميل عشان الطلبة يحسّوا المفاهيم الإنشائية من غير معادلات",
+   "title_en": "Zizo Games: feel structural concepts",
+   "desc_en": "Interactive games, like a tipping beam, so students feel structural concepts without formulas",
+   "a": "Ahmed Mowafy Saad",
+   "date": "2026-12-24",
+   "url": "https://lnkd.in/p/eVEAQygV",
+   "added": "2026-12-24",
+   "tags": [
+    "Education",
+    "Structural",
+    "Games",
+    "Free"
+   ],
+   "link": "http://games.zizolabs.com",
+   "linkLabel": "games.zizolabs.com"
+  },
+  {
+   "id": "0b72dda3",
+   "c": "ai",
+   "title": "Sonnet 5.6 ضد 5.5 في حصر الخرسانة",
+   "desc": "على رسومات حقيقية لحصر خرسانة، Sonnet 5.6 جاب 15% أعلى مقارنة بحصر مهندس",
+   "title_en": "Sonnet 5.6 vs 5.5 on concrete takeoff",
+   "desc_en": "On real plans for a concrete takeoff, Sonnet 5.6 scored 15% higher against an estimator",
+   "a": "Gaurav Roy",
+   "date": "2026-12-24",
+   "url": "https://lnkd.in/p/egx5jDeH",
+   "added": "2026-12-24",
+   "tags": [
+    "Claude",
+    "Takeoff",
+    "Estimating",
+    "Benchmark"
+   ]
+  },
+  {
+   "id": "b5a49c4f",
+   "c": "ideas",
+   "title": "مسابقة Google للـ AI في الهندسة: 400 ألف دولار",
+   "desc": "مسابقة Kaggle من Google لـ agents بتحل امتحان هندسي فيزيائي بجوايز 400 ألف دولار",
+   "title_en": "Google AI engineering contest: $400k",
+   "desc_en": "Google Kaggle contest for agents solving a physical engineering exam, $400k in prizes",
+   "a": "Adam Sheather",
+   "date": "2026-12-24",
+   "url": "https://lnkd.in/p/eFSVtXuP",
+   "added": "2026-12-24",
+   "tags": [
+    "AI",
+    "Competition",
+    "Agents",
+    "Kaggle"
+   ],
+   "link": "https://www.kaggle.com/competitions/physical-engineerings-last-exam",
+   "linkLabel": "Kaggle"
+  },
+  {
+   "id": "7c5f4ce3",
+   "c": "ideas",
+   "title": "تفاصيل معمارية من داتا الـ BIM",
+   "desc": "بعد 20 سنة توثيق، بيبني أداة تطلّع التفاصيل من بيانات الموديل بدل الرسم من الصفر",
+   "title_en": "Architectural details from BIM data",
+   "desc_en": "After 20 years of documentation he is building a tool that makes details from model data",
+   "a": "Anthony Giannini",
+   "date": "2026-12-23",
+   "url": "https://lnkd.in/p/ef_mdMHV",
+   "added": "2026-12-24",
+   "tags": [
+    "BIM",
+    "Details",
+    "Documentation",
+    "Automation"
+   ]
+  },
+  {
+   "id": "c0ac1de5",
+   "c": "ai",
+   "title": "P&D Agent: من P&ID لموديل Revit",
+   "desc": "بيقرا P&ID PDF ويفهم التوصيلات ويبني موديل الميكانيكا في Revit من غير نمذجة قطعة قطعة",
+   "title_en": "P&D Agent: from P&ID to a Revit model",
+   "desc_en": "Reads a P&ID PDF, maps the connections and builds the mechanical Revit model automatically",
+   "a": "Felipe Saavedra",
+   "date": "2026-12-23",
+   "url": "https://lnkd.in/p/e8rZ_HEN",
+   "added": "2026-12-24",
+   "tags": [
+    "AI",
+    "Revit",
+    "P&ID",
+    "Mechanical"
+   ]
+  },
+  {
+   "id": "e6275472",
+   "c": "ai",
+   "title": "Claude skill: تحديث P6 من تقرير الموقع",
+   "desc": "بيطابق تقرير التقدم مع أنشطة الـ XER ويحدّثها ويسأل في اللي مش واضح",
+   "title_en": "Claude skill: update P6 from site reports",
+   "desc_en": "Matches the site progress report to XER activities, updates them and asks about unclear lines",
+   "a": "Hamza Abdul Jabbar",
+   "date": "2026-12-23",
+   "url": "https://lnkd.in/p/emw-Jffu",
+   "added": "2026-12-24",
+   "tags": [
+    "Claude",
+    "Skill",
+    "Primavera",
+    "Progress"
+   ]
+  },
+  {
+   "id": "72360347",
+   "c": "ai",
+   "title": "من SketchUp لجولة 3D تفاعلية",
+   "desc": "pipeline أوتوماتيك بـ Blender والـ AI بيحوّل موديل SketchUp لجولة واقعية تتمشى فيها",
+   "title_en": "SketchUp to an interactive 3D walkthrough",
+   "desc_en": "Automated Blender and AI pipeline turns a SketchUp model into a realistic walkable tour",
+   "a": "Joshua Kenyon",
+   "date": "2026-12-23",
+   "url": "https://lnkd.in/p/eey9ZfSC",
+   "added": "2026-12-24",
+   "tags": [
+    "SketchUp",
+    "Blender",
+    "Visualization",
+    "AI"
+   ],
+   "link": "https://maquete.ai/walkthrough/apartment",
+   "linkLabel": "Maquete"
+  },
+  {
+   "id": "560b4992",
+   "c": "addins",
+   "title": "BIMhoven: تصدير الشيتات وتنظيف PCP",
+   "desc": "إضافة جديدة لـ BIMhoven: تصدير شيتات وviews لكل الصيغ وصورة خلفية في DWG وPCP cleaner",
+   "title_en": "BIMhoven: sheet export and PCP cleaner",
+   "desc_en": "New in BIMhoven: export sheets and views to all formats, DWG background images, a PCP cleaner",
+   "a": "Eslam Abdulazim Taha",
+   "date": "2026-12-23",
+   "url": "https://lnkd.in/p/erfp2aDT",
+   "added": "2026-12-24",
+   "tags": [
+    "Revit",
+    "Export",
+    "DWG",
+    "Add-in"
+   ],
+   "link": "https://marketplace.autodesk.com/apps/6cf1cad7-c882-46c5-bb9c-ee059ccfa32e",
+   "linkLabel": "Autodesk App Store"
+  },
+  {
+   "id": "4a3b367d",
+   "c": "addins",
+   "title": "Bimetric Smart Pipe Creator",
+   "desc": "plugin بيحوّل DWG المساحة 3D لمواسير وأكواع Revit ويقرا أقطارها من التكستات",
+   "title_en": "Bimetric Smart Pipe Creator",
+   "desc_en": "Plugin turns 3D survey DWGs into native Revit pipes and elbows, reading sizes from labels",
+   "a": "Naylinnaung (Kelvin)",
+   "date": "2026-12-23",
+   "url": "https://lnkd.in/p/eSF5MeN9",
+   "added": "2026-12-24",
+   "tags": [
+    "Revit",
+    "Pipes",
+    "Survey",
+    "Add-in"
+   ]
+  },
+  {
+   "id": "883c0be9",
+   "c": "ai",
+   "title": "Claude يعمل part plan جوه Revit",
+   "desc": "رسم مربع على البلان وClaude عمل view وtemplate ونقل 700+ tag وdimension في 7 دقايق",
+   "title_en": "Claude makes a part plan inside Revit",
+   "desc_en": "Draw a box on the plan and Claude made the view, template and copied 700+ tags and dims in 7 min",
+   "a": "Abdelhakim Magdy",
+   "date": "2026-12-23",
+   "url": "https://lnkd.in/p/edMwxse6",
+   "added": "2026-12-24",
+   "tags": [
+    "Claude",
+    "Revit",
+    "Views",
+    "Annotation"
+   ]
+  },
+  {
+   "id": "9e69b7ce",
+   "c": "addins",
+   "title": "Add-in تسليح أعمدة اتبنى بـ Claude",
+   "desc": "add-in لـ Revit بيسلّح الأعمدة بـ preview حي وعلّم Claude قواعد الوصلات والكانات",
+   "title_en": "Column rebar add-in built with Claude",
+   "desc_en": "Revit add-in reinforces columns with a live preview; he taught Claude splice and tie rules",
+   "a": "mohamed sherif",
+   "date": "2026-12-23",
+   "url": "https://lnkd.in/p/erkCxAzp",
+   "added": "2026-12-24",
+   "tags": [
+    "Revit",
+    "Rebar",
+    "Claude",
+    "Add-in"
+   ]
+  },
+  {
+   "id": "38792a0e",
+   "c": "ai",
+   "title": "Nano Banana 3: صور واقعية من الرسومات",
+   "desc": "بيجرب موديل Google يطلّع صور واقعية للمشروع من رسومات 2D عشان العميل يفهم",
+   "title_en": "Nano Banana 3: renders from drawings",
+   "desc_en": "Testing Google's model to make photoreal project images from 2D drawings for client review",
+   "a": "Timothy Fairley",
+   "date": "2026-12-23",
+   "url": "https://lnkd.in/p/e5F2Nics",
+   "added": "2026-12-24",
+   "tags": [
+    "AI",
+    "Visualization",
+    "Drawings",
+    "Gemini"
+   ]
+  },
+  {
+   "id": "ab6a3be3",
+   "c": "tools",
+   "title": "قائمة فحص SBC 801 بالعربي",
+   "desc": "42 بند في 7 أقسام لفحص أنظمة الحريق: رشاشات ومضخات وإنذار واختبار",
+   "title_en": "SBC 801 fire checklist in Arabic",
+   "desc_en": "42 items in 7 sections for fire systems: sprinklers, pumps, alarms and testing",
+   "a": "OMER KAMAL",
+   "date": "2026-12-23",
+   "url": "https://lnkd.in/p/emZgrFxE",
+   "added": "2026-12-24",
+   "tags": [
+    "Fire Protection",
+    "SBC",
+    "Checklist",
+    "MEP"
+   ],
+   "link": "https://omerkos.gumroad.com/l/nzcrty",
+   "linkLabel": "Gumroad"
+  },
+  {
+   "id": "3f8842de",
+   "c": "ai",
+   "title": "صورة واحدة لموديل 3D في Blender",
+   "desc": "benchmark: الـ AI بيكتب كود Blender من صورة واحدة، وأرخص موديل كلّف 0.07 دولار",
+   "title_en": "One photo to a 3D Blender model",
+   "desc_en": "Benchmark: AI writes Blender code from one image; the cheapest model cost $0.07",
+   "a": "G. Ramón García Ayala",
+   "date": "2026-12-23",
+   "url": "https://lnkd.in/p/eMCxiWts",
+   "added": "2026-12-24",
+   "tags": [
+    "AI",
+    "Blender",
+    "3D Modeling",
+    "Benchmark"
+   ]
+  },
+  {
+   "id": "77b473f8",
+   "c": "ai",
+   "title": "4D لاستاد بـ 700 مسار 3D",
+   "desc": "طريقة جديدة لمسارات الـ 4D: استاد 20 ألف كرسي فيه 3800 عنصر و1000 نشاط",
+   "title_en": "4D stadium with 700 3D paths",
+   "desc_en": "New way to build 4D paths: a 20,000-seat stadium with 3,800 objects and 1,000 activities",
+   "a": "Lynton Sutton",
+   "date": "2026-12-23",
+   "url": "https://lnkd.in/p/ez3rZRRV",
+   "added": "2026-12-24",
+   "tags": [
+    "4D",
+    "Planning",
+    "AI",
+    "Simulation"
+   ],
+   "link": "https://www.brigantium.ai",
+   "linkLabel": "Brigantium"
   }
  ],
  "note": "المصدر: بوستات الـ 1st connections في بحث LinkedIn، وكل اللي بيظهر في الـ Feed (2nd degree والصفحات والـ reposts). التاريخ تقريبي حسب عمر البوست وقت المسح."
