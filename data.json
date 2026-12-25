@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "sections": [
   {
    "id": "ai",
@@ -21318,6 +21318,230 @@
    ],
    "link": "https://www.brigantium.ai",
    "linkLabel": "Brigantium"
+  },
+  {
+   "id": "cd3b0993",
+   "c": "tools",
+   "title": "Model Motion: فيديو من موديل Revit",
+   "desc": "أداة على المتصفح بتفتح Revit أو IFC أو Navisworks وتطلّع فيديو المبنى بيلف أو بيتبني",
+   "title_en": "Model Motion: a video from your Revit model",
+   "desc_en": "Browser tool opens Revit, IFC or Navisworks files and records the building spinning or being built",
+   "a": "Dinar Sharafutdinov",
+   "date": "2026-12-24",
+   "url": "https://lnkd.in/p/ePgsQfUa",
+   "added": "2026-12-25",
+   "tags": [
+    "Revit",
+    "IFC",
+    "Visualization",
+    "Video"
+   ]
+  },
+  {
+   "id": "28930875",
+   "c": "ai",
+   "title": "Claude 3D ضد Revit في family",
+   "desc": "جرّب Claude 3D على Y-strainer بأربع مقاسات: موديل في 62 ثانية وSTEP، وRevit أحسن في الـ family",
+   "title_en": "Claude 3D vs Revit for a family",
+   "desc_en": "Tested Claude 3D on a 4-size Y-strainer: a solid in 62 s with STEP export; Revit wins on families",
+   "a": "Ali Saber",
+   "date": "2026-12-24",
+   "url": "https://lnkd.in/p/e_mdQgEY",
+   "added": "2026-12-25",
+   "tags": [
+    "Claude",
+    "Claude 3D",
+    "Revit",
+    "Families"
+   ]
+  },
+  {
+   "id": "b8d8fc88",
+   "c": "ai",
+   "title": "Cartesian: رسومات معمارية من الموديل",
+   "desc": "FORMAS.AI بيقطع الموديل ويلوّن ويحرّك الشمس ويطلّع PDF vector أو خطوط لـ Rhino",
+   "title_en": "Cartesian: architectural drawings from the model",
+   "desc_en": "FORMAS.AI cuts the model, colours surfaces, moves the sun and exports vector PDF or Rhino linework",
+   "a": "Carlos Bañón",
+   "date": "2026-12-24",
+   "url": "https://lnkd.in/p/exZE3wsc",
+   "added": "2026-12-25",
+   "tags": [
+    "Rhino",
+    "Drawings",
+    "Architecture",
+    "AI"
+   ]
+  },
+  {
+   "id": "d3e6121d",
+   "c": "tools",
+   "title": "BIMqubiq: سجّل مشاكل الموقع لحظتها",
+   "desc": "أبلكيشن تكتب فيه الملاحظة أول ما تشوفها بدل ما تضيع في واتساب والمكالمات",
+   "title_en": "BIMqubiq: log site issues on the spot",
+   "desc_en": "App to write down an issue the moment you see it instead of losing it in chats and calls",
+   "a": "Adil Khan D.",
+   "date": "2026-12-24",
+   "url": "https://lnkd.in/p/etv5GEFc",
+   "added": "2026-12-25",
+   "tags": [
+    "Site",
+    "Issues",
+    "Collaboration",
+    "App"
+   ],
+   "link": "http://bimqubiq.com",
+   "linkLabel": "bimqubiq.com"
+  },
+  {
+   "id": "43b4fa28",
+   "c": "courses",
+   "title": "مكتبة التسعير: 15 PDF و14 شيت",
+   "desc": "ملفات بتشرح تفكيك البنود وحساب التكلفة وشيتات Excel لتحليل أسعار البنود",
+   "title_en": "Cost estimation library: 15 PDFs, 14 sheets",
+   "desc_en": "Guides on breaking down items and direct costs plus Excel sheets for item price analysis",
+   "a": "Salim Ibrahim, PMI-PMP",
+   "date": "2026-12-24",
+   "url": "https://lnkd.in/p/epCu7Uea",
+   "added": "2026-12-25",
+   "tags": [
+    "Cost Estimation",
+    "Excel",
+    "BOQ",
+    "Free"
+   ],
+   "link": "https://drive.google.com/drive/folders/16HlxMe2-sl68xDsiTlZdowMWoiHcF4AG",
+   "linkLabel": "Google Drive"
+  },
+  {
+   "id": "a85152b8",
+   "c": "ideas",
+   "title": "واجهة من 287 بديل بـ Grasshopper",
+   "desc": "سكريبت بـ 10 sliders للزجاج والكاسرات مع Wallacei بيختار أحسن واجهة للطاقة والإضاءة",
+   "title_en": "Facade from 287 options with Grasshopper",
+   "desc_en": "Script with 10 sliders for glass and louvres plus Wallacei picks the best facade for energy and daylight",
+   "a": "Ahmed Magdy",
+   "date": "2026-12-24",
+   "url": "https://lnkd.in/p/ekc7TeNU",
+   "added": "2026-12-25",
+   "tags": [
+    "Grasshopper",
+    "Facade",
+    "Optimization",
+    "Energy"
+   ]
+  },
+  {
+   "id": "609a20e9",
+   "c": "tools",
+   "title": "Dashboard لمؤشرات P6 أوتوماتيك",
+   "desc": "أداة تفاعلية بتطلّع dashboard بكل مؤشرات الأداء أول ما تحدّث جدول Primavera P6",
+   "title_en": "Automatic dashboard for P6 KPIs",
+   "desc_en": "Interactive tool builds a dashboard of performance KPIs as soon as the Primavera P6 schedule is updated",
+   "a": "Mohamed Salem",
+   "date": "2026-12-24",
+   "url": "https://lnkd.in/p/eUnjFDmv",
+   "added": "2026-12-25",
+   "tags": [
+    "Primavera",
+    "Dashboard",
+    "Planning",
+    "KPI"
+   ]
+  },
+  {
+   "id": "9a85f966",
+   "c": "addins",
+   "title": "pyRevit: Lazy Sheets",
+   "desc": "أداة pyRevit بتعمل الشيتات بسرعة من غير شغل يدوي",
+   "title_en": "pyRevit: Lazy Sheets",
+   "desc_en": "pyRevit tool that creates sheets quickly without manual work",
+   "a": "Silvia Pinto Bernabé",
+   "date": "2026-12-24",
+   "url": "https://lnkd.in/p/eBNbBYqC",
+   "added": "2026-12-25",
+   "tags": [
+    "pyRevit",
+    "Revit",
+    "Sheets",
+    "Python"
+   ]
+  },
+  {
+   "id": "9780cc49",
+   "c": "courses",
+   "title": "تصميم مبنى استيل في ETABS مع Claude",
+   "desc": "الحلقة 3: Claude بيصمم الإطار بأحمال SBC 301 وHaunch وفّر 324 كجم من غير تكبير القطاع",
+   "title_en": "Steel building in ETABS with Claude",
+   "desc_en": "Episode 3: Claude designs the frame to SBC 301; a haunch saved 324 kg without a bigger section",
+   "a": "Mohamed Helmy",
+   "date": "2026-12-24",
+   "url": "https://lnkd.in/p/eTfk-3D3",
+   "added": "2026-12-25",
+   "tags": [
+    "Claude",
+    "ETABS",
+    "Steel",
+    "Structural"
+   ],
+   "link": "https://youtu.be/W5cnl28pNCA",
+   "linkLabel": "YouTube"
+  },
+  {
+   "id": "df165521",
+   "c": "courses",
+   "title": "تغذية المصاعد على الـ Standby بالـ SBC",
+   "desc": "فيديو بيشرح سيناريوهات تغذية المصاعد في الأبراج حسب SBC 201 و401 و801",
+   "title_en": "Elevator standby power under the SBC",
+   "desc_en": "Video on elevator power scenarios in high-rise buildings under SBC 201, 401 and 801",
+   "a": "Alhassan Mahmoud",
+   "date": "2026-12-24",
+   "url": "https://lnkd.in/p/eZbs9WG6",
+   "added": "2026-12-25",
+   "tags": [
+    "Electrical",
+    "SBC",
+    "Elevators",
+    "Course"
+   ],
+   "link": "https://youtu.be/4sCCdVRZj7A",
+   "linkLabel": "YouTube"
+  },
+  {
+   "id": "cb35da6b",
+   "c": "ideas",
+   "title": "القاهرة 3D: تتجول فيها بالموتوسيكل",
+   "desc": "240 ألف مبنى من بيانات الخرايط والأقمار الصناعية وتقدر تطير أو تسوق في المدينة",
+   "title_en": "Cairo in 3D: ride or fly through it",
+   "desc_en": "240,000 buildings from map and satellite data; explore the city by motorcycle or flying",
+   "a": "Hamza Shoukry",
+   "date": "2026-12-24",
+   "url": "https://lnkd.in/p/e5NAJUcB",
+   "added": "2026-12-25",
+   "tags": [
+    "GIS",
+    "3D",
+    "Visualization",
+    "Web"
+   ]
+  },
+  {
+   "id": "764eed14",
+   "c": "ideas",
+   "title": "ليه نحوّل DWG لصورة للـ AI؟",
+   "desc": "ملفات CAD فيها هندسة وlayers وIFC فيه علاقات، فالأحسن موديلات ML تشتغل عليهم مباشرة",
+   "title_en": "Why turn a DWG into an image for AI?",
+   "desc_en": "CAD files hold geometry and layers and IFC holds relations, so ML should read them directly",
+   "a": "Yu Hsiu T.",
+   "date": "2026-12-24",
+   "url": "https://lnkd.in/p/eWPbgpWB",
+   "added": "2026-12-25",
+   "tags": [
+    "AI",
+    "CAD",
+    "IFC",
+    "Machine Learning"
+   ]
   }
  ],
  "note": "المصدر: بوستات الـ 1st connections في بحث LinkedIn، وكل اللي بيظهر في الـ Feed (2nd degree والصفحات والـ reposts). التاريخ تقريبي حسب عمر البوست وقت المسح."
