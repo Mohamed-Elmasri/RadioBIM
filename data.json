@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "sections": [
   {
    "id": "ai",
@@ -21542,6 +21542,267 @@
     "IFC",
     "Machine Learning"
    ]
+  },
+  {
+   "id": "54ffe119",
+   "c": "ai",
+   "title": "AI skill لصرف دور التحويل في Revit",
+   "desc": "عمل skill بتنمذج صرف الـ transfer floor: قواعد ميول ومسافات، وتصلّح نفسها من الـ Revit journal",
+   "title_en": "An AI skill for transfer-floor drainage",
+   "desc_en": "A skill that models transfer-floor drainage in Revit from slope and clearance rules, learning from the journal",
+   "a": "Thuan Nguyen",
+   "date": "2026-12-25",
+   "url": "https://lnkd.in/p/eKeD9n8q",
+   "added": "2026-12-26",
+   "tags": [
+    "AI",
+    "Revit",
+    "Plumbing",
+    "Skills"
+   ]
+  },
+  {
+   "id": "030d1d92",
+   "c": "ideas",
+   "title": "من Point Cloud لموديل 3D في Blender",
+   "desc": "مبنى 4 أدوار من سكان FJD Trion لموديل 1:1 كامل في Blender بنفس الـ origin مع لوحات الـ CAD",
+   "title_en": "From point cloud to a full 3D model in Blender",
+   "desc_en": "A four-level building scanned with FJD Trion, turned into a 1:1 Blender model sharing one origin with CAD",
+   "a": "Nikolaos Patsis",
+   "date": "2026-12-25",
+   "url": "https://lnkd.in/p/e3uJeRpQ",
+   "added": "2026-12-26",
+   "tags": [
+    "Scan to BIM",
+    "Point Cloud",
+    "Blender",
+    "Survey"
+   ]
+  },
+  {
+   "id": "526ae71b",
+   "c": "tools",
+   "title": "LISP لعمل zoom على تفاصيل اللوحة",
+   "desc": "حدد جزء بدايرة وارسم دايرة التكبير، والتفصيلة تترسم لوحدها بنفس قيم الأبعاد",
+   "title_en": "A LISP to zoom into drawing details",
+   "desc_en": "Circle an area, place the zoom circle, and the detail is drawn automatically with dimension values kept",
+   "a": "Ahmed Abdelkhalek",
+   "date": "2026-12-25",
+   "url": "https://lnkd.in/p/eEygdq4e",
+   "added": "2026-12-26",
+   "tags": [
+    "AutoCAD",
+    "AutoLISP",
+    "Details"
+   ]
+  },
+  {
+   "id": "892118de",
+   "c": "ai",
+   "title": "SimBox: محاكاة 4D لبرج جدة بالـ AI",
+   "desc": "AI بنى محاكاة تنفيذ Jeddah Tower كاملة بأكتر من 90 ألف رفعة ونش وحدد المشاكل والحلول",
+   "title_en": "SimBox: AI 4D simulation of Jeddah Tower",
+   "desc_en": "AI built an end-to-end construction simulation of Jeddah Tower, 90,000+ crane lifts, with risks and mitigations",
+   "a": "Jonas Wolpold",
+   "date": "2026-12-25",
+   "url": "https://lnkd.in/p/edE8GiBa",
+   "added": "2026-12-26",
+   "tags": [
+    "4D",
+    "Simulation",
+    "AI",
+    "Construction"
+   ],
+   "link": "https://simbox.site",
+   "linkLabel": "simbox.site"
+  },
+  {
+   "id": "87841d08",
+   "c": "mcp",
+   "title": "تجربة MCP بتاع Autodesk لـ Revit 2027",
+   "desc": "جرّب الـ MCP الرسمي (Technical Preview) ينمذج مبنى قائم من PDF: شغل كويس بس محتاج تدخل أحيانا",
+   "title_en": "Testing Autodesk's MCP for Revit 2027",
+   "desc_en": "Hands-on test of the official Revit 2027 MCP preview modelling an existing building from PDF",
+   "a": "Hoa Phan",
+   "date": "2026-12-25",
+   "url": "https://lnkd.in/p/eMQYgdS5",
+   "added": "2026-12-26",
+   "tags": [
+    "MCP",
+    "Revit 2027",
+    "Autodesk",
+    "AI"
+   ]
+  },
+  {
+   "id": "288cdf5e",
+   "c": "courses",
+   "title": "كورس AI with Tekla Structures",
+   "desc": "22 فيديو و8 ساعات: Claude وMCP وSkills وأدوات موديلينج ولوحات وتشيك جوه Tekla",
+   "title_en": "Course: AI with Tekla Structures",
+   "desc_en": "22 videos, 8+ hours: Claude, MCP and skills to build modelling, drawing and checking tools in Tekla",
+   "a": "Abdullah Ali",
+   "date": "2026-12-25",
+   "url": "https://lnkd.in/p/e8fQ7QW8",
+   "added": "2026-12-26",
+   "tags": [
+    "Tekla",
+    "Claude",
+    "MCP",
+    "Course"
+   ]
+  },
+  {
+   "id": "d3b1a1c3",
+   "c": "mcp",
+   "title": "MCP لمحاكاة الشبكات الكهربية",
+   "desc": "سيرفر MCP بيخلي الـ agents تشغّل OpenDSS وpandapower وOpenModelica: power flow وقصر وN-1",
+   "title_en": "An MCP for electrical network simulation",
+   "desc_en": "An MCP server lets AI agents run OpenDSS, pandapower and OpenModelica for power flow, short circuit and N-1",
+   "a": "Noe Calle",
+   "date": "2026-12-25",
+   "url": "https://lnkd.in/p/eQgJq84m",
+   "added": "2026-12-26",
+   "tags": [
+    "MCP",
+    "Electrical",
+    "Open Source",
+    "Agents"
+   ]
+  },
+  {
+   "id": "bbde1f04",
+   "c": "ai",
+   "title": "فريق Claude بيبني برج في Revit",
+   "desc": "5 agents بالتوازي وقائد واحد وملف بيانات واحد: برج كامل إنشائي وواجهات في حوالي 17 دقيقة",
+   "title_en": "A Claude team models a tower in Revit",
+   "desc_en": "Five parallel agents, one lead and one data file model a full tower, structure and facades, in about 17 minutes",
+   "a": "Mohamed Helmy Yahia",
+   "date": "2026-12-25",
+   "url": "https://lnkd.in/p/es8qznUr",
+   "added": "2026-12-26",
+   "tags": [
+    "Claude",
+    "Agents",
+    "Revit",
+    "Video"
+   ],
+   "link": "https://www.youtube.com/watch?v=p2Js39L7ZYs",
+   "linkLabel": "YouTube"
+  },
+  {
+   "id": "71df20ae",
+   "c": "ai",
+   "title": "فريق Claude بيرسم فيلا على AutoCAD",
+   "desc": "9 لوحات في 26 دقيقة: كل agent في ملفه وقائد واحد بس يدخل على AutoCAD",
+   "title_en": "A Claude team drafts a villa in AutoCAD",
+   "desc_en": "Nine sheets in 26 minutes: each agent in its own file and a single lead working in AutoCAD",
+   "a": "Mohamed Helmy Yahia",
+   "date": "2026-12-25",
+   "url": "https://lnkd.in/p/ek3QeT3m",
+   "added": "2026-12-26",
+   "tags": [
+    "Claude",
+    "Agents",
+    "AutoCAD",
+    "Video"
+   ],
+   "link": "https://www.youtube.com/watch?v=Ub6cAeCfdMw",
+   "linkLabel": "YouTube"
+  },
+  {
+   "id": "b352b8f1",
+   "c": "courses",
+   "title": "كورس مجاني: HVAC للداتا سنتر",
+   "desc": "سلسلة مجانية عن تبريد الداتا سنتر: containment وحرارة الإمداد والـ economizer",
+   "title_en": "Free course: data center HVAC design",
+   "desc_en": "A free series on data center cooling: aisle containment, supply temperature and economizer hours",
+   "a": "Mahmood Gord",
+   "date": "2026-12-25",
+   "url": "https://lnkd.in/p/e-4wayY9",
+   "added": "2026-12-26",
+   "tags": [
+    "HVAC",
+    "Data Center",
+    "MEP",
+    "Course"
+   ],
+   "link": "https://www.youtube.com/playlist?list=PLKKVSU5awo3I",
+   "linkLabel": "YouTube playlist"
+  },
+  {
+   "id": "be8ff7ea",
+   "c": "ideas",
+   "title": "منصة Clashes على خريطة حقيقية",
+   "desc": "موديلات BIM في موقعها الجغرافي مع clash matrix تفاعلية وتتبع حالة كل كلاش من غير برامج النمذجة",
+   "title_en": "A geo-referenced clash platform",
+   "desc_en": "Geo-referenced BIM models with a live clash matrix, discipline filters and status tracking, no modelling software",
+   "a": "Ramy Mahmoud",
+   "date": "2026-12-25",
+   "url": "https://lnkd.in/p/eW6ab8H5",
+   "added": "2026-12-26",
+   "tags": [
+    "Coordination",
+    "Clash",
+    "GIS",
+    "BIM"
+   ]
+  },
+  {
+   "id": "96edca0d",
+   "c": "addins",
+   "title": "HamoshForge: ‏27 أداة Revit في تاب",
+   "desc": "كل أدواته في add-in واحد: تسليح وتنسيق وشيتات وبيانات وتعليقات ونمذجة",
+   "title_en": "HamoshForge: 27 Revit tools in one tab",
+   "desc_en": "All his tools in one add-in: rebar, coordination, sheets and data, annotation and modelling",
+   "a": "Eslam Fayez",
+   "date": "2026-12-25",
+   "url": "https://lnkd.in/p/eaa4RKws",
+   "added": "2026-12-26",
+   "tags": [
+    "Revit",
+    "Add-in",
+    "Rebar",
+    "Sheets"
+   ]
+  },
+  {
+   "id": "326a2c1f",
+   "c": "addins",
+   "title": "EL RFT Plugin: تسليح كامل في Revit",
+   "desc": "تسليح الأساسات والخوازيق والأعمدة والأشاير من الموديلينج للديتيلينج والحصر، وفيه نسخة تجريبية",
+   "title_en": "EL RFT Plugin: full rebar in Revit",
+   "desc_en": "Rebar for footings, piles, columns and dowels from modelling to detailing and quantities; trial available",
+   "a": "Hany Willim",
+   "date": "2026-12-25",
+   "url": "https://lnkd.in/p/ehg_GiAc",
+   "added": "2026-12-26",
+   "tags": [
+    "Revit",
+    "Rebar",
+    "Add-in",
+    "Shop Drawings"
+   ]
+  },
+  {
+   "id": "c538b015",
+   "c": "courses",
+   "title": "قناة Learn Mech: دروس MEP وBIM",
+   "desc": "قناة يوتيوب جديدة بدروس عملية: Civil 3D مع Dynamo وheat load بالإنجليزي والأردو",
+   "title_en": "Learn Mech: MEP and BIM lessons",
+   "desc_en": "A new YouTube channel with practical lessons: Civil 3D + Dynamo and heat load, in English and Urdu",
+   "a": "Muhammad Salman",
+   "date": "2026-12-25",
+   "url": "https://lnkd.in/p/eRu7Rxbx",
+   "added": "2026-12-26",
+   "tags": [
+    "MEP",
+    "Civil 3D",
+    "Dynamo",
+    "YouTube"
+   ],
+   "link": "https://www.youtube.com/@learnmech",
+   "linkLabel": "YouTube"
   }
  ],
  "note": "المصدر: بوستات الـ 1st connections في بحث LinkedIn، وكل اللي بيظهر في الـ Feed (2nd degree والصفحات والـ reposts). التاريخ تقريبي حسب عمر البوست وقت المسح."
