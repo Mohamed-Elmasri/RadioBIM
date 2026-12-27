@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "sections": [
   {
    "id": "ai",
@@ -21803,6 +21803,206 @@
    ],
    "link": "https://www.youtube.com/@learnmech",
    "linkLabel": "YouTube"
+  },
+  {
+   "id": "b36b4a63",
+   "c": "mcp",
+   "title": "PT MCP Server v0.2: بلاطات post-tension",
+   "desc": "بتكلم الـ AI فيبني موديل Ram Concept ويجهز اللوحات وشوب دروينج الـ PT مع الحصر",
+   "title_en": "PT MCP Server v0.2: post-tension by chat",
+   "desc_en": "Tell the AI what you need and it builds the Ram Concept model, drawings and PT shop drawings with takeoff",
+   "a": "Hytham Ahmed",
+   "date": "2026-12-27",
+   "url": "https://lnkd.in/p/e6i_gKvD",
+   "added": "2026-12-27",
+   "tags": [
+    "MCP",
+    "Post-Tension",
+    "RAM Concept",
+    "Shop Drawings"
+   ]
+  },
+  {
+   "id": "62d242e0",
+   "c": "ai",
+   "title": "AI skill: شيت متابعة مستخلصات المقاولين",
+   "desc": "بترفع export المستخلصات من الـ ERP فتطلع شيت متابعة بالسابق والحالي والتراكمي",
+   "title_en": "AI skill: subcontractor clearance tracker",
+   "desc_en": "Upload the ERP clearance export and get a tracking sheet with previous, current and cumulative values",
+   "a": "Abdulrahman Ahmed",
+   "date": "2026-12-27",
+   "url": "https://lnkd.in/p/e2Rj-jxu",
+   "added": "2026-12-27",
+   "tags": [
+    "AI",
+    "Skills",
+    "ERP",
+    "Excel"
+   ]
+  },
+  {
+   "id": "9bf38bfe",
+   "c": "tools",
+   "title": "OS-PDF Suite 1.1.2: كل شغل الـ PDF",
+   "desc": "برنامج ويندوز مجاني فيه 40+ أداة: بحث عربي ومقارنة مراجعات وتجهيز اللوحات للتسليم",
+   "title_en": "OS-PDF Suite 1.1.2: one free PDF app",
+   "desc_en": "Free Windows app with 40+ tools: Arabic search, revision compare and preparing sheets for submittal",
+   "a": "Ahmed Hamdy",
+   "date": "2026-12-27",
+   "url": "https://lnkd.in/p/e-FAFEMY",
+   "added": "2026-12-27",
+   "tags": [
+    "PDF",
+    "Drawings",
+    "Free",
+    "Windows"
+   ],
+   "link": "https://drive.google.com/drive/folders/1iD-rgnf-cpvmqViLcAQZ74X6H3LhtegE",
+   "linkLabel": "Google Drive"
+  },
+  {
+   "id": "1dfb0989",
+   "c": "opensource",
+   "title": "SiteIFC: عارض IFC أوفلاين للموقع",
+   "desc": "عارض IFC مفتوح المصدر شغال محلي على ويندوز وأندرويد من غير cloud ولا لايسنس",
+   "title_en": "SiteIFC: an offline IFC viewer for site",
+   "desc_en": "Open-source IFC viewer that runs locally on Windows and Android, no cloud, accounts or licences",
+   "a": "Mazen Anwar",
+   "date": "2026-12-27",
+   "url": "https://lnkd.in/p/ecJPR52X",
+   "added": "2026-12-27",
+   "tags": [
+    "IFC",
+    "Open Source",
+    "Viewer",
+    "Android"
+   ]
+  },
+  {
+   "id": "de05a4fb",
+   "c": "ideas",
+   "title": "Claude صوّر ومنتج فيديو كامل",
+   "desc": "فيديو الـ Auto-Dimensioning اتعمل كله بـ Claude: السكريبت والتسجيل والمونتاج",
+   "title_en": "Claude scripted, recorded and edited a video",
+   "desc_en": "The Auto-Dimensioning demo video was made end to end by Claude: script, screen recording and editing",
+   "a": "Veronia Ezzat",
+   "date": "2026-12-26",
+   "url": "https://lnkd.in/p/eNAj8uPK",
+   "added": "2026-12-27",
+   "tags": [
+    "Claude",
+    "Video",
+    "Computer Use"
+   ]
+  },
+  {
+   "id": "de560a30",
+   "c": "addins",
+   "title": "Tile Planner: أحسن توزيع بلاط في Revit",
+   "desc": "بيجرب 200+ نقطة بداية ويوازن الهالك ومقاسات القص والشكل ووقت التنفيذ",
+   "title_en": "Tile Planner: best tile layout in Revit",
+   "desc_en": "Tests 200+ start points to balance waste, cut sizes, looks and install time for a room",
+   "a": "Hamdy Ashour",
+   "date": "2026-12-26",
+   "url": "https://lnkd.in/p/eS5i4eCg",
+   "added": "2026-12-27",
+   "tags": [
+    "Revit",
+    "Add-in",
+    "Finishes",
+    "Shop Drawings"
+   ]
+  },
+  {
+   "id": "943ce3be",
+   "c": "addins",
+   "title": "As Rebar: تسليح الأعمدة لحد اللوحة",
+   "desc": "add-in لـ Revit بيعمل تسليح الأعمدة والـ views والتعليقات والـ BBS ويحطها على الشيتات",
+   "title_en": "As Rebar: column rebar from model to sheet",
+   "desc_en": "A Revit add-in for column reinforcement: rebar, views, annotation, BBS and placement on sheets",
+   "a": "Esmail Elsayed",
+   "date": "2026-12-26",
+   "url": "https://lnkd.in/p/eXZPVg2A",
+   "added": "2026-12-27",
+   "tags": [
+    "Revit",
+    "Rebar",
+    "Add-in",
+    "BBS"
+   ]
+  },
+  {
+   "id": "fd441f90",
+   "c": "ai",
+   "title": "Claude skill: تنضيف DWG حسب تخصصك",
+   "desc": "بتديله DWG وتخصصك فيرتب العناصر على layers نضيفة ويخبي الباقي ويلوّن المش واضح",
+   "title_en": "Claude skill: clean a DWG for your trade",
+   "desc_en": "Give it a DWG and your trade; it sorts objects onto clean layers, hides the rest and flags unclear lines",
+   "a": "Hamza Abdul Jabbar",
+   "date": "2026-12-26",
+   "url": "https://lnkd.in/p/egh34AA6",
+   "added": "2026-12-27",
+   "tags": [
+    "Claude",
+    "Skills",
+    "AutoCAD",
+    "DWG"
+   ]
+  },
+  {
+   "id": "5c48e1dd",
+   "c": "tools",
+   "title": "SABER Model Compare: فرق نسختين",
+   "desc": "بيقارن ملفين Revit أو IFC في 20 ثانية ويلوّن المضاف والمشال والمعدّل ويطلع تقرير Excel",
+   "title_en": "SABER Model Compare: diff two model versions",
+   "desc_en": "Compares two Revit or IFC files in about 20 s, colours added, removed and changed elements, exports Excel",
+   "a": "mohamed saber ahmed",
+   "date": "2026-12-26",
+   "url": "https://lnkd.in/p/eUtdX_UX",
+   "added": "2026-12-27",
+   "tags": [
+    "Revit",
+    "IFC",
+    "Model Compare",
+    "Claude"
+   ]
+  },
+  {
+   "id": "7d0f596d",
+   "c": "ai",
+   "title": "AI Family Creator لـ Revit",
+   "desc": "أداة بتولّد families بالـ AI بمقاسات وبارامترات وتجيبها جوه Revit",
+   "title_en": "AI Family Creator for Revit",
+   "desc_en": "A tool that generates Revit families with AI, with sizes and parameters, and brings them into Revit",
+   "a": "Yethiha Tun",
+   "date": "2026-12-26",
+   "url": "https://lnkd.in/p/etJMau5i",
+   "added": "2026-12-27",
+   "tags": [
+    "AI",
+    "Revit",
+    "Families"
+   ]
+  },
+  {
+   "id": "08ee45ee",
+   "c": "addins",
+   "title": "Smart Section Box: من الـ links كمان",
+   "desc": "section box من عناصر الموديل أو الـ linked models أو حدود الغرفة بضغطة",
+   "title_en": "Smart Section Box: from linked elements too",
+   "desc_en": "Section boxes from active or linked model elements, or from room boundaries, in one click",
+   "a": "Edward Foster",
+   "date": "2026-12-26",
+   "url": "https://lnkd.in/p/eNu2FsbV",
+   "added": "2026-12-27",
+   "tags": [
+    "Revit",
+    "Add-in",
+    "Section Box",
+    "Links"
+   ],
+   "link": "https://marketplace.autodesk.com/apps/9123ba9e-9080-4da9-8153-f23d69966808",
+   "linkLabel": "Autodesk App Store"
   }
  ],
  "note": "المصدر: بوستات الـ 1st connections في بحث LinkedIn، وكل اللي بيظهر في الـ Feed (2nd degree والصفحات والـ reposts). التاريخ تقريبي حسب عمر البوست وقت المسح."
