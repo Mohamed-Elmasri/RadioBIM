@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "sections": [
   {
    "id": "ai",
@@ -22003,6 +22003,371 @@
    ],
    "link": "https://marketplace.autodesk.com/apps/9123ba9e-9080-4da9-8153-f23d69966808",
    "linkLabel": "Autodesk App Store"
+  },
+  {
+   "id": "31a7a641",
+   "c": "mcp",
+   "title": "Muse + Revit عن طريق MCP",
+   "desc": "فيديو بيوصّل Muse بـ Revit ويعمل family بريزة كهربا parametric من الداتاشيت، وملفات الـ MCP في الكومنتات",
+   "title_en": "Muse + Revit through MCP",
+   "desc_en": "Video connecting Muse to Revit via MCP to build a parametric socket family from a datasheet; files in comments",
+   "a": "Mahmoud Emam",
+   "date": "2026-12-28",
+   "url": "https://lnkd.in/p/dnuXWNzZ",
+   "added": "2026-12-28",
+   "tags": [
+    "MCP",
+    "Revit",
+    "Families",
+    "MEP"
+   ]
+  },
+  {
+   "id": "bd78f5f3",
+   "c": "ai",
+   "title": "Fable 5.2 ضد Opus 5.5 في موديل كوبري",
+   "desc": "على نفس الكوبري: Fable طلّع 372 عنصر IFC مقابل 127 وجاب الهندسة المنحنية والكابلات",
+   "title_en": "Fable 5.2 vs Opus 5.5 on a bridge model",
+   "desc_en": "Same bridge task: Fable produced 372 IFC elements vs 127, with curved geometry and cable anchorages",
+   "a": "Kristijan Vilibić",
+   "date": "2026-12-28",
+   "url": "https://lnkd.in/p/dVpDChrg",
+   "added": "2026-12-28",
+   "tags": [
+    "AI",
+    "IFC",
+    "Bridges",
+    "Infrastructure"
+   ]
+  },
+  {
+   "id": "f2374210",
+   "c": "ai",
+   "title": "Autodesk Assistant بيعمل Dynamo Script",
+   "desc": "في Revit 2027.4 بتطلب سكريبت Dynamo بالكلام فيبني الـ nodes ويعمل tags للمواسير",
+   "title_en": "Autodesk Assistant builds Dynamo scripts",
+   "desc_en": "In Revit 2027.4 you ask for a Dynamo script in words; it places and wires the nodes, e.g. tagging pipes",
+   "a": "Abdulrahman Abdo",
+   "date": "2026-12-27",
+   "url": "https://lnkd.in/p/dbqbCCRW",
+   "added": "2026-12-28",
+   "tags": [
+    "Autodesk Assistant",
+    "Dynamo",
+    "Revit 2027",
+    "AI"
+   ]
+  },
+  {
+   "id": "2cc17c23",
+   "c": "opensource",
+   "title": "ETABS AI Studio v2.0: AI جوه ETABS",
+   "desc": "أداة مفتوحة المصدر (AGPLv3) بتربط أي AI بـ ETABS من 20 لـ 23، من XMindworks",
+   "title_en": "ETABS AI Studio v2.0: AI inside ETABS",
+   "desc_en": "Open-source (AGPLv3) tool from XMindworks linking any AI to CSI ETABS versions 20 to 23",
+   "a": "ibrahim khaled",
+   "date": "2026-12-28",
+   "url": "https://lnkd.in/p/d5TVgp9M",
+   "added": "2026-12-28",
+   "tags": [
+    "ETABS",
+    "Open Source",
+    "AI",
+    "Structural"
+   ]
+  },
+  {
+   "id": "6de5c735",
+   "c": "addins",
+   "title": "Tray Draw: رسم الـ cable tray في 3D",
+   "desc": "ترسم مسار tray كامل في الـ 3D view بالطلوع والنزول والأكواع، وجنبه tray تاني بسهولة",
+   "title_en": "Tray Draw: cable trays in the 3D view",
+   "desc_en": "Draw a full cable tray run in 3D with rises, drops and bends made for you, plus parallel trays",
+   "a": "Mostafa Ahmed Razak",
+   "date": "2026-12-27",
+   "url": "https://lnkd.in/p/dzE5NtFe",
+   "added": "2026-12-28",
+   "tags": [
+    "Revit",
+    "Add-in",
+    "Electrical",
+    "Cable Tray"
+   ]
+  },
+  {
+   "id": "239f3a26",
+   "c": "tools",
+   "title": "تولة LISP لشبكات الحريق",
+   "desc": "توزيع رشاشات ورسم مواسير وsizing وحصر أقطار وتحويل single line لـ double line",
+   "title_en": "A LISP toolkit for fire networks",
+   "desc_en": "Places sprinklers, draws mains and branches, sizes the network, lists diameters and converts to double lines",
+   "a": "Mohamed Farhat",
+   "date": "2026-12-27",
+   "url": "https://lnkd.in/p/dcsDdh3G",
+   "added": "2026-12-28",
+   "tags": [
+    "AutoCAD",
+    "AutoLISP",
+    "Fire Fighting",
+    "MEP"
+   ],
+   "link": "https://drive.google.com/file/d/1iHC70Au0bUcqxd9PpFBD5CD44lR7ouHp/view",
+   "linkLabel": "Google Drive"
+  },
+  {
+   "id": "268043de",
+   "c": "ideas",
+   "title": "Mutiny: branches للموديل زي Git",
+   "desc": "بتشوف تعديلات زميلك أخضر وأحمر على branch، والـ agent بيشوف الفروق عشان الشغل يبقى بالتوازي",
+   "title_en": "Mutiny: Git-style branches for the model",
+   "desc_en": "See a teammate's branch changes in green and red; the agent reads the diffs so work runs in parallel",
+   "a": "Kenny Shultz, PE, CE",
+   "date": "2026-12-27",
+   "url": "https://lnkd.in/p/dP9CrqkZ",
+   "added": "2026-12-28",
+   "tags": [
+    "BIM",
+    "Version Control",
+    "Agents",
+    "Collaboration"
+   ]
+  },
+  {
+   "id": "25264f4b",
+   "c": "tools",
+   "title": "أداة لرسم قطاع المطابق",
+   "desc": "تدخل المنسوب والقطر وارتفاع الغطا فتحسب وتصنّف وترسم القطاع طبقا للكود المصري",
+   "title_en": "A tool to draw manhole sections",
+   "desc_en": "Enter GL, IL, pipe size and cover height; it classifies and draws the manhole section to Egyptian code",
+   "a": "Ahmed Abdelkhalek",
+   "date": "2026-12-27",
+   "url": "https://lnkd.in/p/dDKr4J6f",
+   "added": "2026-12-28",
+   "tags": [
+    "AutoCAD",
+    "Infrastructure",
+    "Drainage",
+    "Manholes"
+   ]
+  },
+  {
+   "id": "8c3ea65e",
+   "c": "addins",
+   "title": "BW PDF: طباعة أبيض وأسود باللوجو",
+   "desc": "زرار pyRevit بيطبع الـ plan أبيض وأسود ويسيب ألوان اللوجو في الـ title block",
+   "title_en": "BW PDF: black-and-white with colour logos",
+   "desc_en": "A pyRevit button that prints the plan black-and-white while keeping title-block logos in colour",
+   "a": "Mahmoud Sedky Gad",
+   "date": "2026-12-28",
+   "url": "https://lnkd.in/p/dDKwaGij",
+   "added": "2026-12-28",
+   "tags": [
+    "pyRevit",
+    "Revit",
+    "PDF",
+    "Sheets"
+   ]
+  },
+  {
+   "id": "d8ac887d",
+   "c": "tools",
+   "title": "Dynamo لنقاط المطابق في Civil 3D",
+   "desc": "سكريبت بيقرا نقاط الرفع بالمناسيب ويرسم 3D polylines مقفولة على الـ layer الصح",
+   "title_en": "Dynamo for manhole points in Civil 3D",
+   "desc_en": "A script reads grouped survey points with elevations and draws closed 3D polylines on the right layer",
+   "a": "Raja Qamar Ilyas",
+   "date": "2026-12-28",
+   "url": "https://lnkd.in/p/dfzn3p-P",
+   "added": "2026-12-28",
+   "tags": [
+    "Civil 3D",
+    "Dynamo",
+    "Survey",
+    "Infrastructure"
+   ]
+  },
+  {
+   "id": "d0cbbac4",
+   "c": "ideas",
+   "title": "3 مراحل للـ AI في Revit",
+   "desc": "من MCP بيستأذن في كل أمر، لـ agent شغال لوحده، لـ AI بيمسك الماوس",
+   "title_en": "Three stages of AI in Revit",
+   "desc_en": "From MCPs that ask before every command, to self-running agents, to AI that takes the mouse",
+   "a": "Nhan Nguyen Huu",
+   "date": "2026-12-27",
+   "url": "https://lnkd.in/p/dRsSXiis",
+   "added": "2026-12-28",
+   "tags": [
+    "AI",
+    "Revit",
+    "MCP",
+    "Computer Use"
+   ]
+  },
+  {
+   "id": "c0fd00b6",
+   "c": "addins",
+   "title": "CAD Bars: تسليح من AutoCAD لـ Revit",
+   "desc": "3 أدوات بتقرا التسليح من لوحة AutoCAD (طول وجنشات وقطر وتباعد) وترسمه في Revit",
+   "title_en": "CAD Bars: rebar from AutoCAD into Revit",
+   "desc_en": "Three tools read rebar length, hooks, size and spacing from AutoCAD and place it in Revit",
+   "a": "Ahmed Samy",
+   "date": "2026-12-28",
+   "url": "https://lnkd.in/p/dBfhAHnW",
+   "added": "2026-12-28",
+   "tags": [
+    "Revit",
+    "Rebar",
+    "AutoCAD",
+    "Add-in"
+   ]
+  },
+  {
+   "id": "4b0c5763",
+   "c": "mcp",
+   "title": "Beto MCP 4.1.1: تحكم في Revit بالكلام",
+   "desc": "منصة MCP بتخلي الـ AI ينشئ ويعدّل ويحلل الموديل في Revit بالكلام",
+   "title_en": "Beto MCP 4.1.1: control Revit by talking",
+   "desc_en": "An MCP platform letting AI create, modify and analyse Revit models in natural language",
+   "a": "Ahmed Hosam",
+   "date": "2026-12-27",
+   "url": "https://lnkd.in/p/dzsT5kk3",
+   "added": "2026-12-28",
+   "tags": [
+    "MCP",
+    "Revit",
+    "AI",
+    "Automation"
+   ],
+   "link": "https://www.mediafire.com/file/reln5f8ybghhlil/beto-mcp-4.1.1-setup.exe/file",
+   "linkLabel": "Download"
+  },
+  {
+   "id": "b69a1475",
+   "c": "addins",
+   "title": "NovaConveyor: gantry كامل في Tekla",
+   "desc": "plug-in بيحوّل خط لـ conveyor gantry كامل: truss وسير وممشى ودرابزين وغطا",
+   "title_en": "NovaConveyor: a full gantry in Tekla",
+   "desc_en": "A Tekla plug-in turns a picked line into a conveyor gantry with truss, belt, walkway, handrail and cover",
+   "a": "Yunus Emre Açıkgöz",
+   "date": "2026-12-27",
+   "url": "https://lnkd.in/p/d2WWKSyB",
+   "added": "2026-12-28",
+   "tags": [
+    "Tekla",
+    "Plugin",
+    "Steel",
+    "Industrial"
+   ],
+   "link": "https://novasystra.com",
+   "linkLabel": "novasystra.com"
+  },
+  {
+   "id": "3835b8fa",
+   "c": "ai",
+   "title": "ZI Assistant: مساعد AI لـ Civil 3D",
+   "desc": "تكتبله بالمصري أو بالإنجليزي فيشرح الخطوات وينفذ أوامر ZI TOOL ورا بعض",
+   "title_en": "ZI Assistant: an AI helper for Civil 3D",
+   "desc_en": "Ask in Arabic or English; it explains the steps, then runs ZI TOOL commands in sequence",
+   "a": "Ziad Magdy",
+   "date": "2026-12-27",
+   "url": "https://lnkd.in/p/dNaS5hWp",
+   "added": "2026-12-28",
+   "tags": [
+    "Civil 3D",
+    "AI",
+    "Assistant"
+   ]
+  },
+  {
+   "id": "e93d4c2c",
+   "c": "tools",
+   "title": "OBEL: من Revit لموديل إنشائي",
+   "desc": "المبنى بيتحول من Revit لـ OBEL جاهز للأحمال والتحليل من غير ما ترسمه تاني في ETABS",
+   "title_en": "OBEL: from Revit to a structural model",
+   "desc_en": "The building moves from Revit into OBEL ready for loads and analysis, without redrawing it in ETABS",
+   "a": "Omar Barakat",
+   "date": "2026-12-28",
+   "url": "https://lnkd.in/p/dU9CVxZz",
+   "added": "2026-12-28",
+   "tags": [
+    "Revit",
+    "Structural",
+    "Analysis",
+    "Interoperability"
+   ]
+  },
+  {
+   "id": "63e51b50",
+   "c": "ideas",
+   "title": "Agents بتصمم كوبري prestressed",
+   "desc": "فريق agents متخصصة مع برامج هندسية بيصمم كوبري 3 بحور خرسانة سابقة الإجهاد",
+   "title_en": "Agents design a prestressed bridge",
+   "desc_en": "Specialised AI agents working with engineering software design a three-span prestressed concrete bridge",
+   "a": "Ilija Samardžija",
+   "date": "2026-12-27",
+   "url": "https://lnkd.in/p/d_4ErBWA",
+   "added": "2026-12-28",
+   "tags": [
+    "Agents",
+    "Bridges",
+    "Structural",
+    "AI"
+   ]
+  },
+  {
+   "id": "265cf20f",
+   "c": "ai",
+   "title": "Claude بيعمل واجهة من صور Pinterest",
+   "desc": "Opus 5.6 أعاد إنتاج واجهة معمارية منحنية من صور في حوالي 48 دقيقة تنفيذ",
+   "title_en": "Claude rebuilds a facade from Pinterest",
+   "desc_en": "Opus 5.6 recreated a curved architectural facade from photos in about 48 minutes of run time",
+   "a": "Ibrahim Bader",
+   "date": "2026-12-27",
+   "url": "https://lnkd.in/p/dpeqj3vC",
+   "added": "2026-12-28",
+   "tags": [
+    "Claude",
+    "Revit",
+    "Facades",
+    "Architecture"
+   ]
+  },
+  {
+   "id": "eb2b9e58",
+   "c": "mcp",
+   "title": "موديل كوبري من بيانات عامة بس",
+   "desc": "AI عن طريق MCP خاص جمع بيانات Cirkelbroen من OSM والمخطط والصور وبنى الموديل",
+   "title_en": "A bridge model from public data only",
+   "desc_en": "Through a custom MCP, AI gathered OSM, local-plan and photo data for Cirkelbroen and built the model",
+   "a": "Stanislau Paulavitski",
+   "date": "2026-12-27",
+   "url": "https://lnkd.in/p/drz2kbjW",
+   "added": "2026-12-28",
+   "tags": [
+    "MCP",
+    "Bridges",
+    "AI",
+    "Open Data"
+   ]
+  },
+  {
+   "id": "1381b487",
+   "c": "ai",
+   "title": "3 PDF طلعوا walkthrough ثلاثي الأبعاد",
+   "desc": "الـ AI حوّل plan وterrace وsection لموديل 3D لغرفة المضخات تتمشى فيه وكشف الكلاشات",
+   "title_en": "Three PDFs into a 3D walkthrough",
+   "desc_en": "AI turned a plan, terrace plan and section into a navigable 3D plant room model with clash checks",
+   "a": "Mohammed Adnan",
+   "date": "2026-12-28",
+   "url": "https://lnkd.in/p/dxyyhk8e",
+   "added": "2026-12-28",
+   "tags": [
+    "AI",
+    "PDF to 3D",
+    "MEP",
+    "Clash"
+   ]
   }
  ],
  "note": "المصدر: بوستات الـ 1st connections في بحث LinkedIn، وكل اللي بيظهر في الـ Feed (2nd degree والصفحات والـ reposts). التاريخ تقريبي حسب عمر البوست وقت المسح."
