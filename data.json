@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "sections": [
   {
    "id": "ai",
@@ -22367,6 +22367,207 @@
     "PDF to 3D",
     "MEP",
     "Clash"
+   ]
+  },
+  {
+   "id": "0e2fbbbf",
+   "c": "ai",
+   "title": "Fable 5.2 + Trace 3D: عرض معماري من صور",
+   "desc": "من كام صورة لمحل طلع ماكيتات وقطاعات وmockup بمقياس 1:1 وجولة AR كاملة",
+   "title_en": "Fable 5.2 + Trace 3D: a presentation from photos",
+   "desc_en": "From a few photos of a shop: scale models, cutaway sections, 1:1 mockups and a full AR walkthrough",
+   "a": "Kristijan Vilibić",
+   "date": "2026-12-29",
+   "url": "https://lnkd.in/p/dDexh3YF",
+   "added": "2026-12-29",
+   "tags": [
+    "Claude",
+    "AR",
+    "Visualization",
+    "Architecture"
+   ]
+  },
+  {
+   "id": "00a0828c",
+   "c": "addins",
+   "title": "أداة بتربط Revit مع Tekla",
+   "desc": "أداة تحت التطوير لتبادل البيانات والتنسيق بين Revit وTekla Structures",
+   "title_en": "A tool linking Revit and Tekla",
+   "desc_en": "A tool in development for coordination and data exchange between Revit and Tekla Structures",
+   "a": "ahmed ibrahim ali",
+   "date": "2026-12-29",
+   "url": "https://lnkd.in/p/d94VzeXP",
+   "added": "2026-12-29",
+   "tags": [
+    "Revit",
+    "Tekla",
+    "Interoperability",
+    "Add-in"
+   ]
+  },
+  {
+   "id": "150fba28",
+   "c": "courses",
+   "title": "إزاي تبني أول construction agent في Claude",
+   "desc": "شرح خطوة بخطوة بمثال submittal checker: فولدر ملفات وsubagent في Claude Code وتعليمات زي موظف جديد",
+   "title_en": "How to build your first construction agent",
+   "desc_en": "Step-by-step with a submittal checker: one folder, a Claude Code subagent and new-hire style instructions",
+   "a": "Hamza Abdul Jabbar",
+   "date": "2026-12-28",
+   "url": "https://lnkd.in/p/dhYDC4JP",
+   "added": "2026-12-29",
+   "tags": [
+    "Claude",
+    "Claude Code",
+    "Agents",
+    "Submittals"
+   ]
+  },
+  {
+   "id": "fdc572df",
+   "c": "mcp",
+   "title": "Antigravity + mcp-rvt مع Revit",
+   "desc": "تجربة توصيل Antigravity بموديل Neon بـ Revit عن طريق MCP من الـ massing للتفاصيل",
+   "title_en": "Antigravity + mcp-rvt with Revit",
+   "desc_en": "Tested Antigravity with the Neon model on Revit via MCP, from massing through detailing",
+   "a": "Alvin Barboza",
+   "date": "2026-12-28",
+   "url": "https://lnkd.in/p/dc_BZEB7",
+   "added": "2026-12-29",
+   "tags": [
+    "MCP",
+    "Revit",
+    "Agents",
+    "AI"
+   ]
+  },
+  {
+   "id": "c3406b9f",
+   "c": "ai",
+   "title": "20 أداة AI للـ Scan to BIM",
+   "desc": "من تخطيط أماكن السكانر لمحاذاة وتنضيف الـ point cloud وfit للمواسير والكمرات والتقرير",
+   "title_en": "20 AI tools for Scan to BIM",
+   "desc_en": "From planning scanner positions to aligning and cleaning clouds, fitting pipes and beams, and reporting",
+   "a": "Dmytro Kryshchuk",
+   "date": "2026-12-28",
+   "url": "https://lnkd.in/p/d6f6qCAY",
+   "added": "2026-12-29",
+   "tags": [
+    "Scan to BIM",
+    "Point Cloud",
+    "AI",
+    "LiDAR"
+   ]
+  },
+  {
+   "id": "a715b36c",
+   "c": "tools",
+   "title": "BIM Edin: شبابيك Revit parametric",
+   "desc": "families شبابيك بتتأقلم مع طبقات الحائط والعزل وتركيب الإطار بدقة",
+   "title_en": "BIM Edin: parametric Revit windows",
+   "desc_en": "Window families that adapt to wall layers, insulation and precise frame integration",
+   "a": "Edin Bihorac",
+   "date": "2026-12-28",
+   "url": "https://lnkd.in/p/dwjxX8Gs",
+   "added": "2026-12-29",
+   "tags": [
+    "Revit",
+    "Families",
+    "Windows"
+   ]
+  },
+  {
+   "id": "2eaa2883",
+   "c": "opensource",
+   "title": "NWC Exporter: تصدير NWC من غير فتح Revit",
+   "desc": "تضيف الموديلات وتختار الـ 3D views فيصدّر كله وRevit شغال في الخلفية، مجاني",
+   "title_en": "NWC Exporter: NWC without opening Revit",
+   "desc_en": "Add models, tick 3D views and export them all while Revit runs hidden in the background; free",
+   "a": "Ahmed Nazih",
+   "date": "2026-12-28",
+   "url": "https://lnkd.in/p/dw58Y2nr",
+   "added": "2026-12-29",
+   "tags": [
+    "Navisworks",
+    "Revit",
+    "Open Source",
+    "Batch Export"
+   ],
+   "link": "https://github.com/AhmedNazih780/nwc-exporter",
+   "linkLabel": "GitHub"
+  },
+  {
+   "id": "f8915b5c",
+   "c": "ideas",
+   "title": "تصميم HVAC لبرج 17 دور بالـ AI",
+   "desc": "دراسة حالة: الأنظمة كلها اتصممت من الصفر بمساعدة AI في حوالي 9.5 ساعة",
+   "title_en": "AI-assisted HVAC for a 17-storey building",
+   "desc_en": "Case study: all HVAC systems developed from scratch with AI assistance in about 9.5 hours",
+   "a": "Cam Vuong",
+   "date": "2026-12-28",
+   "url": "https://lnkd.in/p/dDyksPjD",
+   "added": "2026-12-29",
+   "tags": [
+    "HVAC",
+    "AI",
+    "MEP",
+    "Case Study"
+   ]
+  },
+  {
+   "id": "2b555183",
+   "c": "courses",
+   "title": "غرف التيار الخفيف: تطلبها إزاي",
+   "desc": "حلقة بتشرح عدد ومساحات غرف الـ ELV حسب TIA-569 وBICSI على مبنى إداري",
+   "title_en": "ELV rooms: how to size and request them",
+   "desc_en": "An episode on the number and size of ELV rooms per TIA-569 and BICSI on an office building",
+   "a": "Eslam Elsheiry ELV/ICT",
+   "date": "2026-12-28",
+   "url": "https://lnkd.in/p/drdHHPu9",
+   "added": "2026-12-29",
+   "tags": [
+    "ELV",
+    "ICT",
+    "MEP",
+    "YouTube"
+   ],
+   "link": "https://www.youtube.com/watch?v=W0XokPPatpc",
+   "linkLabel": "YouTube"
+  },
+  {
+   "id": "aff35e8d",
+   "c": "ai",
+   "title": "300 لوحة part في 20 دقيقة",
+   "desc": "AI طلّع وراجع حوالي 300 single part drawing للحديد في 20 دقيقة",
+   "title_en": "300 part drawings in 20 minutes",
+   "desc_en": "AI generated and checked about 300 steel single-part drawings in 20 minutes",
+   "a": "Gledisa Toçi",
+   "date": "2026-12-28",
+   "url": "https://lnkd.in/p/d5tY-f-Q",
+   "added": "2026-12-29",
+   "tags": [
+    "AI",
+    "Steel",
+    "Detailing",
+    "Tekla"
+   ]
+  },
+  {
+   "id": "abef1573",
+   "c": "addins",
+   "title": "AS. ESP: حساب الضغط الاستاتيكي في Revit",
+   "desc": "بيقرا شبكة الدكت ويحدد أسوأ مسار ويحسب الفتنجز بجداول ASHRAE",
+   "title_en": "AS. ESP: external static pressure in Revit",
+   "desc_en": "Reads the duct network, finds the worst path and sizes losses using ASHRAE fitting data",
+   "a": "Ali Salama",
+   "date": "2026-12-28",
+   "url": "https://lnkd.in/p/d-BNX-Vu",
+   "added": "2026-12-29",
+   "tags": [
+    "Revit",
+    "HVAC",
+    "Add-in",
+    "Ductwork"
    ]
   }
  ],
