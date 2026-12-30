@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "sections": [
   {
    "id": "ai",
@@ -22568,6 +22568,391 @@
     "HVAC",
     "Add-in",
     "Ductwork"
+   ]
+  },
+  {
+   "id": "528847ee",
+   "c": "ideas",
+   "title": "BIM Month: ملخص ديسمبر 2026",
+   "desc": "مانهاتن كلها في ملف IFC واحد بالـ agents، وSolibri بيفتح Revit مباشرة، وتحذير من Navisworks مضروب على GitHub",
+   "title_en": "BIM Month: December 2026 roundup",
+   "desc_en": "All of Manhattan in one IFC built by agents, Solibri opens Revit directly, and a fake free Navisworks on GitHub",
+   "a": "Dinar Sharafutdinov",
+   "date": "2026-12-30",
+   "url": "https://lnkd.in/p/dTBSfAxj",
+   "added": "2026-12-30",
+   "tags": [
+    "IFC",
+    "Solibri",
+    "Agents",
+    "News"
+   ]
+  },
+  {
+   "id": "f41d613b",
+   "c": "ai",
+   "title": "AnJ Cloud-Next: مزامنة ملفات خاصة",
+   "desc": "خدمة مزامنة ملفات مشفرة بسيرفر خاص، فيها chat agent وبتشيل تطبيقات الـ vibe coding",
+   "title_en": "AnJ Cloud-Next: private file sync",
+   "desc_en": "Encrypted private file sync on your own gateway, with an optional chat agent and a dock for vibe-coded apps",
+   "a": "Jed Sanford",
+   "date": "2026-12-30",
+   "url": "https://lnkd.in/p/dnp9VGwF",
+   "added": "2026-12-30",
+   "tags": [
+    "Self-hosted",
+    "Encryption",
+    "Agents",
+    "Beta"
+   ]
+  },
+  {
+   "id": "7708b3b0",
+   "c": "tools",
+   "title": "تقرير EVM من ملفين XER في دقيقة",
+   "desc": "ترفع Baseline وUpdate من P6 يطلعلك تقرير قيمة مكتسبة Excel أو PDF عربي وإنجليزي",
+   "title_en": "EVM report from two XER files",
+   "desc_en": "Upload P6 baseline and update XER files and get a ready EVM progress report in Excel or PDF",
+   "a": "Masoud Ali El Nekiti",
+   "date": "2026-12-29",
+   "url": "https://lnkd.in/p/d9z7cJt8",
+   "added": "2026-12-30",
+   "tags": [
+    "Primavera P6",
+    "EVM",
+    "Reports",
+    "Excel"
+   ]
+  },
+  {
+   "id": "78365b91",
+   "c": "addins",
+   "title": "بلجن Revit لتبعيد الدكت للجريد",
+   "desc": "بتختار الدكت وبضغطة واحدة يحط الأبعاد لأقرب جريد في رسومات الشوب دروينج",
+   "title_en": "Revit plugin: dimension ducts to grids",
+   "desc_en": "Select ducts and the plugin dimensions them to the nearest grid line in one click",
+   "a": "Mohammed Hashim",
+   "date": "2026-12-29",
+   "url": "https://lnkd.in/p/dDQc6rs8",
+   "added": "2026-12-30",
+   "tags": [
+    "Revit",
+    "MEP",
+    "Ducts",
+    "Dimensions"
+   ]
+  },
+  {
+   "id": "ade698bd",
+   "c": "tools",
+   "title": "DARI: تحليل إنشائي مجاني بالـ AI",
+   "desc": "برنامج تحليل إنشائي في المتصفح من غير تسطيب ومجاني للطلبة والتعليم",
+   "title_en": "DARI: free AI structural analysis",
+   "desc_en": "A browser-based structural analysis program, no install, free for students and education",
+   "a": "Beomsoo Park",
+   "date": "2026-12-29",
+   "url": "https://lnkd.in/p/dwwMSeWX",
+   "added": "2026-12-30",
+   "tags": [
+    "Structural",
+    "Web App",
+    "Free",
+    "Education"
+   ],
+   "link": "https://thebridgeeng.com/dari-app",
+   "linkLabel": "DARI"
+  },
+  {
+   "id": "3336ba6b",
+   "c": "opensource",
+   "title": "revit-dotbim: تصدير Revit لـ .bim",
+   "desc": "exporter مفتوح المصدر من Revit لصيغة dotbim الخفيفة",
+   "title_en": "revit-dotbim: Revit to .bim exporter",
+   "desc_en": "An open source custom exporter from Revit to the lightweight dotbim format",
+   "a": "Wojciech Radaczyński",
+   "date": "2026-12-29",
+   "url": "https://lnkd.in/p/dBsk6FpX",
+   "added": "2026-12-30",
+   "tags": [
+    "Revit",
+    "dotbim",
+    "Open Source",
+    "Export"
+   ],
+   "link": "https://github.com/dosymep/revit-dotbim",
+   "linkLabel": "GitHub"
+  },
+  {
+   "id": "76197b8b",
+   "c": "mcp",
+   "title": "ChatGPT + Lapin: من اسكتش لموديل BIM",
+   "desc": "ChatGPT قرا مساقط وواجهات مرسومة باليد وبنى الموديل في Lapin عن طريق MCP",
+   "title_en": "ChatGPT + Lapin: sketch to BIM",
+   "desc_en": "ChatGPT read hand-drawn plans and elevations and built the model in Lapin over MCP",
+   "a": "Oscar Vignone",
+   "date": "2026-12-29",
+   "url": "https://lnkd.in/p/d66R2nbH",
+   "added": "2026-12-30",
+   "tags": [
+    "MCP",
+    "ChatGPT",
+    "Lapin",
+    "Open Source"
+   ]
+  },
+  {
+   "id": "95b43779",
+   "c": "mcp",
+   "title": "Solibri MCP: Claude جوه Solibri",
+   "desc": "عمل MCP خاص بيه: Claude بيفتح المشروع ويعمل federate ويشغل الـ checking ويلخص المهم",
+   "title_en": "Solibri MCP: Claude inside Solibri",
+   "desc_en": "His own MCP: Claude opens the project, federates models, runs checks and summarizes what is critical",
+   "a": "Ignacy Lozinski",
+   "date": "2026-12-30",
+   "url": "https://lnkd.in/p/djDtuvyM",
+   "added": "2026-12-30",
+   "tags": [
+    "MCP",
+    "Solibri",
+    "Claude",
+    "Model Checking"
+   ],
+   "link": "https://aibimlab.com/agent/",
+   "linkLabel": "AI BIM Lab"
+  },
+  {
+   "id": "1453889c",
+   "c": "addins",
+   "title": "Lotaya: مساعد AI لـ Revit",
+   "desc": "أدوات جديدة: عائلة parametric من صورة، تصدير شيتات بالجملة، رسوم للجداول وفحص الموديل",
+   "title_en": "Lotaya: an AI assistant for Revit",
+   "desc_en": "New tools: a parametric family from an image, batch sheet export, schedule charts and model checks",
+   "a": "Htet Soe Aung",
+   "date": "2026-12-29",
+   "url": "https://lnkd.in/p/dhh76K55",
+   "added": "2026-12-30",
+   "tags": [
+    "Revit",
+    "AI",
+    "Families",
+    "Add-in"
+   ]
+  },
+  {
+   "id": "a6c1652d",
+   "c": "tools",
+   "title": "OK Structures: تصميم من نتايج ETABS",
+   "desc": "بيقرا نتايج ETABS ويصمم الأعمدة والحوائط والكمرات والبلاطات حسب ACI 318-19",
+   "title_en": "OK Structures: design from ETABS",
+   "desc_en": "Reads ETABS results and designs columns, walls, beams and slabs to ACI 318-19",
+   "a": "Omar Kamel",
+   "date": "2026-12-29",
+   "url": "https://lnkd.in/p/dHTeYYwR",
+   "added": "2026-12-30",
+   "tags": [
+    "ETABS",
+    "ACI 318",
+    "Structural",
+    "Design"
+   ]
+  },
+  {
+   "id": "41ea5ee1",
+   "c": "ai",
+   "title": "صمم صمام غاز بـ AI agent",
+   "desc": "agent متوصل بـ CAD وCFD وFEM صمم صمام، ومعاه 3 دروس عن هايب الـ AI-CAD",
+   "title_en": "A gas valve designed by an AI agent",
+   "desc_en": "An agent wired to CAD, CFD and FEM designed a valve, with three lessons on the AI-CAD hype",
+   "a": "Carlos Tapia Mancera",
+   "date": "2026-12-29",
+   "url": "https://lnkd.in/p/dD4FxeAj",
+   "added": "2026-12-30",
+   "tags": [
+    "AI Agents",
+    "CAD",
+    "CFD",
+    "FEM"
+   ]
+  },
+  {
+   "id": "e65f945f",
+   "c": "ai",
+   "title": "Claude: عرض 3D لمركز حيدر علييف",
+   "desc": "موديل تفاعلي تلف حواليه وتدخله وتقطعه، اتعمل بـ Claude كقصة معمارية",
+   "title_en": "Claude: a 3D story of Heydar Aliyev",
+   "desc_en": "An interactive model you can orbit, enter and slice, built with Claude as a presentation story",
+   "a": "Christopher Marandi",
+   "date": "2026-12-29",
+   "url": "https://lnkd.in/p/dextNV3V",
+   "added": "2026-12-30",
+   "tags": [
+    "Claude",
+    "3D",
+    "Presentation",
+    "Architecture"
+   ]
+  },
+  {
+   "id": "56aca5c2",
+   "c": "tools",
+   "title": "BMS Workspace: IFC مع بيانات المدينة",
+   "desc": "بيحط موديلات IFC جنب بيانات IGN وGrand Lyon المفتوحة في عرض 3D جيوريفرنس",
+   "title_en": "BMS Workspace: IFC with open city data",
+   "desc_en": "Puts IFC models next to open IGN and Grand Lyon data in one georeferenced 3D view",
+   "a": "Mohamed S.",
+   "date": "2026-12-29",
+   "url": "https://lnkd.in/p/d4nWZfbF",
+   "added": "2026-12-30",
+   "tags": [
+    "IFC",
+    "GIS",
+    "Open Data",
+    "3D"
+   ]
+  },
+  {
+   "id": "01401cc9",
+   "c": "addins",
+   "title": "CPN: شبكات ضغط أوتوماتيك في Civil 3D",
+   "desc": "add-in بيحول بولي لاين 2D لشبكات Pressure Network في Civil 3D 2027",
+   "title_en": "CPN: auto pressure networks in Civil 3D",
+   "desc_en": "An add-in that turns 2D polylines into native Civil 3D 2027 pressure networks",
+   "a": "Ibrahim Naeem",
+   "date": "2026-12-29",
+   "url": "https://lnkd.in/p/dQeirNuq",
+   "added": "2026-12-30",
+   "tags": [
+    "Civil 3D",
+    "Infrastructure",
+    "Pipes",
+    "Add-in"
+   ]
+  },
+  {
+   "id": "81a8a95c",
+   "c": "tools",
+   "title": "أداة Python بتراجع boring logs",
+   "desc": "بتمسك أخطاء سجلات الجسات قبل ما تطلع: وصف التربة مع N، الاسترجاع ومنسوب المياه",
+   "title_en": "Python tool that reviews boring logs",
+   "desc_en": "Catches boring log errors before they go out: soil descriptions vs N, recovery and water levels",
+   "a": "Nic Arens",
+   "date": "2026-12-29",
+   "url": "https://lnkd.in/p/d7FiXJkU",
+   "added": "2026-12-30",
+   "tags": [
+    "Geotechnical",
+    "Python",
+    "QA",
+    "Automation"
+   ]
+  },
+  {
+   "id": "5c5078fb",
+   "c": "opensource",
+   "title": "Drawings Register Builder",
+   "desc": "بتديله ملفات PDF أو DWG وتوريه الـ title block مرة، يكتبلك سجل اللوحات Excel",
+   "title_en": "Drawings Register Builder",
+   "desc_en": "Point it at PDF or DWG sets, show it the title block once, and it writes the drawing register to Excel",
+   "a": "Abdelrahim Deghidy",
+   "date": "2026-12-29",
+   "url": "https://lnkd.in/p/d8DdtFCe",
+   "added": "2026-12-30",
+   "tags": [
+    "Drawings",
+    "Excel",
+    "DWG",
+    "PDF"
+   ],
+   "link": "https://github.com/amdghedy/DrawingsRegisterBuilder/releases/latest",
+   "linkLabel": "GitHub"
+  },
+  {
+   "id": "e8a34a27",
+   "c": "ideas",
+   "title": "بيانات BIM بتعلّم الـ AI يفهم الموقع",
+   "desc": "بحث من Aalto عن تدريب الـ AI على فهم مواقع الإنشاء ببيانات طالعة من موديلات BIM",
+   "title_en": "BIM data teaches AI to read sites",
+   "desc_en": "Aalto research on training AI to segment real construction sites using BIM-generated data",
+   "a": "Olli Seppänen",
+   "date": "2026-12-29",
+   "url": "https://lnkd.in/p/dbqEqf4G",
+   "added": "2026-12-30",
+   "tags": [
+    "Research",
+    "Computer Vision",
+    "BIM",
+    "Construction"
+   ],
+   "link": "https://www.sciencedirect.com/science/article/pii/S0924271626006350",
+   "linkLabel": "Paper"
+  },
+  {
+   "id": "36b6b869",
+   "c": "tools",
+   "title": "Vispecta 2026.12.03: أكبر إصدار",
+   "desc": "بروفايل طولي جنب الـ 3D، قطاعات من عناصر الموديل، OpenStreetMap ولوحات PDF تحت الموديل",
+   "title_en": "Vispecta 2026.12.03: biggest release",
+   "desc_en": "Live longitudinal profile, model-driven cross sections, OpenStreetMap imagery and PDF drawings under models",
+   "a": "Rasmus Roien Molbæk",
+   "date": "2026-12-29",
+   "url": "https://lnkd.in/p/dyX6q6sw",
+   "added": "2026-12-30",
+   "tags": [
+    "Infrastructure",
+    "Rail",
+    "Viewer",
+    "GIS"
+   ]
+  },
+  {
+   "id": "709be850",
+   "c": "tools",
+   "title": "SINCAL: شغل شهر في 5 دقايق",
+   "desc": "أتمتة لوحات الحوائط الساندة اللي كانت بتاخد شهر بقت تتعمل في أقل من 5 دقايق",
+   "title_en": "SINCAL: a month of work in 5 minutes",
+   "desc_en": "Automating retaining wall drawings that took a month now takes under 5 minutes",
+   "a": "Marcos Valenzuela",
+   "date": "2026-12-29",
+   "url": "https://lnkd.in/p/dzsAms8P",
+   "added": "2026-12-30",
+   "tags": [
+    "Automation",
+    "Retaining Walls",
+    "Drawings"
+   ]
+  },
+  {
+   "id": "97be2fd6",
+   "c": "mcp",
+   "title": "Revit + Claude بـ MCP: شقة 2BHK",
+   "desc": "تجربة بناء موديل سكني كامل في Revit بأوامر لغة طبيعية عن طريق Claude وMCP",
+   "title_en": "Revit + Claude via MCP: a 2BHK",
+   "desc_en": "An experiment building a full residential model in Revit with natural-language prompts via Claude and MCP",
+   "a": "Madupu Janardhan",
+   "date": "2026-12-29",
+   "url": "https://lnkd.in/p/dcx-BH3z",
+   "added": "2026-12-30",
+   "tags": [
+    "MCP",
+    "Revit",
+    "Claude"
+   ]
+  },
+  {
+   "id": "b7704501",
+   "c": "courses",
+   "title": "Back to the roots: معايير الـ vibe coding",
+   "desc": "سلسلة لفرق AEC: الجلسة 2 عن Git نضيف، تسمية الـ branches ورسايل الـ commits",
+   "title_en": "Back to the roots: vibe coding standards",
+   "desc_en": "A series for AEC teams; session 2 covers a clean Git history, branch naming and commit messages",
+   "a": "Ahmed Gameel",
+   "date": "2026-12-29",
+   "url": "https://lnkd.in/p/dG3J9Mmt",
+   "added": "2026-12-30",
+   "tags": [
+    "Git",
+    "Vibe Coding",
+    "Standards"
    ]
   }
  ],
