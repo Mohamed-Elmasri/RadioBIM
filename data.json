@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "sections": [
   {
    "id": "ai",
@@ -22953,6 +22953,265 @@
     "Git",
     "Vibe Coding",
     "Standards"
+   ]
+  },
+  {
+   "id": "30a40a86",
+   "c": "ideas",
+   "title": "AI agent رسم الحوائط على level غلط",
+   "desc": "دراسة على 8 agents في Revit: 60% من الأخطاء جت من سوء فهم أسماء الـ levels",
+   "title_en": "AI agent drew walls on the wrong level",
+   "desc_en": "A study of 8 agents in live Revit: 60% of lost points came from misreading names in the model",
+   "a": "Thoufeer Muhammed Noushad",
+   "date": "2026-12-31",
+   "url": "https://lnkd.in/p/d-kBT-MH",
+   "added": "2026-12-31",
+   "tags": [
+    "AI Agents",
+    "Revit",
+    "Naming",
+    "Research"
+   ]
+  },
+  {
+   "id": "49b99a81",
+   "c": "ai",
+   "title": "AI skill: حالة الموقع لشيت متابعة",
+   "desc": "بتحول نص حالة الموقع الحر لشيت متابعة منظم بالأدوار والشقق",
+   "title_en": "AI skill: site status to tracking sheet",
+   "desc_en": "Turns free-text site status reports into a structured tracking sheet by floor and apartment",
+   "a": "Abdulrahman Ahmed",
+   "date": "2026-12-31",
+   "url": "https://lnkd.in/p/d2xCvArK",
+   "added": "2026-12-31",
+   "tags": [
+    "AI Skill",
+    "Site",
+    "Tracking",
+    "Excel"
+   ]
+  },
+  {
+   "id": "1b641f2d",
+   "c": "addins",
+   "title": "pyNakhla: أكتر من 68 أداة Revit",
+   "desc": "add-in لشغل الكهربا والـ MEP، معمول بمساعدة الـ AI على مدار سنة",
+   "title_en": "pyNakhla: 68+ Revit tools",
+   "desc_en": "A Revit add-in for electrical and MEP work, built over a year with AI help",
+   "a": "Mina Nabil Nakhla",
+   "date": "2026-12-30",
+   "url": "https://lnkd.in/p/dncFVJaw",
+   "added": "2026-12-31",
+   "tags": [
+    "Revit",
+    "MEP",
+    "Electrical",
+    "pyRevit"
+   ],
+   "link": "https://github.com/minanabil774-Nakhla/pyNakhla",
+   "linkLabel": "GitHub"
+  },
+  {
+   "id": "b32dfbf0",
+   "c": "courses",
+   "title": "8 حاجات تظبطها في Claude Code",
+   "desc": "قبل ما تديله شغل إنشاءات: فولدر المشروع وCLAUDE.md والـ plan mode وغيرهم من غير كود",
+   "title_en": "8 Claude Code setups for construction",
+   "desc_en": "Before a construction job: the job folder, CLAUDE.md, plan mode and more, no coding needed",
+   "a": "Hamza Abdul Jabbar",
+   "date": "2026-12-31",
+   "url": "https://lnkd.in/p/dapzCm7V",
+   "added": "2026-12-31",
+   "tags": [
+    "Claude Code",
+    "Construction",
+    "Setup"
+   ]
+  },
+  {
+   "id": "2ad0bf9f",
+   "c": "ai",
+   "title": "Subfloor-next: agents من غير vendor lock",
+   "desc": "بيدير حدود الاستخدام ولو خلص Claude يكمل على Codex أو DeepSeek أوتوماتيك",
+   "title_en": "Subfloor-next: agents without lock-in",
+   "desc_en": "Manages usage limits and hands off from Claude to Codex or DeepSeek automatically",
+   "a": "Jed Sanford",
+   "date": "2026-12-30",
+   "url": "https://lnkd.in/p/d6ijEQ22",
+   "added": "2026-12-31",
+   "tags": [
+    "AI Agents",
+    "Multi-model",
+    "Open Source"
+   ],
+   "link": "https://jedbjorn.github.io/subfloor-next/",
+   "linkLabel": "Subfloor-next"
+  },
+  {
+   "id": "e7bd1421",
+   "c": "addins",
+   "title": "Revit Update Manager",
+   "desc": "بيجيب آخر موديلات كل تخصص من Autodesk Docs ويحدّث اللينكات عشان محدش يشتغل على نسخة قديمة",
+   "title_en": "Revit Update Manager",
+   "desc_en": "Pulls the latest discipline models from Autodesk Docs and updates links so no one works on stale versions",
+   "a": "Ahmed Elbably",
+   "date": "2026-12-30",
+   "url": "https://lnkd.in/p/dNht8D6e",
+   "added": "2026-12-31",
+   "tags": [
+    "Revit",
+    "Autodesk Docs",
+    "Links",
+    "Add-in"
+   ],
+   "link": "https://archqube.com/products/revit-update-manager/",
+   "linkLabel": "ArchQube"
+  },
+  {
+   "id": "ffe858cb",
+   "c": "ideas",
+   "title": "مراجعة ملف ETABS بالـ AI",
+   "desc": "راجع ملف ETABS لمشروع صغير بالـ AI وطلع تقرير 43 صفحة بمشاكل خطيرة",
+   "title_en": "An AI review of an ETABS file",
+   "desc_en": "He had AI review a small ETABS model and got a 43-page report of serious issues",
+   "a": "Âhmêd T.",
+   "date": "2026-12-31",
+   "url": "https://lnkd.in/p/dV5efysq",
+   "added": "2026-12-31",
+   "tags": [
+    "ETABS",
+    "AI",
+    "Structural",
+    "Review"
+   ]
+  },
+  {
+   "id": "8d049bbe",
+   "c": "courses",
+   "title": "ملف مجاني: 130 أداة لإدارة المشاريع",
+   "desc": "130 أداة وتقنية في 15 مجموعة، كل أداة في كارت: هي إيه وتستخدمها إمتى",
+   "title_en": "Free file: 130 PM tools",
+   "desc_en": "130+ project management tools in 15 groups, one card each: what it is and when to use it",
+   "a": "Dr.Abdallh Mostafa",
+   "date": "2026-12-31",
+   "url": "https://lnkd.in/p/dneup7SR",
+   "added": "2026-12-31",
+   "tags": [
+    "Project Management",
+    "PMP",
+    "Free"
+   ],
+   "link": "https://drive.google.com/file/d/1buyAqpk-LB6eh6TA7yjVllaq7ShRj-D5/view",
+   "linkLabel": "Google Drive"
+  },
+  {
+   "id": "499629a0",
+   "c": "tools",
+   "title": "من DWG لـ ETABS في 90 ثانية",
+   "desc": "أداة بتقرا لوحة الإنشائي وترسم الأعمدة والكمرات والكور في موديل ETABS المفتوح",
+   "title_en": "DWG to ETABS in 90 seconds",
+   "desc_en": "A tool that reads the structural DWG and draws columns, beams and core walls into your open ETABS model",
+   "a": "Mohammed Sabith",
+   "date": "2026-12-30",
+   "url": "https://lnkd.in/p/dFByv_jG",
+   "added": "2026-12-31",
+   "tags": [
+    "ETABS",
+    "AutoCAD",
+    "Structural",
+    "Automation"
+   ]
+  },
+  {
+   "id": "b4ba537d",
+   "c": "ai",
+   "title": "isosofia: خريطة isometric لصوفيا",
+   "desc": "خريطة تفاعلية isometric لمدينة صوفيا معمولة بالـ AI والـ GIS",
+   "title_en": "isosofia: an isometric map of Sofia",
+   "desc_en": "An interactive isometric map of Sofia, Bulgaria built by combining AI and GIS",
+   "a": "Atanas Roussev",
+   "date": "2026-12-30",
+   "url": "https://lnkd.in/p/d8eayv5h",
+   "added": "2026-12-31",
+   "tags": [
+    "AI",
+    "GIS",
+    "Urban Planning",
+    "Maps"
+   ],
+   "link": "https://isosofia.com",
+   "linkLabel": "isosofia"
+  },
+  {
+   "id": "7cc45730",
+   "c": "addins",
+   "title": "RAP Nozzle Explorer لـ Plant 3D",
+   "desc": "بيعرض المعدات والـ nozzles بتاعتها في AutoCAD Plant 3D في شاشة واحدة",
+   "title_en": "RAP Nozzle Explorer for Plant 3D",
+   "desc_en": "Shows equipment and their nozzles in AutoCAD Plant 3D in one view",
+   "a": "Roderick Paulino",
+   "date": "2026-12-30",
+   "url": "https://lnkd.in/p/dkmeNxbr",
+   "added": "2026-12-31",
+   "tags": [
+    "AutoCAD Plant 3D",
+    "Piping",
+    "Add-in"
+   ]
+  },
+  {
+   "id": "815325e2",
+   "c": "ai",
+   "title": "TeklaAIBridge: من PDF لموديل Tekla",
+   "desc": "7 لوحات PDF لمخزن بقوا هيكل حديد في Tekla: 373 قطعة و41 طن في ثواني",
+   "title_en": "TeklaAIBridge: PDF to a Tekla model",
+   "desc_en": "Seven PDF sheets of a warehouse became a Tekla steel frame: 373 parts, about 41 t, in seconds",
+   "a": "Ilya Binus",
+   "date": "2026-12-30",
+   "url": "https://lnkd.in/p/dQ9N2Yqk",
+   "added": "2026-12-31",
+   "tags": [
+    "Tekla",
+    "Steel",
+    "AI",
+    "Beta"
+   ]
+  },
+  {
+   "id": "f6b9530c",
+   "c": "courses",
+   "title": "Agent Engineer: كورس مفتوح المصدر",
+   "desc": "19 درس من Addy Osmani عن الـ agents من الأساسيات لحد تشغيلها في production",
+   "title_en": "Agent Engineer: an open source course",
+   "desc_en": "19 lessons by Addy Osmani on AI agents, from the basics to running them in production",
+   "a": "Tahmid Kabir",
+   "date": "2026-12-30",
+   "url": "https://lnkd.in/p/dC_DDwzB",
+   "added": "2026-12-31",
+   "tags": [
+    "AI Agents",
+    "Course",
+    "Free"
+   ],
+   "link": "https://addyosmani.com/agents/",
+   "linkLabel": "Course"
+  },
+  {
+   "id": "474cc454",
+   "c": "mcp",
+   "title": "Claude في Archicad عن طريق Tapir",
+   "desc": "شهر تجربة: annotation وجداول أبواب وشبابيك وأبعاد، و10 skills بمعايير المكتب",
+   "title_en": "Claude in Archicad via Tapir",
+   "desc_en": "A month of tests: annotation, door and window schedules, dimensions and 10 office-standard skills",
+   "a": "Sanjiv Dahal",
+   "date": "2026-12-30",
+   "url": "https://lnkd.in/p/daaMe_wr",
+   "added": "2026-12-31",
+   "tags": [
+    "Archicad",
+    "Claude",
+    "Tapir",
+    "Skills"
    ]
   }
  ],
