@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "sections": [
   {
    "id": "ai",
@@ -23213,6 +23213,433 @@
     "Tapir",
     "Skills"
    ]
+  },
+  {
+   "id": "61763434",
+   "c": "ai",
+   "title": "Claude skill: تسليح أعمدة Revit من PDF",
+   "desc": "skill مجاني بيقرا لوحات الإنشائي ويطلع النواقص وبعدين يرسم تسليح الأعمدة في Revit",
+   "title_en": "Claude skill: column rebar from PDF",
+   "desc_en": "A free skill that reads structural drawings, flags what is missing, then draws column rebar in Revit",
+   "a": "Hamza Abdul Jabbar",
+   "date": "2026-12-31",
+   "url": "https://lnkd.in/p/djavtngd",
+   "added": "2027-01-01",
+   "tags": [
+    "Claude",
+    "Revit",
+    "Rebar",
+    "Skills"
+   ]
+  },
+  {
+   "id": "77756eaa",
+   "c": "ai",
+   "title": "مساعد AI خاص شغال على جهازك",
+   "desc": "بنى مساعد ذكاء اصطناعي private على جهازه الشخصي ومتاح عن بعد وشارك البنية",
+   "title_en": "A private AI assistant on your own PC",
+   "desc_en": "He built a private, remotely reachable AI assistant running on his own machine and shared the setup",
+   "a": "Ahmad Alhakim",
+   "date": "2027-01-01",
+   "url": "https://lnkd.in/p/dgZyXGm5",
+   "added": "2027-01-01",
+   "tags": [
+    "Local LLM",
+    "Self-hosted",
+    "AI Assistant"
+   ]
+  },
+  {
+   "id": "10fb5d60",
+   "c": "ideas",
+   "title": "Claude + AutoCAD: فيلا في 5 دقايق",
+   "desc": "توصف الفيلا بالكلام، Claude يطلع سكريبت SCR والأوتوكاد يرسم المساقط والواجهات",
+   "title_en": "Claude + AutoCAD: a villa in 5 minutes",
+   "desc_en": "Describe the villa in words, Claude writes an SCR script and AutoCAD draws plans and elevations",
+   "a": "Islam Adly",
+   "date": "2026-12-31",
+   "url": "https://lnkd.in/p/dFb6DyzP",
+   "added": "2027-01-01",
+   "tags": [
+    "Claude",
+    "AutoCAD",
+    "Script",
+    "Drafting"
+   ]
+  },
+  {
+   "id": "685297b8",
+   "c": "tools",
+   "title": "تحويل CAD لـ GIS أوتوماتيك",
+   "desc": "بيقرا DWG وDXF ويصنف العناصر وينضف الـ geometry ويطلع قاعدة بيانات GIS",
+   "title_en": "Automated CAD-to-GIS conversion",
+   "desc_en": "Reads DWG and DXF, classifies features, cleans geometry and builds a GIS database",
+   "a": "AHMED MOHSEN YOUSEF",
+   "date": "2027-01-01",
+   "url": "https://lnkd.in/p/dvsyCGsc",
+   "added": "2027-01-01",
+   "tags": [
+    "GIS",
+    "AutoCAD",
+    "QGIS",
+    "Automation"
+   ]
+  },
+  {
+   "id": "c98b9f84",
+   "c": "tools",
+   "title": "مجموعة أدوات مبنية بالكامل بالـ AI",
+   "desc": "أدوات للمهام المتكررة في الشغل بناها بالـ AI بدل الأدوات المدفوعة",
+   "title_en": "A toolkit built entirely with AI",
+   "desc_en": "Tools for repetitive work tasks he built with AI instead of paying for existing ones",
+   "a": "Wafi Mohammed",
+   "date": "2026-12-31",
+   "url": "https://lnkd.in/p/dxBHjgsD",
+   "added": "2027-01-01",
+   "tags": [
+    "AI",
+    "Automation",
+    "Free"
+   ],
+   "link": "https://drive.google.com/file/d/1dRr8AjN0DNzVdZaC9a2BjusNtW4rin1O/view",
+   "linkLabel": "Google Drive"
+  },
+  {
+   "id": "aedf12b6",
+   "c": "tools",
+   "title": "Buildria: إدارة مشاريع بالـ AI",
+   "desc": "برنامج إدارة مشاريع إنشاء: متابعة التأخير واللوحات، والـ AI يحول يوميات الموقع لتقارير",
+   "title_en": "Buildria: AI construction management",
+   "desc_en": "Construction PM software: track delays and drawings, and AI turns daily site entries into client updates",
+   "a": "Buildria",
+   "date": "2027-01-01",
+   "url": "https://lnkd.in/p/dqypTRpF",
+   "added": "2027-01-01",
+   "tags": [
+    "Project Management",
+    "Construction",
+    "AI",
+    "Beta"
+   ],
+   "link": "https://beta.buildria.ai/",
+   "linkLabel": "Buildria"
+  },
+  {
+   "id": "c3bf8b96",
+   "c": "addins",
+   "title": "GadaTools: تسليح الكمرات في Revit",
+   "desc": "Beam Tool بيقرا الكمرات من الـ view ويعمل الـ detailing من الأول للآخر",
+   "title_en": "GadaTools: beam rebar in Revit",
+   "desc_en": "A Beam Tool that reads beams in the view and handles detailing from start to finish",
+   "a": "Mahmoud Gada",
+   "date": "2026-12-31",
+   "url": "https://lnkd.in/p/dYnceXXj",
+   "added": "2027-01-01",
+   "tags": [
+    "Revit",
+    "Rebar",
+    "Beams",
+    "Add-in"
+   ]
+  },
+  {
+   "id": "4dfdcfd3",
+   "c": "ideas",
+   "title": "تغييرات الـ airflow اللي بتفوت",
+   "desc": "إزاي تمسك تعديلات الـ airflow في مراجعات الاستشاري وانت شغال على موديل HVAC",
+   "title_en": "Catching missed airflow changes",
+   "desc_en": "How to catch consultant airflow changes while you are still working on the HVAC model",
+   "a": "Do Huu Viet",
+   "date": "2026-12-31",
+   "url": "https://lnkd.in/p/d_WDDkeK",
+   "added": "2027-01-01",
+   "tags": [
+    "HVAC",
+    "Revit",
+    "Revisions",
+    "MEP"
+   ]
+  },
+  {
+   "id": "77db7275",
+   "c": "ai",
+   "title": "pdf-energyplus-skill",
+   "desc": "بيحول اللوحات المعمارية لـ geometry موديل طاقة EnergyPlus بضغطة واحدة",
+   "title_en": "pdf-energyplus-skill",
+   "desc_en": "Turns architectural drawings into simplified EnergyPlus model geometry in one click",
+   "a": "Eric Martin",
+   "date": "2026-12-31",
+   "url": "https://lnkd.in/p/dusK9dAR",
+   "added": "2027-01-01",
+   "tags": [
+    "EnergyPlus",
+    "Energy Modeling",
+    "PDF",
+    "Skills"
+   ],
+   "link": "https://ericmartinpe.com/blog/06/06pdf-energyplus-skill.html",
+   "linkLabel": "Blog"
+  },
+  {
+   "id": "f72a8a47",
+   "c": "ai",
+   "title": "Schemantics: من P&ID PDF لـ CAD",
+   "desc": "AI بيحول رسومات P&ID الممسوحة لرسومات CAD native قابلة للتعديل",
+   "title_en": "Schemantics: P&ID PDFs to CAD",
+   "desc_en": "AI that turns scanned legacy P&IDs into native, editable CAD drawings",
+   "a": "Juyoung Suk",
+   "date": "2026-12-31",
+   "url": "https://lnkd.in/p/dbSb2GmQ",
+   "added": "2027-01-01",
+   "tags": [
+    "P&ID",
+    "CAD",
+    "AI",
+    "Piping"
+   ],
+   "link": "https://schemantics.ai/",
+   "linkLabel": "Schemantics"
+  },
+  {
+   "id": "eeba2c2e",
+   "c": "tools",
+   "title": "أبلكيشن لتحديث البريمافيرا من الموقع",
+   "desc": "مهندس الموقع يسجل النسب من الموبايل والمدير يعتمد والبلانر يحدث P6 في أقل من ساعة",
+   "title_en": "An app for P6 updates from site",
+   "desc_en": "Site engineers log progress on mobile, managers approve, and the planner updates P6 in under an hour",
+   "a": "Ahmed Hossam",
+   "date": "2026-12-31",
+   "url": "https://lnkd.in/p/d6mwv5cA",
+   "added": "2027-01-01",
+   "tags": [
+    "Primavera P6",
+    "Planning",
+    "Mobile App"
+   ]
+  },
+  {
+   "id": "1a21097c",
+   "c": "ai",
+   "title": "Claude + Dynamo + Revit + Blender",
+   "desc": "المبنى بيتكتب كود: Claude يكتبه وDynamo يشغله في Revit واللوحات والرندر يطلعوا",
+   "title_en": "Claude + Dynamo + Revit + Blender",
+   "desc_en": "The building lives as code: Claude writes it, Dynamo runs it in Revit, and drawings and renders follow",
+   "a": "Luke Antonio",
+   "date": "2026-12-31",
+   "url": "https://lnkd.in/p/dmb6Bbhq",
+   "added": "2027-01-01",
+   "tags": [
+    "Claude",
+    "Dynamo",
+    "Revit",
+    "Blender"
+   ]
+  },
+  {
+   "id": "63f514ce",
+   "c": "ideas",
+   "title": "COBie: الباب بيشاور على أنهي فراغ؟",
+   "desc": "إزاي تحافظ على العلاقة بين الفراغين لما الباب يتنقل لملف COBie V3",
+   "title_en": "COBie: which space does a door point to?",
+   "desc_en": "Keeping the relation between two spaces when a door moves into a COBie V3 file",
+   "a": "Ghufran Loay Khalil",
+   "date": "2026-12-31",
+   "url": "https://lnkd.in/p/dGr-AE78",
+   "added": "2027-01-01",
+   "tags": [
+    "COBie",
+    "Handover",
+    "BIM Data"
+   ]
+  },
+  {
+   "id": "99febe55",
+   "c": "addins",
+   "title": "JOD BIM Structural Engine",
+   "desc": "workflow لـ Revit بيحول لوحات PDF لموديل إنشائي 3D بالتعرف على العناصر أوتوماتيك",
+   "title_en": "JOD BIM Structural Engine",
+   "desc_en": "A Revit workflow that turns PDF drawings into structural 3D models with automatic element detection",
+   "a": "NILADRI HOWLADAR",
+   "date": "2026-12-31",
+   "url": "https://lnkd.in/p/dP_8pMmy",
+   "added": "2027-01-01",
+   "tags": [
+    "Revit",
+    "PDF",
+    "Structural",
+    "AI"
+   ],
+   "link": "https://drive.google.com/drive/folders/1bkTtB-3wR7ASCij-9JWWs8d4qEwOx7jW",
+   "linkLabel": "Google Drive"
+  },
+  {
+   "id": "3f77cb07",
+   "c": "tools",
+   "title": "أداة MEP: من الحمل للدكت في مكان واحد",
+   "desc": "بدل اللفة بين HAP وDuct Sizer والأوتوكاد والآلة الحاسبة، كله في أداة واحدة",
+   "title_en": "MEP tool: load to duct in one place",
+   "desc_en": "Replaces the loop between HAP, Duct Sizer, AutoCAD and a calculator with one tool",
+   "a": "Yousef Khaled",
+   "date": "2026-12-31",
+   "url": "https://lnkd.in/p/dQMJ9TtA",
+   "added": "2027-01-01",
+   "tags": [
+    "HVAC",
+    "MEP",
+    "Ducts",
+    "Design"
+   ],
+   "link": "https://drive.google.com/uc?export=download&id=1Se8kGO4CBLYxrq6Hj7i_NYiipVLnIp6m",
+   "linkLabel": "Download"
+  },
+  {
+   "id": "418d1414",
+   "c": "courses",
+   "title": "كورس إدارة مشاريع بالعربي",
+   "desc": "كورس على يوتيوب بيغطي 60-70% من الـ body of knowledge للمهندس اللي داخل الإدارة",
+   "title_en": "Project management course in Arabic",
+   "desc_en": "A YouTube course covering 60-70% of the body of knowledge for engineers moving into management",
+   "a": "Muhammad Raafat",
+   "date": "2026-12-31",
+   "url": "https://lnkd.in/p/db3Wdz7w",
+   "added": "2027-01-01",
+   "tags": [
+    "Project Management",
+    "PMP",
+    "YouTube",
+    "Arabic"
+   ],
+   "link": "https://www.youtube.com/watch?v=Dga1KENy438",
+   "linkLabel": "YouTube"
+  },
+  {
+   "id": "3e9a65c6",
+   "c": "tools",
+   "title": "أداة لنقل التحديث بين جدولين P6",
+   "desc": "بدل VLOOKUP والأخطاء في الـ Earned Value، أداة بتنقل التحديث بين الجدولين",
+   "title_en": "A tool to copy progress between P6 schedules",
+   "desc_en": "Instead of VLOOKUP and earned value errors, a tool that moves updates between two schedules",
+   "a": "Taher Abdelhamid",
+   "date": "2026-12-31",
+   "url": "https://lnkd.in/p/dEAeZTtG",
+   "added": "2027-01-01",
+   "tags": [
+    "Primavera P6",
+    "Planning",
+    "EVM"
+   ],
+   "link": "https://planning-packages.com",
+   "linkLabel": "Planning Packages"
+  },
+  {
+   "id": "89e933e8",
+   "c": "courses",
+   "title": "3 ملفات هندسية مصورة مجانية",
+   "desc": "قاموس 554 مصطلح فني، قاموس 360 مصطلح MEP، ودليل الأوناش البرجية",
+   "title_en": "Three free illustrated engineering files",
+   "desc_en": "A 554-term technical dictionary, a 360-term MEP dictionary and a tower crane guide",
+   "a": "Mohamed Eltonopy",
+   "date": "2026-12-31",
+   "url": "https://lnkd.in/p/dSXb9adr",
+   "added": "2027-01-01",
+   "tags": [
+    "Free",
+    "MEP",
+    "Dictionary",
+    "Site"
+   ]
+  },
+  {
+   "id": "b8a1ef38",
+   "c": "tools",
+   "title": "دليل تفاعلي لأساليب التعاقد",
+   "desc": "artifact بيشرح أساليب التعاقد السبعة في نظام المنافسات السعودي ويختارلك الأنسب",
+   "title_en": "Interactive guide to contracting methods",
+   "desc_en": "An artifact explaining the seven contracting methods under the Saudi procurement law and picking the right one",
+   "a": "MAJED ALTURKI ماجد التركي",
+   "date": "2027-01-01",
+   "url": "https://lnkd.in/p/dVjNKGFU",
+   "added": "2027-01-01",
+   "tags": [
+    "Contracts",
+    "Procurement",
+    "Claude",
+    "Saudi Arabia"
+   ],
+   "link": "https://claude.ai/artifact/Po6qproxL89TrVQ8qCWMYM",
+   "linkLabel": "Artifact"
+  },
+  {
+   "id": "60fefc41",
+   "c": "ai",
+   "title": "Claude: مطبخ 3D من مسقط 2D",
+   "desc": "من مسقط بسيط Claude طلع واجهات داخلية وتوزيع دواليب وبعدين عرض 3D",
+   "title_en": "Claude: a 3D kitchen from a 2D plan",
+   "desc_en": "From a simple plan Claude produced interior elevations, cabinet layouts and then a 3D view",
+   "a": "Fred Abler",
+   "date": "2026-12-31",
+   "url": "https://lnkd.in/p/dVVZidH8",
+   "added": "2027-01-01",
+   "tags": [
+    "Claude",
+    "Interior Design",
+    "3D"
+   ]
+  },
+  {
+   "id": "4d6f640d",
+   "c": "ai",
+   "title": "فريق AI agents لموديل ETAP 24",
+   "desc": "agents بتبني وتوصل وتحاكي وتراجع موديل كهربا في ETAP بدل الشغل المتكرر",
+   "title_en": "AI agents for an ETAP 24 model",
+   "desc_en": "A team of agents builds, connects, simulates and audits an electrical model in ETAP",
+   "a": "LUIS ANGEL PEREZ IGNACIO",
+   "date": "2026-12-31",
+   "url": "https://lnkd.in/p/dX5wQjsa",
+   "added": "2027-01-01",
+   "tags": [
+    "ETAP",
+    "Electrical",
+    "AI Agents"
+   ]
+  },
+  {
+   "id": "dd16db9b",
+   "c": "ideas",
+   "title": "أكتر 10 مشاريع AI in BIM في ديسمبر",
+   "desc": "ترتيب من 80 ألف بوست على LinkedIn لأكتر مشاريع AI في BIM تفاعلاً الشهر ده",
+   "title_en": "Top 10 AI in BIM projects of December",
+   "desc_en": "Ranked from 80,000 LinkedIn posts by reactions weighted by audience size",
+   "a": "AIBIMTool",
+   "date": "2026-12-31",
+   "url": "https://lnkd.in/p/dCEyduEW",
+   "added": "2027-01-01",
+   "tags": [
+    "AI",
+    "BIM",
+    "Ranking",
+    "News"
+   ]
+  },
+  {
+   "id": "d3634217",
+   "c": "tools",
+   "title": "موقع أدوات حسابات HVAC مجاني",
+   "desc": "psychrometric chart وحمل الكويل وغيرهم، من غير تسطيب وبالمعادلات ظاهرة",
+   "title_en": "Free HVAC calculation tools website",
+   "desc_en": "Live psychrometric chart, coil load and more, no install, with the equations shown",
+   "a": "Mahmood Gord",
+   "date": "2027-01-01",
+   "url": "https://lnkd.in/p/dd4JEwz8",
+   "added": "2027-01-01",
+   "tags": [
+    "HVAC",
+    "Calculations",
+    "Free",
+    "Web App"
+   ],
+   "link": "https://drmfgord.github.io/",
+   "linkLabel": "HVAC Tools"
   }
  ],
  "note": "المصدر: بوستات الـ 1st connections في بحث LinkedIn، وكل اللي بيظهر في الـ Feed (2nd degree والصفحات والـ reposts). التاريخ تقريبي حسب عمر البوست وقت المسح."
