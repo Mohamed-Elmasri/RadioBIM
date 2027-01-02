@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "sections": [
   {
    "id": "ai",
@@ -23640,6 +23640,149 @@
    ],
    "link": "https://drmfgord.github.io/",
    "linkLabel": "HVAC Tools"
+  },
+  {
+   "id": "36833b94",
+   "c": "mcp",
+   "title": "Model MCP 4.0.0: الـ ribbon بتاعك",
+   "desc": "رتب أدواتك في الـ ribbon: 8 مفضلة كبيرة ومجموعات خاصة لحد 188 أداة في تاب واحد",
+   "title_en": "Model MCP 4.0.0: your own ribbon",
+   "desc_en": "Arrange your tools: 8 big favorites, your own groups, and up to 188 tools on one tab",
+   "a": "Dinar Sharafutdinov",
+   "date": "2027-01-02",
+   "url": "https://lnkd.in/p/dcPpCeFD",
+   "added": "2027-01-02",
+   "tags": [
+    "MCP",
+    "Revit",
+    "Ribbon",
+    "AI"
+   ]
+  },
+  {
+   "id": "723c4944",
+   "c": "addins",
+   "title": "أداة Revit لتقارير الأعمدة",
+   "desc": "add-in بـ C# وWPF بيطلع تقارير الأعمدة من Revit أوتوماتيك بدل المانيوال",
+   "title_en": "Revit tool for column reports",
+   "desc_en": "A C# and WPF add-in that generates column reports from Revit instead of by hand",
+   "a": "Amr Ehab Yousry",
+   "date": "2027-01-01",
+   "url": "https://lnkd.in/p/dRDnSetV",
+   "added": "2027-01-02",
+   "tags": [
+    "Revit API",
+    "C#",
+    "Columns",
+    "Reports"
+   ]
+  },
+  {
+   "id": "7e446060",
+   "c": "tools",
+   "title": "R-Design Solutions: أعمدة وحوائط مع ETABS",
+   "desc": "بيتصل بـ ETABS ويصمم الأعمدة والحوائط الخرسانية حسب ACI 318-19 خطوة بخطوة",
+   "title_en": "R-Design Solutions with ETABS",
+   "desc_en": "Connects to ETABS and designs RC columns and walls to ACI 318-19 with step-by-step calcs",
+   "a": "Mahmoud Rageh",
+   "date": "2027-01-01",
+   "url": "https://lnkd.in/p/d7UnU-37",
+   "added": "2027-01-02",
+   "tags": [
+    "ETABS",
+    "ACI 318",
+    "Structural",
+    "Design"
+   ]
+  },
+  {
+   "id": "362064e4",
+   "c": "ai",
+   "title": "الـ AI في الموديلنج والتنسيق والحصر",
+   "desc": "تجربة AI في BIM modeling والـ MEP coordination والـ clash والشوب دروينج والحصر",
+   "title_en": "AI for modeling, coordination and QS",
+   "desc_en": "Using AI across BIM modeling, MEP coordination, clash resolution, shop drawings and quantities",
+   "a": "Hassan Geera",
+   "date": "2027-01-02",
+   "url": "https://lnkd.in/p/dM-ugA3q",
+   "added": "2027-01-02",
+   "tags": [
+    "AI",
+    "BIM",
+    "MEP",
+    "Clash Detection"
+   ]
+  },
+  {
+   "id": "f4336f17",
+   "c": "ai",
+   "title": "Claude 3D Builds مع لوحات إنشائية",
+   "desc": "اختبر 3D Builds الجديدة على لوحات إنشائي: مفيدة في حاجات والـ html artifacts أحسن في غيرها",
+   "title_en": "Claude 3D Builds on structural drawings",
+   "desc_en": "He tested the new 3D Builds on structural drawings: useful for some tasks, HTML artifacts better for others",
+   "a": "Timothy Fairley",
+   "date": "2027-01-01",
+   "url": "https://lnkd.in/p/dgFpEH-i",
+   "added": "2027-01-02",
+   "tags": [
+    "Claude",
+    "3D",
+    "Structural"
+   ]
+  },
+  {
+   "id": "5281e932",
+   "c": "addins",
+   "title": "AEC Automagical: بلجن Revit بالـ AI",
+   "desc": "بلجن بيأتمت الشغل الممل في Revit، يشتغل offline أو تربطه بأي AI يشغّله بدالك",
+   "title_en": "AEC Automagical: an AI Revit plugin",
+   "desc_en": "Automates tedious Revit work offline, or link any AI and it operates the plugin for you",
+   "a": "Keegan Welker, P.E.",
+   "date": "2027-01-01",
+   "url": "https://lnkd.in/p/dWCV78x9",
+   "added": "2027-01-02",
+   "tags": [
+    "Revit",
+    "AI",
+    "Automation",
+    "Add-in"
+   ],
+   "link": "https://aecautomagical.com",
+   "linkLabel": "AEC Automagical"
+  },
+  {
+   "id": "7eeee9b7",
+   "c": "ai",
+   "title": "ChatGPT بيمودل في Archicad",
+   "desc": "مبنى لزها حديد كل دور فيه شكل مختلف، اتعمل في Archicad بمساعدة ChatGPT",
+   "title_en": "ChatGPT models in Archicad",
+   "desc_en": "A Zaha Hadid building with a different outline on every floor, modeled in Archicad with ChatGPT",
+   "a": "Chiang Ning (ARBV, PMP)",
+   "date": "2027-01-02",
+   "url": "https://lnkd.in/p/d6G5E6_M",
+   "added": "2027-01-02",
+   "tags": [
+    "ChatGPT",
+    "Archicad",
+    "Modeling"
+   ]
+  },
+  {
+   "id": "52dc459f",
+   "c": "ai",
+   "title": "AI CAD operator لـ SOLIDWORKS",
+   "desc": "بعد 15 سنة SOLIDWORKS بنى AI operator بيعمل معظم الموديلنج والمهندس هو اللي بيقرر",
+   "title_en": "AI CAD operator for SOLIDWORKS",
+   "desc_en": "After 15 years of SOLIDWORKS he built an AI operator that does most of the modeling",
+   "a": "Shamal Lakshan",
+   "date": "2027-01-01",
+   "url": "https://lnkd.in/p/dVUgrKKF",
+   "added": "2027-01-02",
+   "tags": [
+    "AI Agents",
+    "SOLIDWORKS",
+    "CAD"
+   ]
   }
  ],
  "note": "المصدر: بوستات الـ 1st connections في بحث LinkedIn، وكل اللي بيظهر في الـ Feed (2nd degree والصفحات والـ reposts). التاريخ تقريبي حسب عمر البوست وقت المسح."
